@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "san5/treasures.schema.json",
+  "title": "San5PK Treasures Schema",
+  "type": "object",
+  "required": ["schema_version", "treasures"],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "treasures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name_zh", "category", "bonuses"],
+        "properties": {
+          "id": { "type": "string" },
+          "name_zh": { "type": "string" },
+          "category": { "enum": ["horse", "weapon", "book_military", "book_medical", "seal", "artifact"] },
+          "bonuses": { "type": "object" },
+          "duel_bonus": { "type": "boolean" },
+          "march_bonus": { "type": "boolean" },
+          "description_zh": { "type": "string" }
+        }
+      }
+    }
+  }
+}

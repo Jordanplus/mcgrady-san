@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "officers": [
+    {
+      "id": "liu_bei", "name_zh": "劉備", "courtesy_zh": "玄德", "gender": "M", "birth_year": 161, "death_year": 223,
+      "stats": { "war": 75, "int": 78, "pol": 82, "cha": 99 },
+      "home_city": "dai_xian",
+      "formations": ["he_yi", "fang_yuan", "ji_xing", "yu_lin"],
+      "skill_tree": [
+        { "skill_id": "encourage", "unlock_exp": 0 },
+        { "skill_id": "rally_calm", "unlock_exp": 4000 },
+        { "skill_id": "heal", "unlock_exp": 12000 },
+        { "skill_id": "inspire", "unlock_exp": 24000 },
+        { "skill_id": "forced_march", "unlock_exp": 38000 },
+        { "skill_id": "composed", "unlock_exp": 50000 }
+      ],
+      "valor": 800, "is_immortal_sage": false,
+      "art_profile": { "age_stages": ["youth", "prime", "elder"], "visual_archetype": "benevolent_shu_lord", "face_lock_required": true }
+    },
+    {
+      "id": "guan_yu", "name_zh": "關羽", "courtesy_zh": "雲長", "gender": "M", "birth_year": 160, "death_year": 219,
+      "stats": { "war": 98, "int": 83, "pol": 73, "cha": 96 },
+      "home_city": "dai_xian",
+      "formations": ["yan_yue", "feng_shi", "yu_lin", "he_yi", "chang_she", "shui_zhen"],
+      "skill_tree": [
+        { "skill_id": "fervor", "unlock_exp": 0 },
+        { "skill_id": "swift_attack", "unlock_exp": 5000 },
+        { "skill_id": "encourage", "unlock_exp": 14000 },
+        { "skill_id": "water_plot", "unlock_exp": 26000 },
+        { "skill_id": "peerless", "unlock_exp": 40000 },
+        { "skill_id": "composed", "unlock_exp": 52000 }
+      ],
+      "valor": 3500, "is_immortal_sage": false,
+      "art_profile": { "age_stages": ["youth", "prime", "elder"], "visual_archetype": "long_beard_jade_general", "face_lock_required": true }
+    },
+    {
+      "id": "zhang_fei", "name_zh": "張飛", "courtesy_zh": "翼德", "gender": "M", "birth_year": 167, "death_year": 221,
+      "stats": { "war": 99, "int": 45, "pol": 17, "cha": 44 },
+      "home_city": "dai_xian",
+      "formations": ["feng_shi", "yu_lin", "zhui_xing", "heng_e"],
+      "skill_tree": [
+        { "skill_id": "fervor", "unlock_exp": 0 },
+        { "skill_id": "swift_attack", "unlock_exp": 4000 },
+        { "skill_id": "encourage", "unlock_exp": 12000 },
+        { "skill_id": "peerless", "unlock_exp": 24000 },
+        { "skill_id": "ambush", "unlock_exp": 36000 },
+        { "skill_id": "forced_march", "unlock_exp": 48000 }
+      ],
+      "valor": 3000, "is_immortal_sage": false,
+      "art_profile": { "age_stages": ["youth", "prime", "elder"], "visual_archetype": "fierce_bearded_vanguard", "face_lock_required": true }
+    },
+    {
+      "id": "zhao_yun", "name_zh": "趙雲", "courtesy_zh": "子龍", "gender": "M", "birth_year": 168, "death_year": 229,
+      "stats": { "war": 98, "int": 88, "pol": 80, "cha": 95 },
+      "home_city": "beiping",
+      "formations": ["zhui_xing", "feng_shi", "yu_lin", "yan_yue", "chang_she", "he_yi"],
+      "skill_tree": [
+        { "skill_id": "swift_attack", "unlock_exp": 0 },
+        { "skill_id": "composed", "unlock_exp": 5000 },
+        { "skill_id": "horse_archer", "unlock_exp": 15000 },
+        { "skill_id": "forced_march", "unlock_exp": 28000 },
+        { "skill_id": "fervor", "unlock_exp": 40000 },
+        { "skill_id": "peerless", "unlock_exp": 52000 }
+      ],
+      "valor": 2800, "is_immortal_sage": false,
+      "art_profile": { "age_stages": ["youth", "prime", "elder"], "visual_archetype": "silver_spear_hero_general", "face_lock_required": true }
+    },
+    {
+      "id": "cao_cao", "name_zh": "曹操", "courtesy_zh": "孟德", "gender": "M", "birth_year": 155, "death_year": 220,
+      "stats": { "war": 82, "int": 97, "pol": 97, "cha": 98 },
+      "home_city": "chenliu",
+      "formations": ["yu_lin", "he_yi", "fang_yuan", "yan_xing", "heng_e", "feng_shi"],
+      "skill_tree": [
+        { "skill_id": "fire_plot", "unlock_exp": 0 },
+        { "skill_id": "confuse", "unlock_exp": 4000 },
+        { "skill_id": "formation_master", "unlock_exp": 12000 },
+        { "skill_id": "encourage", "unlock_exp": 24000 },
+        { "skill_id": "composed", "unlock_exp": 38000 },
+        { "skill_id": "inspire", "unlock_exp": 50000 }
+      ],
+      "valor": 4000, "is_immortal_sage": false,
+      "art_profile": { "age_stages": ["youth", "prime", "elder"], "visual_archetype": "wei_imperial_statesman", "face_lock_required": true }
+    },
+    {
+      "id": "zhuge_liang", "name_zh": "諸葛亮", "courtesy_zh": "孔明", "gender": "M", "birth_year": 181, "death_year": 234,
+      "stats": { "war": 42, "int": 100, "pol": 99, "cha": 96 },
+      "home_city": "xiangyang",
+      "formations": ["he_yi", "fang_yuan", "heng_e", "yan_xing", "chang_she", "ji_xing"],
+      "skill_tree": [
+        { "skill_id": "fire_plot", "unlock_exp": 0 },
+        { "skill_id": "confuse", "unlock_exp": 4000 },
+        { "skill_id": "weather_change", "unlock_exp": 12000 },
+        { "skill_id": "counter_plot", "unlock_exp": 24000 },
+        { "skill_id": "illusion", "unlock_exp": 38000 },
+        { "skill_id": "divination", "unlock_exp": 50000 }
+      ],
+      "valor": 1200, "is_immortal_sage": false,
+      "art_profile": { "age_stages": ["youth", "prime", "elder"], "visual_archetype": "feather_fan_grand_strategist", "face_lock_required": true }
+    },
+    {
+      "id": "zhou_yu", "name_zh": "周瑜", "courtesy_zh": "公瑾", "gender": "M", "birth_year": 175, "death_year": 210,
+      "stats": { "war": 78, "int": 97, "pol": 90, "cha": 97 },
+      "home_city": "lujiang",
+      "formations": ["shui_zhen", "he_yi", "yan_xing", "yu_lin", "fang_yuan"],
+      "skill_tree": [
+        { "skill_id": "fire_plot", "unlock_exp": 0 },
+        { "skill_id": "fire_arrow", "unlock_exp": 5000 },
+        { "skill_id": "water_god", "unlock_exp": 14000 },
+        { "skill_id": "confuse", "unlock_exp": 26000 },
+        { "skill_id": "counter_plot", "unlock_exp": 38000 },
+        { "skill_id": "inspire", "unlock_exp": 50000 }
+      ],
+      "valor": 2600, "is_immortal_sage": false,
+      "art_profile": { "age_stages": ["youth", "prime"], "visual_archetype": "wu_noble_admiral", "face_lock_required": true }
+    },
+    {
+      "id": "lv_bu", "name_zh": "呂布", "courtesy_zh": "奉先", "gender": "M", "birth_year": 161, "death_year": 199,
+      "stats": { "war": 100, "int": 31, "pol": 15, "cha": 62 },
+      "home_city": "jinyang",
+      "formations": ["feng_shi", "zhui_xing", "yu_lin", "yan_yue"],
+      "skill_tree": [
+        { "skill_id": "peerless", "unlock_exp": 0 },
+        { "skill_id": "swift_attack", "unlock_exp": 4000 },
+        { "skill_id": "horse_archer", "unlock_exp": 14000 },
+        { "skill_id": "fervor", "unlock_exp": 26000 },
+        { "skill_id": "forced_march", "unlock_exp": 38000 },
+        { "skill_id": "long_shot", "unlock_exp": 50000 }
+      ],
+      "valor": 5000, "is_immortal_sage": false,
+      "art_profile": { "age_stages": ["prime"], "visual_archetype": "pheasant_plume_war_god", "face_lock_required": true }
+    },
+    {
+      "id": "zhang_jiao", "name_zh": "張角", "courtesy_zh": "天公", "gender": "M", "birth_year": 140, "death_year": 184,
+      "stats": { "war": 38, "int": 91, "pol": 74, "cha": 92 },
+      "home_city": "ye",
+      "formations": ["ji_xing", "fang_yuan", "he_yi", "chang_she"],
+      "skill_tree": [
+        { "skill_id": "pray_rain", "unlock_exp": 0 },
+        { "skill_id": "sorcery", "unlock_exp": 6000 },
+        { "skill_id": "illusion", "unlock_exp": 16000 },
+        { "skill_id": "heal", "unlock_exp": 28000 },
+        { "skill_id": "weather_change", "unlock_exp": 40000 },
+        { "skill_id": "divination", "unlock_exp": 52000 }
+      ],
+      "valor": 1500, "is_immortal_sage": false,
+      "art_profile": { "age_stages": ["prime", "elder"], "visual_archetype": "yellow_turban_mystic", "face_lock_required": true }
+    },
+    {
+      "id": "he_jin", "name_zh": "何進", "courtesy_zh": "遂高", "gender": "M", "birth_year": 135, "death_year": 189,
+      "stats": { "war": 71, "int": 43, "pol": 67, "cha": 68 },
+      "home_city": "luoyang",
+      "formations": ["yu_lin", "he_yi", "fang_yuan", "heng_e"],
+      "skill_tree": [
+        { "skill_id": "encourage", "unlock_exp": 0 },
+        { "skill_id": "rockfall", "unlock_exp": 8000 },
+        { "skill_id": "rally_calm", "unlock_exp": 18000 },
+        { "skill_id": "formation_master", "unlock_exp": 30000 },
+        { "skill_id": "volley", "unlock_exp": 42000 },
+        { "skill_id": "inspire", "unlock_exp": 54000 }
+      ],
+      "valor": 4020, "is_immortal_sage": false,
+      "art_profile": { "age_stages": ["prime", "elder"], "visual_archetype": "han_court_grand_general", "face_lock_required": false }
+    },
+    {
+      "id": "hua_tuo", "name_zh": "華佗", "courtesy_zh": "元化", "gender": "M", "birth_year": 145, "death_year": 250,
+      "stats": { "war": 22, "int": 88, "pol": 85, "cha": 94 },
+      "home_city": "qiao",
+      "formations": ["ji_xing", "gou_xing", "fang_yuan"],
+      "skill_tree": [
+        { "skill_id": "heal", "unlock_exp": 0 },
+        { "skill_id": "rally_calm", "unlock_exp": 3000 },
+        { "skill_id": "immortal_art", "unlock_exp": 10000 },
+        { "skill_id": "extinguish", "unlock_exp": 20000 },
+        { "skill_id": "composed", "unlock_exp": 32000 },
+        { "skill_id": "divination", "unlock_exp": 46000 }
+      ],
+      "valor": 0, "is_immortal_sage": true,
+      "art_profile": { "age_stages": ["elder"], "visual_archetype": "wandering_han_physician", "face_lock_required": true }
+    },
+    {
+      "id": "zuo_ci", "name_zh": "左慈", "courtesy_zh": "元放", "gender": "M", "birth_year": 120, "death_year": 260,
+      "stats": { "war": 18, "int": 98, "pol": 80, "cha": 90 },
+      "home_city": "lujiang",
+      "formations": ["ji_xing", "chang_she", "fang_yuan", "he_yi"],
+      "skill_tree": [
+        { "skill_id": "immortal_art", "unlock_exp": 0 },
+        { "skill_id": "illusion", "unlock_exp": 4000 },
+        { "skill_id": "sorcery", "unlock_exp": 10000 },
+        { "skill_id": "weather_change", "unlock_exp": 20000 },
+        { "skill_id": "divination", "unlock_exp": 30000 },
+        { "skill_id": "counter_plot", "unlock_exp": 45000 }
+      ],
+      "valor": 0, "is_immortal_sage": true,
+      "art_profile": { "age_stages": ["elder"], "visual_archetype": "taoist_immortal_hermit", "face_lock_required": true }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "events": [
+    {
+      "id": "peach_garden_oath",
+      "name_zh": "桃園結義",
+      "conditions": {
+        "year": 184,
+        "month": 3,
+        "city_id": "dai_xian",
+        "required_officers_same_city": ["liu_bei", "guan_yu", "zhang_fei"]
+      },
+      "effects": [
+        { "type": "set_loyalty", "targets": ["guan_yu", "zhang_fei"], "value": 100 },
+        { "type": "add_fame", "target_ruler": "liu_bei", "delta": 30 }
+      ],
+      "cg_asset": "events/peach_garden_oath.png",
+      "summary_zh": "劉備、關羽、張飛於涿郡桃園結為異姓兄弟，誓同生死、匡扶漢室。"
+    },
+    {
+      "id": "anti_dong_zhuo",
+      "name_zh": "反董卓同盟",
+      "conditions": {
+        "year": 190,
+        "month": 1,
+        "required_rulers": ["cao_cao", "liu_bei"]
+      },
+      "effects": [
+        { "type": "form_alliance", "months": 12 },
+        { "type": "add_fame", "target_ruler": "cao_cao", "delta": 25 }
+      ],
+      "cg_asset": "events/anti_dong_zhuo.png",
+      "summary_zh": "關東諸侯響應矯詔會盟，共討專權亂政之董卓。"
+    }
+  ]
+}

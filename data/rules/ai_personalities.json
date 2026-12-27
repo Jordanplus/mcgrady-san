@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "difficulty_profiles": {
+    "easy": {
+      "name_zh": "初級",
+      "enable_influence_maps": false,
+      "enable_combo_planner": false,
+      "enable_granary_raid": false,
+      "enable_anti_snowball_coalition": false,
+      "enable_anti_bait_duel": false,
+      "rollout_depth": 0,
+      "domestic_efficiency_mult": 1.0
+    },
+    "normal": {
+      "name_zh": "中級",
+      "enable_influence_maps": true,
+      "enable_combo_planner": false,
+      "enable_granary_raid": false,
+      "enable_anti_snowball_coalition": false,
+      "enable_anti_bait_duel": false,
+      "rollout_depth": 0,
+      "domestic_efficiency_mult": 1.0
+    },
+    "hard": {
+      "name_zh": "高級",
+      "enable_influence_maps": true,
+      "enable_combo_planner": true,
+      "enable_granary_raid": true,
+      "enable_anti_snowball_coalition": true,
+      "enable_anti_bait_duel": true,
+      "rollout_depth": 1,
+      "domestic_efficiency_mult": 1.0
+    },
+    "super_pk": {
+      "name_zh": "超級（PK）",
+      "enable_influence_maps": true,
+      "enable_combo_planner": true,
+      "enable_granary_raid": true,
+      "enable_anti_snowball_coalition": true,
+      "enable_anti_bait_duel": true,
+      "rollout_depth": 2,
+      "domestic_efficiency_mult": 1.15
+    }
+  },
+  "personalities": [
+    {
+      "id": "caocao_hegemon",
+      "name_zh": "霸道機變",
+      "archetype_zh": "善用計謀離間、多線抓弱點與精銳投資，關鍵時刻願犧牲名聲換勝機。",
+      "example_rulers": ["cao_cao"],
+      "weights": { "aggression": 0.78, "scheme_bias": 0.90, "diplomacy_trust": 0.40, "fame_care": 0.55, "duel_pride": 0.25, "dynasty_focus": 0.70, "elite_investment": 0.92 }
+    },
+    {
+      "id": "liubei_benevolent",
+      "name_zh": "王道仁義",
+      "archetype_zh": "重視名聲與民忠、絕不掠奪斬俘，積極巡查結盟與和親守義。",
+      "example_rulers": ["liu_bei"],
+      "weights": { "aggression": 0.55, "scheme_bias": 0.45, "diplomacy_trust": 0.92, "fame_care": 0.96, "duel_pride": 0.50, "dynasty_focus": 0.78, "elite_investment": 0.72 }
+    },
+    {
+      "id": "sunquan_maritime",
+      "name_zh": "江東聯橫",
+      "archetype_zh": "善用長江水師與合縱外交牽制北方強權，穩固內廷聯姻。",
+      "example_rulers": ["sun_quan", "sun_ce"],
+      "weights": { "aggression": 0.58, "scheme_bias": 0.72, "diplomacy_trust": 0.70, "fame_care": 0.75, "duel_pride": 0.40, "dynasty_focus": 0.85, "elite_investment": 0.88 }
+    },
+    {
+      "id": "lvbu_berserker",
+      "name_zh": "狂戰孤狼",
+      "archetype_zh": "極高侵略性與單挑自尊，偏愛鋒矢陷陣硬撞，但外交與謀略短視。",
+      "example_rulers": ["lv_bu"],
+      "weights": { "aggression": 0.96, "scheme_bias": 0.20, "diplomacy_trust": 0.18, "fame_care": 0.22, "duel_pride": 0.98, "dynasty_focus": 0.45, "elite_investment": 0.80 }
+    },
+    {
+      "id": "yuanshao_aristocrat",
+      "name_zh": "大族穩健",
+      "archetype_zh": "注重門第名聲與內廷和諧，大軍集結完備方出擊，節奏較謹慎。",
+      "example_rulers": ["yuan_shao"],
+      "weights": { "aggression": 0.50, "scheme_bias": 0.48, "diplomacy_trust": 0.65, "fame_care": 0.86, "duel_pride": 0.45, "dynasty_focus": 0.90, "elite_investment": 0.78 }
+    },
+    {
+      "id": "dongzhuo_tyrant",
+      "name_zh": "暴虐專權",
+      "archetype_zh": "極高侵略性、敢強制徵兵掠奪，幾乎不在意名聲與外交信譽。",
+      "example_rulers": ["dong_zhuo"],
+      "weights": { "aggression": 0.92, "scheme_bias": 0.60, "diplomacy_trust": 0.10, "fame_care": 0.08, "duel_pride": 0.65, "dynasty_focus": 0.60, "elite_investment": 0.82 }
+    },
+    {
+      "id": "zhuge_mastermind",
+      "name_zh": "運籌奇正",
+      "archetype_zh": "極致謀略、名聲與陣型器械協同，極少無謀冒進或浪費兵力。",
+      "example_rulers": ["zhuge_liang"],
+      "weights": { "aggression": 0.62, "scheme_bias": 0.96, "diplomacy_trust": 0.85, "fame_care": 0.92, "duel_pride": 0.15, "dynasty_focus": 0.65, "elite_investment": 0.94 }
+    },
+    {
+      "id": "zhangjiao_zealot",
+      "name_zh": "黃巾狂熱",
+      "archetype_zh": "高侵略與奇術偏好，擅長動員人海並發起亂軍與妖幻戰術。",
+      "example_rulers": ["zhang_jiao"],
+      "weights": { "aggression": 0.85, "scheme_bias": 0.84, "diplomacy_trust": 0.25, "fame_care": 0.35, "duel_pride": 0.35, "dynasty_focus": 0.30, "elite_investment": 0.60 }
+    }
+  ]
+}

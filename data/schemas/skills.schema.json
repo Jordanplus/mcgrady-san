@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "san5/skills.schema.json",
+  "title": "San5PK Skills Schema",
+  "type": "object",
+  "required": ["schema_version", "officer_skills", "wall_hidden_skills"],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "officer_skills": {
+      "type": "array",
+      "minItems": 32,
+      "maxItems": 32,
+      "items": { "$ref": "#/$defs/skill" }
+    },
+    "wall_hidden_skills": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": { "$ref": "#/$defs/skill" }
+    }
+  },
+  "$defs": {
+    "skill": {
+      "type": "object",
+      "required": ["id", "name_zh", "category", "is_passive", "stamina_cost", "range", "weather_req", "classic_effect"],
+      "properties": {
+        "id": { "type": "string" },
+        "name_zh": { "type": "string" },
+        "category": { "enum": ["fire_weather", "tactics", "water_sorcery", "support", "passive_unit", "wall_hidden"] },
+        "is_passive": { "type": "boolean" },
+        "stamina_cost": { "type": "integer", "minimum": 0 },
+        "range": { "type": "integer", "minimum": 0 },
+        "weather_req": { "type": "string" },
+        "wall_def_req": { "type": "integer", "minimum": 0 },
+        "fame_req": { "type": "integer", "minimum": 0 },
+        "classic_effect": { "type": "string" },
+        "realistic_override": { "type": ["string", "null"] }
+      }
+    }
+  }
+}

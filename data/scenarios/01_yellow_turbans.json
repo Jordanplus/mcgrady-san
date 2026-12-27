@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "yellow_turbans_184",
+  "name_zh": "黃巾之亂",
+  "year": 184,
+  "month": 1,
+  "is_pk_extra": false,
+  "factions": [
+    {
+      "id": "han_he_jin",
+      "name_zh": "大漢（何進）",
+      "ruler_id": "he_jin",
+      "color_hex": "#C8A24D",
+      "fame": 680,
+      "cities": ["luoyang", "hongnong", "changan"],
+      "officers": ["he_jin"]
+    },
+    {
+      "id": "yellow_turbans",
+      "name_zh": "黃巾軍（張角）",
+      "ruler_id": "zhang_jiao",
+      "color_hex": "#D4B12A",
+      "fame": 450,
+      "cities": ["ye", "nanpi", "pingyuan"],
+      "officers": ["zhang_jiao"]
+    },
+    {
+      "id": "liu_bei_volunteers",
+      "name_zh": "劉備軍",
+      "ruler_id": "liu_bei",
+      "color_hex": "#3C8A4B",
+      "fame": 420,
+      "cities": ["dai_xian"],
+      "officers": ["liu_bei", "guan_yu", "zhang_fei"]
+    },
+    {
+      "id": "cao_cao_han",
+      "name_zh": "曹操軍",
+      "ruler_id": "cao_cao",
+      "color_hex": "#3A5F9A",
+      "fame": 520,
+      "cities": ["chenliu"],
+      "officers": ["cao_cao"]
+    }
+  ]
+}

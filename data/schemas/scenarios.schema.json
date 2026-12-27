@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "san5/scenarios.schema.json",
+  "title": "San5PK Scenario Schema",
+  "type": "object",
+  "required": ["schema_version", "id", "name_zh", "year", "month", "is_pk_extra", "factions"],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "id": { "type": "string" },
+    "name_zh": { "type": "string" },
+    "year": { "type": "integer" },
+    "month": { "type": "integer", "minimum": 1, "maximum": 12 },
+    "is_pk_extra": { "type": "boolean" },
+    "factions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name_zh", "ruler_id", "color_hex", "fame", "cities", "officers"],
+        "properties": {
+          "id": { "type": "string" },
+          "name_zh": { "type": "string" },
+          "ruler_id": { "type": "string" },
+          "color_hex": { "type": "string" },
+          "fame": { "type": "integer", "minimum": 0, "maximum": 1000 },
+          "cities": { "type": "array", "items": { "type": "string" } },
+          "officers": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}

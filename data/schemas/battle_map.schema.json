@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "san5/battle_map.schema.json",
+  "title": "San5PK Pointy-Top Hex Grid Battle Map Schema",
+  "type": "object",
+  "required": ["schema_version", "id", "name_zh", "grid_type", "width", "height", "legend", "rows", "structures", "deploy_zones"],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "id": { "type": "string" },
+    "name_zh": { "type": "string" },
+    "grid_type": { "const": "hex_pointy_top" },
+    "storage_layout": { "enum": ["odd_r_offset", "even_r_offset"] },
+    "width": { "type": "integer", "minimum": 8 },
+    "height": { "type": "integer", "minimum": 8 },
+    "legend": { "type": "object" },
+    "rows": { "type": "array", "items": { "type": "string" } },
+    "structures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type", "x", "y"],
+        "properties": {
+          "type": { "enum": ["main_castle", "gate", "granary", "pass"] },
+          "x": { "type": "integer" },
+          "y": { "type": "integer" },
+          "label_zh": { "type": "string" }
+        }
+      }
+    },
+    "deploy_zones": {
+      "type": "object",
+      "required": ["attacker", "defender"],
+      "properties": {
+        "attacker": { "type": "array" },
+        "defender": { "type": "array" }
+      }
+    }
+  }
+}

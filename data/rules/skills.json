@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "officer_skills": [
+    { "id": "fire_plot", "name_zh": "火計", "category": "fire_weather", "is_passive": false, "stamina_cost": 25, "range": 1, "weather_req": "not_rain", "classic_effect": "對鄰格放火並順風蔓延造成燒傷。", "realistic_override": null },
+    { "id": "extinguish", "name_zh": "滅火", "category": "fire_weather", "is_passive": false, "stamina_cost": 20, "range": 1, "weather_req": "any", "classic_effect": "撲滅周圍火勢。", "realistic_override": null },
+    { "id": "pray_rain", "name_zh": "祈雨", "category": "fire_weather", "is_passive": false, "stamina_cost": 30, "range": 0, "weather_req": "any", "classic_effect": "將天氣變更為雨或豪雨。", "realistic_override": "disabled_in_realistic" },
+    { "id": "weather_change", "name_zh": "天變", "category": "fire_weather", "is_passive": false, "stamina_cost": 30, "range": 0, "weather_req": "any", "classic_effect": "自由變更天氣為晴/陰/雨/豪雨。", "realistic_override": "weather_forecast_only" },
+    { "id": "fire_arrow", "name_zh": "火箭", "category": "fire_weather", "is_passive": false, "stamina_cost": 0, "range": 3, "weather_req": "dry", "classic_effect": "晴/陰天提升弓傷 50% 並機率點燃目標格。", "realistic_override": null },
+
+    { "id": "confuse", "name_zh": "混亂", "category": "tactics", "is_passive": false, "stamina_cost": 30, "range": 2, "weather_req": "any", "classic_effect": "使敵軍無法行動（沉著免疫）。", "realistic_override": null },
+    { "id": "discord", "name_zh": "內鬨", "category": "tactics", "is_passive": false, "stamina_cost": 30, "range": 2, "weather_req": "any", "classic_effect": "使敵軍與相鄰敵軍互相攻擊。", "realistic_override": null },
+    { "id": "rally_calm", "name_zh": "收拾", "category": "tactics", "is_passive": false, "stamina_cost": 20, "range": 1, "weather_req": "any", "classic_effect": "解除友軍混亂狀態。", "realistic_override": null },
+    { "id": "ambush", "name_zh": "伏兵", "category": "tactics", "is_passive": false, "stamina_cost": 30, "range": 2, "weather_req": "any", "classic_effect": "對森林中敵軍發動突襲大損兵力。", "realistic_override": null },
+    { "id": "rockfall", "name_zh": "落石", "category": "tactics", "is_passive": false, "stamina_cost": 30, "range": 1, "weather_req": "any", "classic_effect": "守城方對貼牆敵軍砸下滾石。", "realistic_override": null },
+    { "id": "landslide", "name_zh": "落砂", "category": "tactics", "is_passive": false, "stamina_cost": 40, "range": 2, "weather_req": "any", "classic_effect": "對山地敵軍造成落石/砂崩傷害。", "realistic_override": null },
+
+    { "id": "water_plot", "name_zh": "水計", "category": "water_sorcery", "is_passive": false, "stamina_cost": 50, "range": 2, "weather_req": "any", "classic_effect": "對河川水域敵軍造成大量損傷。", "realistic_override": null },
+    { "id": "divination", "name_zh": "占卜", "category": "water_sorcery", "is_passive": false, "stamina_cost": 25, "range": 0, "weather_req": "any", "classic_effect": "隨機觸發吉凶、雷擊、退兵、增壽等效果。", "realistic_override": "scout_report_only" },
+    { "id": "immortal_art", "name_zh": "仙術", "category": "water_sorcery", "is_passive": false, "stamina_cost": 50, "range": 0, "weather_req": "any", "classic_effect": "恢復全軍所有傷兵並機率再動。", "realistic_override": "field_hospital_heal_50pct" },
+    { "id": "illusion", "name_zh": "幻術", "category": "water_sorcery", "is_passive": false, "stamina_cost": 60, "range": 3, "weather_req": "any", "classic_effect": "大範圍轟炸敵軍並使其群體混亂。", "realistic_override": "feint_ambush_confuse_area" },
+    { "id": "sorcery", "name_zh": "妖術", "category": "water_sorcery", "is_passive": false, "stamina_cost": 60, "range": 3, "weather_req": "any", "classic_effect": "大範圍損兵並暴降敵訓練與士氣。", "realistic_override": "war_drum_morale_drop" },
+
+    { "id": "encourage", "name_zh": "鼓舞", "category": "support", "is_passive": false, "stamina_cost": 25, "range": 1, "weather_req": "any", "classic_effect": "自身士氣 +30，相鄰友軍 +15。", "realistic_override": null },
+    { "id": "heal", "name_zh": "治療", "category": "support", "is_passive": false, "stamina_cost": 35, "range": 1, "weather_req": "any", "classic_effect": "恢復周圍友軍傷兵。", "realistic_override": null },
+    { "id": "inspire", "name_zh": "激勵", "category": "support", "is_passive": false, "stamina_cost": 60, "range": 0, "weather_req": "any", "classic_effect": "提升我方全軍士氣 +30。", "realistic_override": null },
+
+    { "id": "rattan_armor", "name_zh": "藤甲", "category": "passive_unit", "is_passive": true, "stamina_cost": 0, "range": 0, "weather_req": "any", "classic_effect": "物防/弓防大幅上升且水域靈活，極度懼火。", "realistic_override": null },
+    { "id": "peerless", "name_zh": "無雙", "category": "passive_unit", "is_passive": true, "stamina_cost": 0, "range": 0, "weather_req": "any", "classic_effect": "遭多隊圍攻或鶴翼齊攻時大幅減傷。", "realistic_override": null },
+    { "id": "composed", "name_zh": "沉著", "category": "passive_unit", "is_passive": true, "stamina_cost": 0, "range": 0, "weather_req": "any", "classic_effect": "免疫混亂計略。", "realistic_override": null },
+    { "id": "water_god", "name_zh": "水神", "category": "passive_unit", "is_passive": true, "stamina_cost": 0, "range": 0, "weather_req": "any", "classic_effect": "強化水戰水計且水上免疫火攻。", "realistic_override": null },
+    { "id": "counter_plot", "name_zh": "反計", "category": "passive_unit", "is_passive": true, "stamina_cost": 0, "range": 0, "weather_req": "any", "classic_effect": "遭計謀攻擊時機率反彈給施法者。", "realistic_override": null },
+    { "id": "return_shot", "name_zh": "回射", "category": "passive_unit", "is_passive": true, "stamina_cost": 0, "range": 0, "weather_req": "any", "classic_effect": "遭弓箭攻擊且對方在射程內時自動反擊。", "realistic_override": null },
+    { "id": "forced_march", "name_zh": "強行", "category": "passive_unit", "is_passive": true, "stamina_cost": 0, "range": 0, "weather_req": "any", "classic_effect": "行軍加速，援軍大幅提前抵達戰場。", "realistic_override": null },
+    { "id": "formation_master", "name_zh": "佈陣", "category": "passive_unit", "is_passive": true, "stamina_cost": 0, "range": 0, "weather_req": "any", "classic_effect": "強化陣型在戰場上的攻防效率。", "realistic_override": null },
+    { "id": "horse_archer", "name_zh": "騎射", "category": "passive_unit", "is_passive": true, "stamina_cost": 0, "range": 0, "weather_req": "any", "classic_effect": "騎兵陣型亦可使用弓箭遠程射擊。", "realistic_override": null },
+    { "id": "volley", "name_zh": "亂箭", "category": "passive_unit", "is_passive": true, "stamina_cost": 0, "range": 0, "weather_req": "any", "classic_effect": "強化弓箭殺傷與齊射判定。", "realistic_override": null },
+    { "id": "fervor", "name_zh": "奮發", "category": "passive_unit", "is_passive": true, "stamina_cost": 0, "range": 0, "weather_req": "any", "classic_effect": "提升近距離混戰攻擊爆發力。", "realistic_override": null },
+    { "id": "long_shot", "name_zh": "遠箭", "category": "passive_unit", "is_passive": true, "stamina_cost": 0, "range": 0, "weather_req": "any", "classic_effect": "弓箭射程 +1 格。", "realistic_override": null },
+    { "id": "swift_attack", "name_zh": "速攻", "category": "passive_unit", "is_passive": true, "stamina_cost": 0, "range": 0, "weather_req": "any", "classic_effect": "大幅提升機動力與突擊節奏。", "realistic_override": null }
+  ],
+  "wall_hidden_skills": [
+    { "id": "fire_wall", "name_zh": "火壁", "category": "wall_hidden", "is_passive": false, "stamina_cost": 30, "range": 8, "weather_req": "not_rain", "wall_def_req": 800, "fame_req": 900, "classic_effect": "射程 8 格直線火牆，無差別燃燒。", "realistic_override": "oil_trench_fire_range_4" },
+    { "id": "orochi_slash", "name_zh": "大蛇薙", "category": "wall_hidden", "is_passive": false, "stamina_cost": 50, "range": 7, "weather_req": "not_rain", "wall_def_req": 900, "fame_req": 900, "classic_effect": "固定四選一方向扇形火波，最遠 7 格。", "realistic_override": "disabled_in_realistic" },
+    { "id": "meteor", "name_zh": "隕石", "category": "wall_hidden", "is_passive": false, "stamina_cost": 80, "range": 8, "weather_req": "not_rain", "wall_def_req": 900, "fame_req": 900, "classic_effect": "最遠 8 格落點，半徑 3 格全面天火。", "realistic_override": "disabled_in_realistic" },
+    { "id": "lightning", "name_zh": "雷光", "category": "wall_hidden", "is_passive": false, "stamina_cost": 80, "range": 3, "weather_req": "rain_only", "wall_def_req": 950, "fame_req": 900, "classic_effect": "限雨天，半徑 3 格只傷敵軍並削兵一半附混亂。", "realistic_override": "disabled_in_realistic" }
+  ]
+}

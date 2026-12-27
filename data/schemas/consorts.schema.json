@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "san5/consorts.schema.json",
+  "title": "San5PK Dynasty & Harem Consorts Schema",
+  "type": "object",
+  "required": ["schema_version", "consorts"],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "consorts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id", "name_zh", "title_zh", "birth_year", "home_city",
+          "initial_ruler_id", "stats", "personality", "talent_school",
+          "inheritable_skills", "art_profile"
+        ],
+        "properties": {
+          "id": { "type": "string" },
+          "name_zh": { "type": "string" },
+          "title_zh": { "type": "string" },
+          "birth_year": { "type": "integer" },
+          "home_city": { "type": "string" },
+          "initial_ruler_id": { "type": ["string", "null"] },
+          "stats": {
+            "type": "object",
+            "required": ["war", "int", "pol", "cha"],
+            "properties": {
+              "war": { "type": "integer", "minimum": 1, "maximum": 100 },
+              "int": { "type": "integer", "minimum": 1, "maximum": 100 },
+              "pol": { "type": "integer", "minimum": 1, "maximum": 100 },
+              "cha": { "type": "integer", "minimum": 1, "maximum": 100 }
+            }
+          },
+          "personality": { "enum": ["gentle", "fierce", "scholarly", "lively", "aloof"] },
+          "talent_school": { "enum": ["military_tactics", "craft_artifice", "statecraft", "arts_music", "medicine", "frontier"] },
+          "inheritable_skills": { "type": "array", "minItems": 1, "maxItems": 6, "items": { "type": "string" } },
+          "historical_tier": { "enum": ["A_named", "A_unnamed", "B", "C_public"] },
+          "mode_availability": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "enum": ["classic_pk", "realistic"] }
+          },
+          "historical_note_zh": { "type": "string" },
+          "art_profile": {
+            "type": "object",
+            "required": ["visual_archetype", "face_lock_required"],
+            "properties": {
+              "visual_archetype": { "type": "string" },
+              "face_lock_required": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

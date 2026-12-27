@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "san5/ranks.schema.json",
+  "title": "San5PK Fame Commands & General Ranks Schema",
+  "type": "object",
+  "required": ["schema_version", "fame_commands", "general_ranks"],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "fame_commands": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["min_fame", "max_fame", "commands"],
+        "properties": {
+          "min_fame": { "type": "integer" },
+          "max_fame": { "type": "integer" },
+          "commands": { "type": "integer", "minimum": 3, "maximum": 10 }
+        }
+      }
+    },
+    "general_ranks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name_zh", "max_troops", "required_valor", "unique_per_faction"],
+        "properties": {
+          "id": { "type": "string" },
+          "name_zh": { "type": "string" },
+          "max_troops": { "type": "integer", "minimum": 5000, "maximum": 20000 },
+          "required_valor": { "type": "integer", "minimum": 0 },
+          "unique_per_faction": { "type": "boolean" },
+          "verified_in_video": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "treasures": [
+    { "id": "red_hare", "name_zh": "赤兔馬", "category": "horse", "bonuses": { "mobility": 2 }, "duel_bonus": false, "march_bonus": true, "description_zh": "日行千里之名駒，賦予行軍加速與強行撤退優勢。" },
+    { "id": "dilu_horse", "name_zh": "的盧", "category": "horse", "bonuses": { "mobility": 1 }, "duel_bonus": false, "march_bonus": true, "description_zh": "躍馬檀溪之良駒，提升戰場撤退與行軍速度。" },
+    { "id": "yitian_sword", "name_zh": "倚天劍", "category": "weapon", "bonuses": { "war": 10 }, "duel_bonus": true, "march_bonus": false, "description_zh": "曹操佩劍，單挑時大幅提高勝率與必殺威脅。" },
+    { "id": "qinggang_sword", "name_zh": "青釭劍", "category": "weapon", "bonuses": { "war": 8 }, "duel_bonus": true, "march_bonus": false, "description_zh": "削鐵如泥之神劍，單挑時大幅提高勝率。" },
+    { "id": "sky_piercer", "name_zh": "方天畫戟", "category": "weapon", "bonuses": { "war": 8 }, "duel_bonus": false, "march_bonus": false, "description_zh": "呂布愛用之重戟，大幅提升武力值。" },
+    { "id": "green_dragon_blade", "name_zh": "青龍偃月刀", "category": "weapon", "bonuses": { "war": 7 }, "duel_bonus": false, "march_bonus": false, "description_zh": "關羽神兵，彰顯武聖威名。" },
+    { "id": "art_of_war", "name_zh": "孫子兵法", "category": "book_military", "bonuses": { "int": 10 }, "duel_bonus": false, "march_bonus": false, "description_zh": "兵家聖典，提升計謀與軍略造詣。" },
+    { "id": "taiping_scroll", "name_zh": "太平要術", "category": "book_military", "bonuses": { "int": 6, "cha": 6 }, "duel_bonus": false, "march_bonus": false, "description_zh": "南華所授奇書，蘊含呼風喚雨之術。" },
+    { "id": "imperial_seal", "name_zh": "玉璽", "category": "seal", "bonuses": { "cha": 10, "fame_monthly": 5 }, "duel_bonus": false, "march_bonus": false, "description_zh": "傳國璽印，持之可穩步提升君主名聲與魅力。" },
+    { "id": "qingnang_book", "name_zh": "青囊書", "category": "book_medical", "bonuses": { "pol": 4, "heal_on_grant": 1 }, "duel_bonus": false, "march_bonus": false, "description_zh": "華佗醫典，賞賜生病武將可令其迅速康復。" }
+  ]
+}

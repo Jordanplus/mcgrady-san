@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "san5/officers.schema.json",
+  "title": "San5PK Officers Schema",
+  "type": "object",
+  "required": ["schema_version", "officers"],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "officers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id", "name_zh", "courtesy_zh", "gender", "birth_year", "death_year",
+          "stats", "home_city", "formations", "skill_tree", "valor",
+          "is_immortal_sage", "art_profile"
+        ],
+        "properties": {
+          "id": { "type": "string" },
+          "name_zh": { "type": "string" },
+          "courtesy_zh": { "type": "string" },
+          "gender": { "enum": ["M", "F"] },
+          "birth_year": { "type": "integer" },
+          "death_year": { "type": "integer" },
+          "stats": {
+            "type": "object",
+            "required": ["war", "int", "pol", "cha"],
+            "properties": {
+              "war": { "type": "integer", "minimum": 1, "maximum": 100 },
+              "int": { "type": "integer", "minimum": 1, "maximum": 100 },
+              "pol": { "type": "integer", "minimum": 1, "maximum": 100 },
+              "cha": { "type": "integer", "minimum": 1, "maximum": 100 }
+            }
+          },
+          "home_city": { "type": "string" },
+          "formations": { "type": "array", "items": { "type": "string" } },
+          "skill_tree": {
+            "type": "array",
+            "maxItems": 6,
+            "items": {
+              "type": "object",
+              "required": ["skill_id", "unlock_exp"],
+              "properties": {
+                "skill_id": { "type": "string" },
+                "unlock_exp": { "type": "integer", "minimum": 0, "maximum": 60000 }
+              }
+            }
+          },
+          "valor": { "type": "integer", "minimum": 0 },
+          "is_immortal_sage": { "type": "boolean" },
+          "art_profile": {
+            "type": "object",
+            "required": ["age_stages", "visual_archetype", "face_lock_required"],
+            "properties": {
+              "age_stages": { "type": "array", "items": { "enum": ["youth", "prime", "elder"] } },
+              "visual_archetype": { "type": "string" },
+              "face_lock_required": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

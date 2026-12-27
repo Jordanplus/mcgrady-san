@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "battle": {
+    "grid_type": "hex_pointy_top",
+    "coord_system": "axial_cube_with_oddr_storage",
+    "max_days": 30,
+    "directions": [
+      { "id": 0, "code": "E",  "name_zh": "東",   "dq": 1,  "dr": 0  },
+      { "id": 1, "code": "NE", "name_zh": "東北", "dq": 1,  "dr": -1 },
+      { "id": 2, "code": "NW", "name_zh": "西北", "dq": 0,  "dr": -1 },
+      { "id": 3, "code": "W",  "name_zh": "西",   "dq": -1, "dr": 0  },
+      { "id": 4, "code": "SW", "name_zh": "西南", "dq": -1, "dr": 1  },
+      { "id": 5, "code": "SE", "name_zh": "東南", "dq": 0,  "dr": 1  }
+    ],
+    "direction_damage_multiplier": {
+      "front": 1.0,
+      "front_flank": 1.15,
+      "rear_flank": 1.25,
+      "rear": 1.4
+    },
+    "weathers": ["sunny", "cloudy", "rain", "storm"],
+    "winds": ["E", "NE", "NW", "W", "SW", "SE"],
+    "max_troops_per_unit": 20000,
+    "default_unranked_max_troops": 8000,
+    "max_attack_units": 5,
+    "max_defend_units": 5
+  },
+  "strategic": {
+    "fame_min": 0,
+    "fame_max": 1000,
+    "exp_max": 60000,
+    "strategist_min_int": 90,
+    "strategist_min_pol": 80,
+    "council_min_departments": 4,
+    "council_month": 1,
+    "departments": ["military", "personnel", "domestic", "diplomacy", "scheme", "special"],
+    "seasons": [
+      { "id": "spring", "name_zh": "春", "months": [3, 4, 5] },
+      { "id": "summer", "name_zh": "夏", "months": [6, 7, 8] },
+      { "id": "autumn", "name_zh": "秋", "months": [9, 10, 11] },
+      { "id": "winter", "name_zh": "冬", "months": [12, 1, 2] }
+    ]
+  },
+  "pk_wall_skills": {
+    "min_fame": 900,
+    "thresholds": {
+      "fire_wall": 800,
+      "orochi_slash": 900,
+      "meteor": 900,
+      "lightning": 950
+    }
+  },
+  "dynasty_harem": {
+    "enabled_by_default": true,
+    "banquet_action_points": 20,
+    "banquet_cost_per_consort": 500,
+    "gestation_months": 10,
+    "adult_age": 15,
+    "tutor_start_age": 8,
+    "child_female_ratio": 0.5,
+    "princess_commission_min_stat": 75,
+    "allow_female_heir": true,
+    "neglect_warning_months": 18,
+    "neglect_min_consorts": 3,
+    "marriage_alliance_months": 48,
+    "capture_release_fame_delta": 25,
+    "capture_take_consort_fame_delta": -35,
+    "inheritance_weights": {
+      "father": 0.45,
+      "mother": 0.35,
+      "capital_culture": 0.10
+    }
+  },
+  "fog_of_war": {
+    "enabled_by_default": true,
+    "base_vision_range": 3,
+    "forest_blocks_los": true,
+    "highland_vision_bonus": 1,
+    "cavalry_vision_bonus": 1
+  },
+  "seasonal_tactics": {
+    "spring_water_bonus_mult": 1.2,
+    "summer_heavy_rain_chance": 0.35,
+    "autumn_fire_spread_bonus_mult": 1.2,
+    "winter_march_supply_mult": 1.3,
+    "winter_north_river_freeze": true
+  },
+  "replay_and_camera": {
+    "format_version": 1,
+    "extension": ".msanreplay",
+    "action_cam_default_enabled": true,
+    "crisis_bgm_remaining_days": 5
+  },
+  "endgame": {
+    "viceroy_unlock_cities": 8,
+    "surrender_min_fame": 950,
+    "surrender_force_ratio": 5.0,
+    "hegemon_city_threshold": 20
+  },
+  "game_modes": {
+    "classic_pk": {
+      "name_zh": "經典演義模式",
+      "allow_supernatural_skills": true,
+      "allow_wall_hidden_skills": true,
+      "allow_immortal_sages": true,
+      "allow_classic_duel_bait": true,
+      "enable_dynasty_harem_default": true
+    },
+    "realistic": {
+      "name_zh": "寫實史實模式",
+      "allow_supernatural_skills": false,
+      "allow_wall_hidden_skills": false,
+      "allow_immortal_sages": false,
+      "allow_classic_duel_bait": false,
+      "enable_dynasty_harem_default": true
+    }
+  }
+}

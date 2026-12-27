@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "princesses": [
+    {
+      "id": "princess_qinghe", "name_zh": "清河長公主", "historical_title_zh": "清河長公主",
+      "father_key": "cao_cao", "father_name_zh": "曹操", "relation_type": "daughter",
+      "birth_year": 178, "home_city": "chenliu", "historical_tier": "A_named",
+      "mode_availability": ["classic_pk", "realistic"],
+      "stats": { "war": 22, "int": 76, "pol": 82, "cha": 88 },
+      "personality": "aloof", "talent_school": "statecraft",
+      "inheritable_skills": ["composed", "encourage", "rally_calm"],
+      "historical_note_zh": "曹操長女（劉夫人所生），嫁夏侯惇之子夏侯楙。",
+      "art_profile": { "visual_archetype": "wei_eldest_imperial_princess", "face_lock_required": false }
+    },
+    {
+      "id": "cao_xian", "name_zh": "曹憲", "historical_title_zh": "貴人",
+      "father_key": "cao_cao", "father_name_zh": "曹操", "relation_type": "daughter",
+      "birth_year": 195, "home_city": "xuchang", "historical_tier": "A_named",
+      "mode_availability": ["classic_pk", "realistic"],
+      "stats": { "war": 18, "int": 74, "pol": 78, "cha": 86 },
+      "personality": "gentle", "talent_school": "statecraft",
+      "inheritable_skills": ["rally_calm", "encourage", "composed"],
+      "historical_note_zh": "曹操之女，建安十八年與姊妹同入漢宮為夫人。",
+      "art_profile": { "visual_archetype": "han_court_noble_sister_elder", "face_lock_required": false }
+    },
+    {
+      "id": "cao_jie", "name_zh": "曹節", "historical_title_zh": "獻穆皇后",
+      "father_key": "cao_cao", "father_name_zh": "曹操", "relation_type": "daughter",
+      "birth_year": 197, "home_city": "xuchang", "historical_tier": "A_named",
+      "mode_availability": ["classic_pk", "realistic"],
+      "stats": { "war": 28, "int": 84, "pol": 86, "cha": 94 },
+      "personality": "fierce", "talent_school": "statecraft",
+      "inheritable_skills": ["composed", "counter_plot", "inspire", "encourage"],
+      "historical_note_zh": "曹操之女、漢獻帝皇后，曹丕篡漢時怒擲傳國玉璽。",
+      "art_profile": { "visual_archetype": "defiant_han_empress_regal", "face_lock_required": true }
+    },
+    {
+      "id": "cao_hua", "name_zh": "曹華", "historical_title_zh": "貴人",
+      "father_key": "cao_cao", "father_name_zh": "曹操", "relation_type": "daughter",
+      "birth_year": 199, "home_city": "xuchang", "historical_tier": "A_named",
+      "mode_availability": ["classic_pk", "realistic"],
+      "stats": { "war": 20, "int": 72, "pol": 75, "cha": 88 },
+      "personality": "lively", "talent_school": "arts_music",
+      "inheritable_skills": ["encourage", "inspire", "rally_calm"],
+      "historical_note_zh": "曹操幼女，與曹憲、曹節一同入漢宮為貴人。",
+      "art_profile": { "visual_archetype": "han_court_youngest_sister", "face_lock_required": false }
+    },
+    {
+      "id": "princess_jinxiang", "name_zh": "金鄉公主", "historical_title_zh": "金鄉公主",
+      "father_key": "cao_cao", "father_name_zh": "曹操", "relation_type": "daughter",
+      "birth_year": 198, "home_city": "ye", "historical_tier": "A_named",
+      "mode_availability": ["classic_pk", "realistic"],
+      "stats": { "war": 18, "int": 82, "pol": 80, "cha": 92 },
+      "personality": "scholarly", "talent_school": "arts_music",
+      "inheritable_skills": ["confuse", "counter_plot", "encourage"],
+      "historical_note_zh": "曹操與杜夫人之女，嫁名士何晏，聰慧明哲。",
+      "art_profile": { "visual_archetype": "wei_literati_princess", "face_lock_required": false }
+    },
+    {
+      "id": "liu_jin", "name_zh": "劉瑾", "historical_title_zh": "劉氏長女",
+      "father_key": "liu_bei", "father_name_zh": "劉備", "relation_type": "daughter",
+      "birth_year": 192, "home_city": "xinye", "historical_tier": "A_unnamed",
+      "mode_availability": ["classic_pk", "realistic"],
+      "stats": { "war": 24, "int": 74, "pol": 78, "cha": 90 },
+      "personality": "gentle", "talent_school": "statecraft",
+      "inheritable_skills": ["encourage", "rally_calm", "heal"],
+      "historical_note_zh": "正史載長坂坡之戰曹純「生獲備二女」，本名失載，本專案採原創閨名。",
+      "art_profile": { "visual_archetype": "shu_han_princess_elder", "face_lock_required": false }
+    },
+    {
+      "id": "liu_yu_princess", "name_zh": "劉瑜", "historical_title_zh": "劉氏次女",
+      "father_key": "liu_bei", "father_name_zh": "劉備", "relation_type": "daughter",
+      "birth_year": 194, "home_city": "xinye", "historical_tier": "A_unnamed",
+      "mode_availability": ["classic_pk", "realistic"],
+      "stats": { "war": 26, "int": 72, "pol": 74, "cha": 89 },
+      "personality": "lively", "talent_school": "medicine",
+      "inheritable_skills": ["heal", "rally_calm", "extinguish"],
+      "historical_note_zh": "正史載長坂坡失散之劉備次女，本名失載，本專案採原創閨名。",
+      "art_profile": { "visual_archetype": "shu_han_princess_younger", "face_lock_required": false }
+    },
+    {
+      "id": "sun_shangxiang_princess", "name_zh": "孫尚香", "historical_title_zh": "吳郡縣主",
+      "father_key": "sun_jian", "father_name_zh": "孫堅", "relation_type": "daughter",
+      "birth_year": 189, "home_city": "wu", "historical_tier": "C_public",
+      "mode_availability": ["classic_pk", "realistic"],
+      "stats": { "war": 81, "int": 75, "pol": 70, "cha": 94 },
+      "personality": "fierce", "talent_school": "military_tactics",
+      "inheritable_skills": ["long_shot", "volley", "horse_archer", "swift_attack"],
+      "historical_note_zh": "正史僅稱「孫權之妹」（「孫仁」實為庶子孫朗）；孫尚香為公有領域戲曲通行名。",
+      "art_profile": { "visual_archetype": "wu_martial_princess_archer", "face_lock_required": true }
+    },
+    {
+      "id": "sun_yun", "name_zh": "孫筠", "historical_title_zh": "孫策長女",
+      "father_key": "sun_ce", "father_name_zh": "孫策", "relation_type": "daughter",
+      "birth_year": 195, "home_city": "jianye", "historical_tier": "A_unnamed",
+      "mode_availability": ["classic_pk", "realistic"],
+      "stats": { "war": 28, "int": 78, "pol": 82, "cha": 91 },
+      "personality": "gentle", "talent_school": "statecraft",
+      "inheritable_skills": ["composed", "encourage", "water_god"],
+      "historical_note_zh": "正史載孫策嫁女於江東士族顧邵，本名失載，本專案採原創閨名。",
+      "art_profile": { "visual_archetype": "jiangdong_noble_daughter_elder", "face_lock_required": false }
+    },
+    {
+      "id": "sun_lan", "name_zh": "孫蘭", "historical_title_zh": "孫策次女",
+      "father_key": "sun_ce", "father_name_zh": "孫策", "relation_type": "daughter",
+      "birth_year": 197, "home_city": "jianye", "historical_tier": "A_unnamed",
+      "mode_availability": ["classic_pk", "realistic"],
+      "stats": { "war": 30, "int": 80, "pol": 80, "cha": 90 },
+      "personality": "scholarly", "talent_school": "military_tactics",
+      "inheritable_skills": ["fire_plot", "water_god", "formation_master"],
+      "historical_note_zh": "正史載孫策嫁女於陸遜（另有女嫁朱紀），本名失載，本專案採原創閨名。",
+      "art_profile": { "visual_archetype": "jiangdong_noble_daughter_younger", "face_lock_required": false }
+    },
+    {
+      "id": "sun_luban", "name_zh": "孫魯班", "historical_title_zh": "全公主（大虎）",
+      "father_key": "sun_quan", "father_name_zh": "孫權", "relation_type": "daughter",
+      "birth_year": 208, "home_city": "jianye", "historical_tier": "A_named",
+      "mode_availability": ["classic_pk", "realistic"],
+      "stats": { "war": 24, "int": 86, "pol": 84, "cha": 85 },
+      "personality": "aloof", "talent_school": "statecraft",
+      "inheritable_skills": ["discord", "confuse", "counter_plot"],
+      "historical_note_zh": "孫權與步夫人長女，先嫁周循後嫁全琮，深涉孫吳二宮之爭。",
+      "art_profile": { "visual_archetype": "wu_ambitious_princess_elder", "face_lock_required": true }
+    },
+    {
+      "id": "sun_luyu", "name_zh": "孫魯育", "historical_title_zh": "朱公主（小虎）",
+      "father_key": "sun_quan", "father_name_zh": "孫權", "relation_type": "daughter",
+      "birth_year": 210, "home_city": "jianye", "historical_tier": "A_named",
+      "mode_availability": ["classic_pk", "realistic"],
+      "stats": { "war": 20, "int": 76, "pol": 78, "cha": 92 },
+      "personality": "gentle", "talent_school": "arts_music",
+      "inheritable_skills": ["rally_calm", "encourage", "inspire"],
+      "historical_note_zh": "孫權與步夫人幼女，先嫁朱據後嫁劉纂，性情仁厚。",
+      "art_profile": { "visual_archetype": "wu_gentle_princess_younger", "face_lock_required": false }
+    },
+    {
+      "id": "dong_yi", "name_zh": "董漪", "historical_title_zh": "董氏（牛輔妻）",
+      "father_key": "dong_zhuo", "father_name_zh": "董卓", "relation_type": "daughter",
+      "birth_year": 170, "home_city": "luoyang", "historical_tier": "A_unnamed",
+      "mode_availability": ["classic_pk", "realistic"],
+      "stats": { "war": 36, "int": 68, "pol": 62, "cha": 72 },
+      "personality": "fierce", "talent_school": "frontier",
+      "inheritable_skills": ["fervor", "forced_march", "ambush"],
+      "historical_note_zh": "正史載董卓有女嫁部將牛輔，本名失載，本專案採原創閨名。",
+      "art_profile": { "visual_archetype": "xiliang_warlord_daughter", "face_lock_required": false }
+    },
+    {
+      "id": "dong_bai", "name_zh": "董白", "historical_title_zh": "渭陽君",
+      "father_key": "dong_zhuo", "father_name_zh": "董卓", "relation_type": "granddaughter",
+      "birth_year": 176, "home_city": "changan", "historical_tier": "A_named",
+      "mode_availability": ["classic_pk", "realistic"],
+      "stats": { "war": 24, "int": 72, "pol": 64, "cha": 86 },
+      "personality": "lively", "talent_school": "arts_music",
+      "inheritable_skills": ["encourage", "discord", "inspire"],
+      "historical_note_zh": "裴注引《英雄記》載董卓孫女，未成年即受封渭陽君。",
+      "art_profile": { "visual_archetype": "arrogant_young_noble_lady", "face_lock_required": true }
+    },
+    {
+      "id": "lv_zhaohua", "name_zh": "呂昭華", "historical_title_zh": "呂氏女",
+      "father_key": "lv_bu", "father_name_zh": "呂布", "relation_type": "daughter",
+      "birth_year": 182, "home_city": "xiapi", "historical_tier": "A_unnamed",
+      "mode_availability": ["classic_pk", "realistic"],
+      "stats": { "war": 76, "int": 64, "pol": 58, "cha": 88 },
+      "personality": "fierce", "talent_school": "military_tactics",
+      "inheritable_skills": ["horse_archer", "swift_attack", "fervor", "peerless"],
+      "historical_note_zh": "正史載呂布截回送往袁術之女並於下邳背女突圍，本名失載，本專案採原創名（Clean-Room 禁用現代遊戲二創名）。",
+      "art_profile": { "visual_archetype": "brave_general_daughter_crimson", "face_lock_required": true }
+    },
+    {
+      "id": "yuan_shu_daughter", "name_zh": "袁淑", "historical_title_zh": "袁術之女",
+      "father_key": "yuan_shu", "father_name_zh": "袁術", "relation_type": "daughter",
+      "birth_year": 184, "home_city": "shouchun", "historical_tier": "A_unnamed",
+      "mode_availability": ["classic_pk", "realistic"],
+      "stats": { "war": 20, "int": 72, "pol": 76, "cha": 89 },
+      "personality": "aloof", "talent_school": "statecraft",
+      "inheritable_skills": ["composed", "encourage", "rally_calm"],
+      "historical_note_zh": "正史《吳書》載袁術敗亡後，其女入孫權宮為夫人，本名失載。",
+      "art_profile": { "visual_archetype": "fallen_aristocrat_lady", "face_lock_required": false }
+    },
+    {
+      "id": "liu_wan", "name_zh": "劉宛", "historical_title_zh": "劉表長女",
+      "father_key": "liu_biao", "father_name_zh": "劉表", "relation_type": "daughter",
+      "birth_year": 182, "home_city": "xiangyang", "historical_tier": "A_unnamed",
+      "mode_availability": ["classic_pk", "realistic"],
+      "stats": { "war": 18, "int": 79, "pol": 82, "cha": 88 },
+      "personality": "scholarly", "talent_school": "statecraft",
+      "inheritable_skills": ["composed", "counter_plot", "encourage"],
+      "historical_note_zh": "正史載劉表嫁女於荊州士族蒯祺，本名失載。",
+      "art_profile": { "visual_archetype": "jingzhou_scholarly_lady", "face_lock_required": false }
+    },
+    {
+      "id": "liu_zhi_princess", "name_zh": "劉芷", "historical_title_zh": "劉表次女",
+      "father_key": "liu_biao", "father_name_zh": "劉表", "relation_type": "daughter",
+      "birth_year": 185, "home_city": "xiangyang", "historical_tier": "A_unnamed",
+      "mode_availability": ["classic_pk", "realistic"],
+      "stats": { "war": 18, "int": 76, "pol": 74, "cha": 90 },
+      "personality": "gentle", "talent_school": "arts_music",
+      "inheritable_skills": ["inspire", "encourage", "rally_calm"],
+      "historical_note_zh": "正史載劉表嫁女於王粲之兄王凱，本名失載。",
+      "art_profile": { "visual_archetype": "jingzhou_poetic_lady", "face_lock_required": false }
+    },
+    {
+      "id": "zhang_daoning", "name_zh": "張道寧", "historical_title_zh": "張魯之女",
+      "father_key": "zhang_lu", "father_name_zh": "張魯", "relation_type": "daughter",
+      "birth_year": 193, "home_city": "hanzhong", "historical_tier": "A_unnamed",
+      "mode_availability": ["classic_pk", "realistic"],
+      "stats": { "war": 22, "int": 80, "pol": 76, "cha": 87 },
+      "personality": "gentle", "talent_school": "medicine",
+      "inheritable_skills": ["heal", "rally_calm", "extinguish", "composed"],
+      "historical_note_zh": "《典略》載張魯欲以女妻馬超，遭部屬勸阻而止，本名失載。",
+      "art_profile": { "visual_archetype": "taoist_noble_maiden_hanzhong", "face_lock_required": false }
+    },
+    {
+      "id": "yuan_wan", "name_zh": "袁婉", "historical_title_zh": "冀州郡主（宗女）",
+      "father_key": "yuan_shao", "father_name_zh": "袁紹", "relation_type": "clan_noblewoman",
+      "birth_year": 180, "home_city": "ye", "historical_tier": "B",
+      "mode_availability": ["classic_pk", "realistic"],
+      "stats": { "war": 20, "int": 75, "pol": 82, "cha": 89 },
+      "personality": "aloof", "talent_school": "statecraft",
+      "inheritable_skills": ["encourage", "composed", "formation_master"],
+      "historical_note_zh": "補齊河北四世三公袁氏聯姻體系之宗室郡主。",
+      "art_profile": { "visual_archetype": "hebei_aristocrat_maiden", "face_lock_required": false }
+    },
+    {
+      "id": "ma_yun", "name_zh": "馬雲", "historical_title_zh": "西涼郡主（宗女）",
+      "father_key": "ma_teng", "father_name_zh": "馬騰", "relation_type": "clan_noblewoman",
+      "birth_year": 186, "home_city": "xiliang", "historical_tier": "B",
+      "mode_availability": ["classic_pk", "realistic"],
+      "stats": { "war": 74, "int": 66, "pol": 62, "cha": 85 },
+      "personality": "fierce", "talent_school": "frontier",
+      "inheritable_skills": ["horse_archer", "swift_attack", "forced_march"],
+      "historical_note_zh": "補齊西涼馬氏聯姻體系之邊塞宗室郡主。",
+      "art_profile": { "visual_archetype": "frontier_horsewoman_noble", "face_lock_required": false }
+    },
+    {
+      "id": "hua_man", "name_zh": "花鬘", "historical_title_zh": "南中郡主",
+      "father_key": "meng_huo", "father_name_zh": "孟獲", "relation_type": "daughter",
+      "birth_year": 205, "home_city": "jianning", "historical_tier": "C_public",
+      "mode_availability": ["classic_pk"],
+      "stats": { "war": 78, "int": 60, "pol": 58, "cha": 86 },
+      "personality": "lively", "talent_school": "frontier",
+      "inheritable_skills": ["rattan_armor", "ambush", "swift_attack"],
+      "historical_note_zh": "源自清代京劇《龍鳳巾》（公有領域），設定為孟獲之女，僅於 classic_pk 啟用。",
+      "art_profile": { "visual_archetype": "southern_jungle_warrior_princess", "face_lock_required": false }
+    }
+  ]
+}

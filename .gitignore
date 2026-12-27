@@ -1,0 +1,40 @@
+# Godot 4
+.godot/
+*.translation
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Build / Export
+build/
+export/
+*.app/
+*.dmg
+*.pkg
+
+# Logs / Temp
+*.log
+*.tmp
+__pycache__/
+*.pyc
+
+# Raw uncurated art working dumps
+game/assets/raw/
+
+# Rust build artifacts & GDExtension binaries
+rust/target/
+*.dylib
+*.so
+*.dll
+
+# Python virtual environments
+.venv/
+venv/
+
+# Local ML models (large checkpoints)
+*.mlpackage/
+*.mlmodelc/
+*.gguf
+*.safetensors

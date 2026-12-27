@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "san5/events.schema.json",
+  "title": "San5PK Historical Events Schema",
+  "type": "object",
+  "required": ["schema_version", "events"],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name_zh", "conditions", "effects", "cg_asset"],
+        "properties": {
+          "id": { "type": "string" },
+          "name_zh": { "type": "string" },
+          "conditions": { "type": "object" },
+          "effects": { "type": "array" },
+          "cg_asset": { "type": "string" },
+          "summary_zh": { "type": "string" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "san5/formations.schema.json",
+  "title": "San5PK Formations Schema",
+  "type": "object",
+  "required": ["schema_version", "terrain_defense", "terrain_move_cost", "formations"],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "terrain_defense": { "type": "object" },
+    "terrain_move_cost": { "type": "object" },
+    "formations": {
+      "type": "array",
+      "minItems": 12,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "required": [
+          "id", "grid_index", "name_zh", "terrain_type",
+          "atk", "def", "bow_atk", "bow_def", "mobility", "range", "flags"
+        ],
+        "properties": {
+          "id": { "type": "string" },
+          "grid_index": { "type": "integer", "minimum": 0, "maximum": 11 },
+          "name_zh": { "type": "string" },
+          "terrain_type": { "enum": ["plain", "mountain", "water", "hybrid"] },
+          "atk": { "type": "integer", "minimum": 1 },
+          "def": { "type": "integer", "minimum": 1 },
+          "bow_atk": { "type": "integer", "minimum": 1 },
+          "bow_def": { "type": "integer", "minimum": 1 },
+          "mobility": { "type": "integer", "minimum": 1 },
+          "range": { "type": "integer", "minimum": 1 },
+          "flags": {
+            "type": "object",
+            "properties": {
+              "can_joint_attack": { "type": "boolean" },
+              "high_wounded_ratio": { "type": "boolean" },
+              "wounded_ratio_bonus": { "type": "number" }
+            }
+          },
+          "description_zh": { "type": "string" }
+        }
+      }
+    }
+  }
+}

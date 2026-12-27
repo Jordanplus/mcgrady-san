@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "consorts": [
+    {
+      "id": "lady_gan", "name_zh": "甘夫人", "title_zh": "昭烈皇后", "birth_year": 170,
+      "home_city": "xiapi", "initial_ruler_id": "liu_bei",
+      "stats": { "war": 24, "int": 76, "pol": 82, "cha": 95 },
+      "personality": "gentle", "talent_school": "medicine",
+      "inheritable_skills": ["heal", "rally_calm", "extinguish", "composed"],
+      "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "沛國人，劉備妾室、劉禪生母，以白玉美人典故著稱，追諡昭烈皇后。",
+      "art_profile": { "visual_archetype": "gentle_han_empress_white_jade", "face_lock_required": true }
+    },
+    {
+      "id": "lady_bian", "name_zh": "卞夫人", "title_zh": "武宣皇后", "birth_year": 160,
+      "home_city": "chenliu", "initial_ruler_id": "cao_cao",
+      "stats": { "war": 32, "int": 84, "pol": 90, "cha": 91 },
+      "personality": "gentle", "talent_school": "statecraft",
+      "inheritable_skills": ["composed", "encourage", "rally_calm", "counter_plot"],
+      "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "琅邪開陽人，曹操繼室、曹丕/曹彰/曹植生母，以節儉賢明聞名。",
+      "art_profile": { "visual_archetype": "wise_wei_matriarch", "face_lock_required": true }
+    },
+    {
+      "id": "da_qiao", "name_zh": "大喬", "title_zh": "江東絕色", "birth_year": 177,
+      "home_city": "lujiang", "initial_ruler_id": null,
+      "stats": { "war": 20, "int": 78, "pol": 74, "cha": 98 },
+      "personality": "gentle", "talent_school": "arts_music",
+      "inheritable_skills": ["encourage", "inspire", "rally_calm", "water_god"],
+      "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "廬江皖縣橋公長女，孫策納為妻，與妹合稱「江東二喬」。",
+      "art_profile": { "visual_archetype": "jiangnan_elegant_elder_sister", "face_lock_required": true }
+    },
+    {
+      "id": "xiao_qiao", "name_zh": "小喬", "title_zh": "江東國色", "birth_year": 179,
+      "home_city": "lujiang", "initial_ruler_id": "zhou_yu",
+      "stats": { "war": 22, "int": 82, "pol": 72, "cha": 99 },
+      "personality": "lively", "talent_school": "arts_music",
+      "inheritable_skills": ["inspire", "encourage", "fire_plot", "water_god"],
+      "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "廬江皖縣橋公次女，周瑜納為妻，與周瑜琴瑟和鳴。",
+      "art_profile": { "visual_archetype": "jiangnan_graceful_younger_sister", "face_lock_required": true }
+    },
+    {
+      "id": "diao_chan", "name_zh": "貂蟬", "title_zh": "閉月佳人", "birth_year": 172,
+      "home_city": "luoyang", "initial_ruler_id": null,
+      "stats": { "war": 26, "int": 86, "pol": 78, "cha": 100 },
+      "personality": "aloof", "talent_school": "arts_music",
+      "inheritable_skills": ["discord", "confuse", "inspire", "counter_plot"],
+      "historical_tier": "C_public", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "源自《三國演義》連環計核心人物（公有領域），中國四大美女之一。",
+      "art_profile": { "visual_archetype": "moonlight_court_dancer_beauty", "face_lock_required": true }
+    },
+    {
+      "id": "sun_shangxiang", "name_zh": "孫尚香", "title_zh": "弓腰姬", "birth_year": 189,
+      "home_city": "jianye", "initial_ruler_id": null,
+      "stats": { "war": 81, "int": 75, "pol": 70, "cha": 94 },
+      "personality": "fierce", "talent_school": "military_tactics",
+      "inheritable_skills": ["long_shot", "volley", "horse_archer", "swift_attack"],
+      "historical_tier": "C_public", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "正史僅稱「孫權之妹」（孫仁實為庶子孫朗）；孫尚香為公有領域戲曲通行名。",
+      "art_profile": { "visual_archetype": "wu_martial_princess_archer", "face_lock_required": true }
+    },
+    {
+      "id": "huang_yueying", "name_zh": "黃月英", "title_zh": "沔陽奇才", "birth_year": 182,
+      "home_city": "xiangyang", "initial_ruler_id": "zhuge_liang",
+      "stats": { "war": 28, "int": 95, "pol": 92, "cha": 79 },
+      "personality": "scholarly", "talent_school": "craft_artifice",
+      "inheritable_skills": ["fire_arrow", "rockfall", "formation_master", "counter_plot"],
+      "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "荊州名士黃承彥之女、諸葛亮夫人，才堪相配，民間傳其通機關巧思。",
+      "art_profile": { "visual_archetype": "shu_inventor_scholar_lady", "face_lock_required": true }
+    },
+    {
+      "id": "lady_zhen", "name_zh": "甄姬", "title_zh": "洛神佳人", "birth_year": 183,
+      "home_city": "ye", "initial_ruler_id": null,
+      "stats": { "war": 20, "int": 85, "pol": 82, "cha": 98 },
+      "personality": "aloof", "talent_school": "statecraft",
+      "inheritable_skills": ["composed", "encourage", "inspire", "rally_calm"],
+      "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "中山無極人，原嫁袁熙，鄴城破後嫁曹丕，追諡文昭甄皇后。",
+      "art_profile": { "visual_archetype": "luoshen_imperial_consort", "face_lock_required": true }
+    },
+    {
+      "id": "cai_wenji", "name_zh": "蔡文姬", "title_zh": "博學才女", "birth_year": 177,
+      "home_city": "chenliu", "initial_ruler_id": null,
+      "stats": { "war": 18, "int": 94, "pol": 84, "cha": 93 },
+      "personality": "scholarly", "talent_school": "arts_music",
+      "inheritable_skills": ["inspire", "rally_calm", "composed", "counter_plot"],
+      "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "陳留郡圉縣人，蔡邕之女，通音律文史，曹操出重金自匈奴贖回著《悲憤詩》。",
+      "art_profile": { "visual_archetype": "han_literary_musician_lady", "face_lock_required": true }
+    },
+    {
+      "id": "bu_lianshi", "name_zh": "步練師", "title_zh": "無冕賢后", "birth_year": 181,
+      "home_city": "lujiang", "initial_ruler_id": null,
+      "stats": { "war": 20, "int": 82, "pol": 88, "cha": 97 },
+      "personality": "gentle", "talent_school": "statecraft",
+      "inheritable_skills": ["composed", "rally_calm", "encourage", "heal"],
+      "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "淮陰人、遷居廬江皖縣，孫權最寵愛夫人，性寬厚不妒，生魯班、魯育。",
+      "art_profile": { "visual_archetype": "wu_graceful_harmonious_empress", "face_lock_required": true }
+    },
+    {
+      "id": "pan_shu", "name_zh": "潘淑", "title_zh": "江東絕色", "birth_year": 215,
+      "home_city": "kuaiji", "initial_ruler_id": null,
+      "stats": { "war": 18, "int": 80, "pol": 74, "cha": 98 },
+      "personality": "aloof", "talent_school": "arts_music",
+      "inheritable_skills": ["discord", "confuse", "inspire"],
+      "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "《拾遺記》稱江東絕色，孫權晚年立為皇后、孫亮之母。",
+      "art_profile": { "visual_archetype": "wu_bewitching_palace_beauty", "face_lock_required": false }
+    },
+    {
+      "id": "lady_xu_kuaiji", "name_zh": "徐氏", "title_zh": "剛烈女傑", "birth_year": 186,
+      "home_city": "kuaiji", "initial_ruler_id": null,
+      "stats": { "war": 64, "int": 89, "pol": 84, "cha": 91 },
+      "personality": "fierce", "talent_school": "military_tactics",
+      "inheritable_skills": ["ambush", "discord", "composed", "counter_plot"],
+      "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "會稽豪族徐氏之女、孫翊之妻，夫遇刺後設謀聯絡舊部親手手刃仇賊。",
+      "art_profile": { "visual_archetype": "kuaiji_resolute_avenger_lady", "face_lock_required": false }
+    },
+    {
+      "id": "lady_du", "name_zh": "杜夫人", "title_zh": "下邳佳人", "birth_year": 176,
+      "home_city": "xiapi", "initial_ruler_id": null,
+      "stats": { "war": 18, "int": 72, "pol": 74, "cha": 96 },
+      "personality": "gentle", "talent_school": "arts_music",
+      "inheritable_skills": ["encourage", "rally_calm", "inspire"],
+      "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "原秦宜祿之妻，下邳城破後曹操自留納為側室，生金鄉公主、曹林、曹袞。",
+      "art_profile": { "visual_archetype": "alluring_war_torn_noblewoman", "face_lock_required": false }
+    },
+    {
+      "id": "lady_zou", "name_zh": "鄒氏", "title_zh": "宛城麗人", "birth_year": 168,
+      "home_city": "wan", "initial_ruler_id": null,
+      "stats": { "war": 16, "int": 68, "pol": 66, "cha": 95 },
+      "personality": "lively", "talent_school": "arts_music",
+      "inheritable_skills": ["discord", "confuse", "inspire"],
+      "historical_tier": "C_public", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "正史僅載「張濟妻」，無姓氏籍貫；「鄒氏」一名源自《三國演義》宛城之戰。",
+      "art_profile": { "visual_archetype": "wancheng_enchanting_widow", "face_lock_required": false }
+    },
+    {
+      "id": "lady_fan", "name_zh": "樊氏", "title_zh": "桂陽國色", "birth_year": 186,
+      "home_city": "guiyang", "initial_ruler_id": null,
+      "stats": { "war": 20, "int": 74, "pol": 76, "cha": 95 },
+      "personality": "aloof", "talent_school": "arts_music",
+      "inheritable_skills": ["encourage", "rally_calm", "composed"],
+      "historical_tier": "B", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "裴注引《趙雲別傳》載桂陽太守趙範之寡嫂，具國色，趙雲嚴詞拒婚。",
+      "art_profile": { "visual_archetype": "guiyang_graceful_widow_beauty", "face_lock_required": false }
+    },
+    {
+      "id": "guo_nvwang", "name_zh": "郭女王", "title_zh": "文德皇后", "birth_year": 184,
+      "home_city": "ye", "initial_ruler_id": null,
+      "stats": { "war": 24, "int": 91, "pol": 92, "cha": 90 },
+      "personality": "scholarly", "talent_school": "statecraft",
+      "inheritable_skills": ["counter_plot", "confuse", "composed", "encourage"],
+      "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "安平廣宗人，魏文帝曹丕皇后，智謀深遠，多助曹丕穩固儲位。",
+      "art_profile": { "visual_archetype": "wei_astute_empress_strategist", "face_lock_required": true }
+    },
+    {
+      "id": "wang_yi", "name_zh": "王異", "title_zh": "忠節女將", "birth_year": 180,
+      "home_city": "tianshui", "initial_ruler_id": null,
+      "stats": { "war": 76, "int": 88, "pol": 82, "cha": 88 },
+      "personality": "fierce", "talent_school": "military_tactics",
+      "inheritable_skills": ["rockfall", "composed", "fervor", "formation_master"],
+      "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "涼州漢陽（天水）人、趙昂之妻，曾披甲助守冀城抗衡馬超。",
+      "art_profile": { "visual_archetype": "liangzhou_armored_heroine", "face_lock_required": true }
+    },
+    {
+      "id": "xin_xianying", "name_zh": "辛憲英", "title_zh": "明哲才女", "birth_year": 191,
+      "home_city": "xuchang", "initial_ruler_id": null,
+      "stats": { "war": 22, "int": 94, "pol": 90, "cha": 90 },
+      "personality": "scholarly", "talent_school": "statecraft",
+      "inheritable_skills": ["counter_plot", "composed", "rally_calm", "divination"],
+      "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "潁川陽翟人，辛毗之女、羊耽之妻，屢次洞見時局與鍾會異志。",
+      "art_profile": { "visual_archetype": "wei_clairvoyant_noble_scholar", "face_lock_required": false }
+    },
+    {
+      "id": "zhang_chunhua", "name_zh": "張春華", "title_zh": "宣穆皇后", "birth_year": 189,
+      "home_city": "luoyang", "initial_ruler_id": null,
+      "stats": { "war": 38, "int": 90, "pol": 88, "cha": 86 },
+      "personality": "fierce", "talent_school": "statecraft",
+      "inheritable_skills": ["composed", "counter_plot", "discord", "ambush"],
+      "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "河內平皋人，司馬懿正妻、司馬師/司馬昭生母，果決剛毅。",
+      "art_profile": { "visual_archetype": "stern_sima_matriarch", "face_lock_required": true }
+    },
+    {
+      "id": "wang_yuanji", "name_zh": "王元姬", "title_zh": "文明皇后", "birth_year": 217,
+      "home_city": "xiapi", "initial_ruler_id": null,
+      "stats": { "war": 22, "int": 90, "pol": 92, "cha": 93 },
+      "personality": "scholarly", "talent_school": "statecraft",
+      "inheritable_skills": ["composed", "counter_plot", "encourage", "rally_calm"],
+      "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "東海郯縣人，王朗孫女、司馬昭之妻、晉武帝司馬炎生母。",
+      "art_profile": { "visual_archetype": "jin_wise_noble_empress", "face_lock_required": true }
+    },
+    {
+      "id": "lady_mi", "name_zh": "糜夫人", "title_zh": "徐州名媛", "birth_year": 174,
+      "home_city": "xuzhou", "initial_ruler_id": null,
+      "stats": { "war": 20, "int": 76, "pol": 84, "cha": 92 },
+      "personality": "gentle", "talent_school": "statecraft",
+      "inheritable_skills": ["rally_calm", "encourage", "composed"],
+      "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "徐州富商糜竺之妹，嫁劉備為正室，鞏固劉備早年徐州根基。",
+      "art_profile": { "visual_archetype": "xuzhou_virtuous_noble_wife", "face_lock_required": false }
+    },
+    {
+      "id": "wu_xian", "name_zh": "吳莧", "title_zh": "穆皇后", "birth_year": 184,
+      "home_city": "chengdu", "initial_ruler_id": null,
+      "stats": { "war": 22, "int": 78, "pol": 88, "cha": 90 },
+      "personality": "gentle", "talent_school": "statecraft",
+      "inheritable_skills": ["encourage", "composed", "rally_calm"],
+      "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "陳留人、遷益州，吳懿之妹，劉備益州皇后，穩定東州派系。",
+      "art_profile": { "visual_archetype": "shu_imperial_consort_dignified", "face_lock_required": false }
+    },
+    {
+      "id": "xiahou_hui", "name_zh": "夏侯徽", "title_zh": "景懷皇后", "birth_year": 211,
+      "home_city": "qiao", "initial_ruler_id": null,
+      "stats": { "war": 20, "int": 86, "pol": 84, "cha": 92 },
+      "personality": "gentle", "talent_school": "statecraft",
+      "inheritable_skills": ["composed", "counter_plot", "rally_calm"],
+      "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "夏侯尚與德陽鄉主之女、司馬師原配，雅有識度、深明政事。",
+      "art_profile": { "visual_archetype": "wei_tragic_noble_princess", "face_lock_required": false }
+    },
+    {
+      "id": "lady_zhurong", "name_zh": "祝融夫人", "title_zh": "南蠻火神後裔", "birth_year": 188,
+      "home_city": "yunnan", "initial_ruler_id": null,
+      "stats": { "war": 88, "int": 68, "pol": 62, "cha": 88 },
+      "personality": "fierce", "talent_school": "frontier",
+      "inheritable_skills": ["rattan_armor", "fire_plot", "fervor", "ambush"],
+      "historical_tier": "C_public", "mode_availability": ["classic_pk"],
+      "historical_note_zh": "源自《三國演義》南蠻情節（公有領域），孟獲之妻，僅於 classic_pk 啟用。",
+      "art_profile": { "visual_archetype": "southern_fire_queen_warrior", "face_lock_required": true }
+    }
+  ]
+}

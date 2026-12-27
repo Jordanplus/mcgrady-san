@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "san5/ai_personalities.schema.json",
+  "title": "San5PK AI Difficulty Profiles & Ruler Personalities Schema",
+  "type": "object",
+  "required": ["schema_version", "difficulty_profiles", "personalities"],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "difficulty_profiles": {
+      "type": "object",
+      "required": ["easy", "normal", "hard", "super_pk"],
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "name_zh", "enable_influence_maps", "enable_combo_planner",
+          "enable_granary_raid", "enable_anti_snowball_coalition",
+          "enable_anti_bait_duel", "rollout_depth", "domestic_efficiency_mult"
+        ],
+        "properties": {
+          "name_zh": { "type": "string" },
+          "enable_influence_maps": { "type": "boolean" },
+          "enable_combo_planner": { "type": "boolean" },
+          "enable_granary_raid": { "type": "boolean" },
+          "enable_anti_snowball_coalition": { "type": "boolean" },
+          "enable_anti_bait_duel": { "type": "boolean" },
+          "rollout_depth": { "type": "integer", "minimum": 0, "maximum": 2 },
+          "domestic_efficiency_mult": { "type": "number", "minimum": 0.5, "maximum": 2.0 }
+        }
+      }
+    },
+    "personalities": {
+      "type": "array",
+      "minItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["id", "name_zh", "archetype_zh", "weights"],
+        "properties": {
+          "id": { "type": "string" },
+          "name_zh": { "type": "string" },
+          "archetype_zh": { "type": "string" },
+          "example_rulers": { "type": "array", "items": { "type": "string" } },
+          "weights": {
+            "type": "object",
+            "required": [
+              "aggression", "scheme_bias", "diplomacy_trust",
+              "fame_care", "duel_pride", "dynasty_focus", "elite_investment"
+            ],
+            "properties": {
+              "aggression": { "type": "number", "minimum": 0, "maximum": 1 },
+              "scheme_bias": { "type": "number", "minimum": 0, "maximum": 1 },
+              "diplomacy_trust": { "type": "number", "minimum": 0, "maximum": 1 },
+              "fame_care": { "type": "number", "minimum": 0, "maximum": 1 },
+              "duel_pride": { "type": "number", "minimum": 0, "maximum": 1 },
+              "dynasty_focus": { "type": "number", "minimum": 0, "maximum": 1 },
+              "elite_investment": { "type": "number", "minimum": 0, "maximum": 1 }
+            }
+          }
+        }
+      }
+    }
+  }
+}
