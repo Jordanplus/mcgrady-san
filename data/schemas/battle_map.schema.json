@@ -3,22 +3,28 @@
   "$id": "san5/battle_map.schema.json",
   "title": "San5PK Pointy-Top Hex Grid Battle Map Schema",
   "type": "object",
-  "required": ["schema_version", "id", "name_zh", "grid_type", "width", "height", "legend", "rows", "structures", "deploy_zones"],
+  "additionalProperties": false,
+  "required": ["schema_version", "id", "name_zh", "grid_type", "storage_layout", "width", "height", "legend", "rows", "structures", "deploy_zones"],
   "properties": {
     "schema_version": { "type": "integer", "const": 1 },
     "id": { "type": "string" },
     "name_zh": { "type": "string" },
     "grid_type": { "const": "hex_pointy_top" },
-    "storage_layout": { "enum": ["odd_r_offset", "even_r_offset"] },
+    "storage_layout": { "const": "odd_r_offset" },
     "width": { "type": "integer", "minimum": 8 },
     "height": { "type": "integer", "minimum": 8 },
-    "legend": { "type": "object" },
+    "legend": {
+      "type": "object",
+      "propertyNames": { "minLength": 1, "maxLength": 1 },
+      "additionalProperties": { "enum": ["castle", "pass", "plain", "road", "forest", "mountain", "swamp", "water"] }
+    },
     "rows": { "type": "array", "items": { "type": "string" } },
     "structures": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["type", "x", "y"],
+        "additionalProperties": false,
+        "required": ["type", "x", "y", "label_zh"],
         "properties": {
           "type": { "enum": ["main_castle", "gate", "granary", "pass"] },
           "x": { "type": "integer" },
@@ -29,6 +35,7 @@
     },
     "deploy_zones": {
       "type": "object",
+      "additionalProperties": false,
       "required": ["attacker", "defender"],
       "properties": {
         "attacker": { "type": "array", "minItems": 1, "items": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "integer", "minimum": 0 } } },

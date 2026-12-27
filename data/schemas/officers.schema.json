@@ -3,6 +3,7 @@
   "$id": "san5/officers.schema.json",
   "title": "San5PK Officers Schema",
   "type": "object",
+  "additionalProperties": false,
   "required": ["schema_version", "officers"],
   "properties": {
     "schema_version": { "type": "integer", "const": 1 },
@@ -10,6 +11,7 @@
       "type": "array",
       "items": {
         "type": "object",
+        "additionalProperties": false,
         "required": [
           "id", "name_zh", "courtesy_zh", "gender", "birth_year", "death_year",
           "stats", "home_city", "formations", "skill_tree", "valor",
@@ -18,12 +20,13 @@
         "properties": {
           "id": { "type": "string" },
           "name_zh": { "type": "string" },
-          "courtesy_zh": { "type": "string" },
+          "courtesy_zh": { "description": "史書沒有記載字的武將是 null", "type": ["string", "null"], "minLength": 1 },
           "gender": { "enum": ["M", "F"] },
           "birth_year": { "type": "integer" },
           "death_year": { "type": "integer" },
           "stats": {
             "type": "object",
+            "additionalProperties": false,
             "required": ["lea", "war", "int", "pol", "cha"],
             "properties": {
               "lea": { "type": "integer", "minimum": 1, "maximum": 100 },
@@ -40,6 +43,7 @@
             "maxItems": 6,
             "items": {
               "type": "object",
+              "additionalProperties": false,
               "required": ["skill_id", "unlock_exp"],
               "properties": {
                 "skill_id": { "type": "string" },
@@ -51,6 +55,7 @@
           "is_immortal_sage": { "type": "boolean" },
           "art_profile": {
             "type": "object",
+            "additionalProperties": false,
             "required": ["age_stages", "visual_archetype", "face_lock_required"],
             "properties": {
               "age_stages": { "type": "array", "items": { "enum": ["youth", "prime", "elder"] } },

@@ -43,7 +43,7 @@ fn every_data_file_is_valid_json() {
     }
     let mut count = 0;
     walk(&data_dir(), &mut count);
-    assert!(count >= 29, "只找到 {count} 個 JSON");
+    assert!(count >= 30, "只找到 {count} 個 JSON");
 }
 
 #[test]

@@ -130,7 +130,7 @@
       "art_profile": { "age_stages": ["prime"], "visual_archetype": "pheasant_plume_war_god", "face_lock_required": true }
     },
     {
-      "id": "zhang_jiao", "name_zh": "張角", "courtesy_zh": "天公", "gender": "M", "birth_year": 140, "death_year": 184,
+      "id": "zhang_jiao", "name_zh": "張角", "courtesy_zh": null, "gender": "M", "birth_year": 140, "death_year": 184,
       "stats": { "lea": 78, "war": 38, "int": 91, "pol": 74, "cha": 92 },
       "home_city": "ye",
       "formations": ["ji_xing", "fang_yuan", "he_yi", "chang_she"],

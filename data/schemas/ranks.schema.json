@@ -3,6 +3,7 @@
   "$id": "san5/ranks.schema.json",
   "title": "San5PK Fame Commands & General Ranks Schema",
   "type": "object",
+  "additionalProperties": false,
   "required": ["schema_version", "fame_commands", "general_ranks"],
   "properties": {
     "schema_version": { "type": "integer", "const": 1 },
@@ -10,6 +11,7 @@
       "type": "array",
       "items": {
         "type": "object",
+        "additionalProperties": false,
         "required": ["min_fame", "max_fame", "commands"],
         "properties": {
           "min_fame": { "type": "integer" },
@@ -22,6 +24,7 @@
       "type": "array",
       "items": {
         "type": "object",
+        "additionalProperties": false,
         "required": ["id", "name_zh", "max_troops", "required_valor", "unique_per_faction"],
         "properties": {
           "id": { "type": "string" },

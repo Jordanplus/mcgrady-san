@@ -18,7 +18,7 @@ from collections import deque
 from pathlib import Path
 
 try:
-    from jsonschema import Draft202012Validator
+    from jsonschema import Draft202012Validator, SchemaError
 except ImportError:
     sys.exit("ERROR: 缺少 jsonschema，請改用：uv run tools/validate_data.py")
 
@@ -35,6 +35,7 @@ SCHEMA_FOR = {
     "events/*.json": "events",
     "officers/*.json": "officers",
     "rules/ai_personalities.json": "ai_personalities",
+    "rules/constants.json": "constants",
     "rules/formations.json": "formations",
     "rules/ranks.json": "ranks",
     "rules/skills.json": "skills",
@@ -43,15 +44,46 @@ SCHEMA_FOR = {
     "treasures/*.json": "treasures",
     "world/cities.json": "cities",
 }
-NO_SCHEMA = {"rules/constants.json"}  # 只有下方的區段檢查，沒有 schema
-TERRAIN_TYPES = ("plain", "mountain", "water", "hybrid")
+# schema 裡允許出現的關鍵字；拼錯的關鍵字 JSON Schema 會直接忽略，等於沒有檢查
+SCHEMA_KEYWORDS = set(Draft202012Validator.VALIDATORS) | {"$schema", "$id", "$defs", "title", "description"}
+# 6 方向的 (id, 代碼, dq, dr)，與 rust/mcgrady-san-core/src/grid 相同
+HEX_DIRECTIONS = [(0, "E", 1, 0), (1, "NE", 1, -1), (2, "NW", 0, -1), (3, "W", -1, 0), (4, "SW", -1, 1), (5, "SE", 0, 1)]
+
+
+def unknown_keywords(schema, where: str = ""):
+    """逐層找出 schema 裡不認得的關鍵字。"""
+    if not isinstance(schema, dict):
+        return
+    for key, value in schema.items():
+        at = f"{where}/{key}"
+        if key not in SCHEMA_KEYWORDS:
+            yield at
+        elif key in ("properties", "patternProperties", "$defs", "dependentSchemas"):
+            for name, sub in value.items():
+                yield from unknown_keywords(sub, f"{at}/{name}")
+        elif key in ("allOf", "anyOf", "oneOf", "prefixItems"):
+            for i, sub in enumerate(value):
+                yield from unknown_keywords(sub, f"{at}/{i}")
+        elif key not in ("const", "enum"):
+            yield from unknown_keywords(value, at)
 
 
 def check_schemas(parsed: dict[Path, dict], errors: list[str]) -> None:
+    schemas = {p: d for p, d in parsed.items() if p.parent.name == "schemas"}
+    for path, schema in schemas.items():
+        try:
+            Draft202012Validator.check_schema(schema)
+        except SchemaError as exc:
+            fail(errors, f"[schema] {path.name} 本身不合法: {exc.message[:160]}")
+            continue
+        for at in unknown_keywords(schema):
+            fail(errors, f"[schema] {path.name} 有不認得的關鍵字: {at}")
+    if errors:
+        return
     checked = 0
     for path, data in parsed.items():
         rel = path.relative_to(DATA_DIR)
-        if rel.parts[0] == "schemas" or rel.as_posix() in NO_SCHEMA:
+        if path in schemas:
             continue
         name = next((s for pat, s in SCHEMA_FOR.items() if rel.match(pat)), None)
         schema = parsed.get(DATA_DIR / "schemas" / f"{name}.schema.json")
@@ -62,8 +94,7 @@ def check_schemas(parsed: dict[Path, dict], errors: list[str]) -> None:
             where = "/".join(map(str, err.absolute_path)) or "(root)"
             fail(errors, f"[schema] {rel} {where}: {err.message[:160]}")
         checked += 1
-    count = sum(p.parent.name == "schemas" for p in parsed)
-    print(f"[INFO] {count} 份 schema，套用到 {checked} 檔；無 schema：{', '.join(sorted(NO_SCHEMA))}")
+    print(f"[INFO] {len(schemas)} 份 schema，套用到 {checked} 檔")
 
 
 def hex_neighbors(x: int, y: int, w: int, h: int):
@@ -182,9 +213,40 @@ def check_battle_setup(name: str, setup: dict, maps: dict, officers: dict, ranks
                 fail(errors, f"[battle_setup] {name} {oid} 兵力 {u['troops']} 超過帶兵上限 {cap}")
 
 
+def no_duplicate_keys(pairs: list[tuple]) -> dict:
+    """json 遇到重複的鍵會默默留下最後一個，這裡改成報錯。"""
+    data = dict(pairs)
+    if len(data) != len(pairs):
+        keys = [k for k, _ in pairs]
+        raise ValueError(f"重複的鍵: {sorted({k for k in keys if keys.count(k) > 1})}")
+    return data
+
+
 def load_json(path: Path) -> dict:
     with path.open("r", encoding="utf-8") as f:
-        return json.load(f)
+        return json.load(f, object_pairs_hook=no_duplicate_keys)
+
+
+def check_constants(data: dict, errors: list[str]) -> None:
+    """schema 表達不了的部分：方向向量與各種總和。"""
+    battle = data["battle"]
+    if [(d["id"], d["code"], d["dq"], d["dr"]) for d in battle["directions"]] != HEX_DIRECTIONS:
+        fail(errors, "[constants] battle.directions 的順序或向量不對")
+    if battle["damage"]["random_permille_min"] > battle["damage"]["random_permille_max"]:
+        fail(errors, "[constants] battle.damage 的亂數下限大於上限")
+    for today, row in battle["weather"]["transition_percent"].items():
+        if sum(row.values()) != 100:
+            fail(errors, f"[constants] battle.weather.transition_percent.{today} 總和是 {sum(row.values())}，應為 100")
+    wind = battle["weather"]["wind_change_percent"]
+    if sum(wind.values()) != 100:
+        fail(errors, f"[constants] battle.weather.wind_change_percent 總和是 {sum(wind.values())}，應為 100")
+    weights = data["dynasty_harem"]["inheritance_weights"]
+    if sum(weights.values()) > 1:
+        fail(errors, f"[constants] dynasty_harem.inheritance_weights 總和 {sum(weights.values()):.2f} 超過 1")
+
+
+def names(files: dict[Path, dict]) -> str:
+    return "、".join(p.name for p in files)
 
 
 def fail(errors: list[str], msg: str) -> None:
@@ -201,6 +263,7 @@ def main() -> int:
         return 1
 
     parsed: dict[Path, dict] = {}
+    by_dir = lambda name: {p: d for p, d in parsed.items() if p.parent.name == name}
     for path in json_files:
         try:
             parsed[path] = load_json(path)
@@ -212,23 +275,11 @@ def main() -> int:
     if errors:  # 結構不對就不往下做，避免後面的檢查讀到缺欄位的資料
         return report(errors)
 
-    # 1.5 驗證 constants.json 六邊形戰場規則與進階系統常數區段
+    # 1.5 驗證 constants.json 的方向向量與機率總和
     const_path = DATA_DIR / "rules" / "constants.json"
     if const_path in parsed:
-        const_data = parsed[const_path]
-        battle_cfg = const_data.get("battle", {})
-        if battle_cfg.get("grid_type") != "hex_pointy_top":
-            fail(errors, f"[constants] battle.grid_type 必須為 hex_pointy_top，實際為 {battle_cfg.get('grid_type')}")
-        if len(battle_cfg.get("directions", [])) != 6:
-            fail(errors, f"[constants] battle.directions 必須為 6 方向")
-        if len(battle_cfg.get("winds", [])) != 6:
-            fail(errors, f"[constants] battle.winds 必須為 6 向風向")
-        required_sections = ("fog_of_war", "seasonal_tactics", "replay_and_camera", "endgame")
-        missing_sections = [s for s in required_sections if not isinstance(const_data.get(s), dict)]
-        if missing_sections:
-            fail(errors, f"[constants] 缺少必要進階系統常數區段: {missing_sections}")
-        else:
-            print("[OK] constants.json：hex_pointy_top 6 方向/6 向風向與 4 大進階系統區段驗證通過")
+        check_constants(parsed[const_path], errors)
+        print("[OK] constants.json：方向向量、天候與風向機率、遺傳權重檢查完成")
     else:
         fail(errors, "[constants] 缺少 data/rules/constants.json")
 
@@ -250,12 +301,6 @@ def main() -> int:
             indices.add(idx)
         if indices != set(range(12)):
             fail(errors, f"[formations] grid_index 必須剛好為 0..11，實際為 {sorted(indices)}")
-        for table in ("terrain_defense", "terrain_move_cost"):
-            if set(data[table]) != set(data["terrain_defense"]):
-                fail(errors, "[formations] terrain_defense 與 terrain_move_cost 的地形清單不一致")
-            for terrain, row in data[table].items():
-                if set(row) != set(TERRAIN_TYPES) or not all(type(v) is int and v >= 1 for v in row.values()):
-                    fail(errors, f"[formations] {table}.{terrain} 必須含 {TERRAIN_TYPES} 且皆為正整數: {row}")
         print(f"[OK] formations.json：{len(items)} 種陣型，grid_index 0..11 完整")
     else:
         fail(errors, "[formations] 缺少 data/rules/formations.json")
@@ -332,91 +377,79 @@ def main() -> int:
     else:
         fail(errors, "[cities] 缺少 data/world/cities.json")
 
-    # 5. 驗證 sample_officers.json 外鍵與五圍範圍
-    officers_path = DATA_DIR / "officers" / "sample_officers.json"
-    officer_ids: set[str] = set()
-    if officers_path in parsed:
-        officers = parsed[officers_path].get("officers", [])
-        for o in officers:
-            oid = o.get("id")
-            if not oid or oid in officer_ids:
-                fail(errors, f"[officers] 重複或空白 id: {oid}")
-            officer_ids.add(oid)
-            hc = o.get("home_city")
-            if hc not in city_ids:
-                fail(errors, f"[officers] {oid} 的 home_city 不存在: {hc}")
+    # 5. 驗證 officers/*.json 的外鍵與生卒年；id 跨檔不可重複
+    officers: dict[str, dict] = {}
+    officer_files = by_dir("officers")
+    for path, data in officer_files.items():
+        for o in data["officers"]:
+            oid = o["id"]
+            if not oid or oid in officers:
+                fail(errors, f"[officers] {path.name} 重複或空白 id: {oid}")
+            officers[oid] = o
+            if o["home_city"] not in city_ids:
+                fail(errors, f"[officers] {path.name} {oid} 的 home_city 不存在: {o['home_city']}")
             if o["birth_year"] >= o["death_year"]:
-                fail(errors, f"[officers] {oid} 生年 {o['birth_year']} 不早於卒年 {o['death_year']}")
-            stats = o.get("stats", {})
-            for k in ("lea", "war", "int", "pol", "cha"):
-                v = stats.get(k)
-                if not isinstance(v, int) or not (1 <= v <= 100):
-                    fail(errors, f"[officers] {oid} stats.{k} 超出 1..100: {v}")
-            for fid in o.get("formations", []):
+                fail(errors, f"[officers] {path.name} {oid} 生年 {o['birth_year']} 不早於卒年 {o['death_year']}")
+            for fid in o["formations"]:
                 if fid not in formation_ids:
-                    fail(errors, f"[officers] {oid} 引用不存在陣型: {fid}")
-            tree = o.get("skill_tree", [])
-            if len(tree) > 6:
-                fail(errors, f"[officers] {oid} skill_tree 超過 6 項")
-            for entry in tree:
-                sid = entry.get("skill_id")
-                exp = entry.get("unlock_exp")
-                if sid not in officer_skill_ids:
-                    fail(errors, f"[officers] {oid} 引用不存在特技: {sid}")
-                if not isinstance(exp, int) or not (0 <= exp <= 60000):
-                    fail(errors, f"[officers] {oid} unlock_exp 超出 0..60000: {exp}")
-        print(f"[OK] sample_officers.json：{len(officers)} 位名將外鍵與五圍驗證通過")
+                    fail(errors, f"[officers] {path.name} {oid} 引用不存在陣型: {fid}")
+            for entry in o["skill_tree"]:
+                if entry["skill_id"] not in officer_skill_ids:
+                    fail(errors, f"[officers] {path.name} {oid} 引用不存在特技: {entry['skill_id']}")
+    officer_ids = set(officers)
+    if officer_files:
+        print(f"[OK] 武將：{names(officer_files)}，共 {len(officers)} 位，id 與外鍵檢查完成")
     else:
-        fail(errors, "[officers] 缺少 data/officers/sample_officers.json")
+        fail(errors, "[officers] data/officers/ 沒有任何檔案")
 
-    # 6. 驗證 battle_maps/hulao_luoyang_mvp.json
-    bmap_path = DATA_DIR / "battle_maps" / "hulao_luoyang_mvp.json"
-    if bmap_path in parsed:
-        bm = parsed[bmap_path]
-        if bm.get("grid_type") != "hex_pointy_top":
-            fail(errors, f"[battle_map] grid_type 必須為 hex_pointy_top，實際為 {bm.get('grid_type')}")
-        w, h = bm.get("width"), bm.get("height")
-        rows = bm.get("rows", [])
-        legend = set(bm.get("legend", {}).keys())
+    # 6. 驗證 battle_maps/*.json
+    maps: dict[str, dict] = {}
+    map_files = by_dir("battle_maps")
+    for path, bm in map_files.items():
+        if not bm["id"] or bm["id"] in maps:
+            fail(errors, f"[battle_map] {path.name} 重複或空白 id: {bm['id']}")
+        maps[bm["id"]] = bm
+        w, h, rows = bm["width"], bm["height"], bm["rows"]
         if len(rows) != h:
-            fail(errors, f"[battle_map] rows 行數 {len(rows)} != height {h}")
+            fail(errors, f"[battle_map] {path.name} rows 行數 {len(rows)} != height {h}")
         for r_idx, row in enumerate(rows):
             if len(row) != w:
-                fail(errors, f"[battle_map] 第 {r_idx} 行長度 {len(row)} != width {w}")
-            bad_chars = set(row) - legend
+                fail(errors, f"[battle_map] {path.name} 第 {r_idx} 行長度 {len(row)} != width {w}")
+            bad_chars = set(row) - set(bm["legend"])
             if bad_chars:
-                fail(errors, f"[battle_map] 第 {r_idx} 行含未定義地形字元: {bad_chars}")
-        stypes = {s.get("type") for s in bm.get("structures", [])}
-        for req in ("main_castle", "granary"):
-            if req not in stypes:
-                fail(errors, f"[battle_map] 缺少必要設施: {req}")
-        for s in bm.get("structures", []):
-            sx, sy = s.get("x", -1), s.get("y", -1)
-            if not (0 <= sx < w and 0 <= sy < h):
-                fail(errors, f"[battle_map] 設施越界: {s}")
+                fail(errors, f"[battle_map] {path.name} 第 {r_idx} 行含未定義地形字元: {bad_chars}")
+        if "granary" not in {s["type"] for s in bm["structures"]}:
+            fail(errors, f"[battle_map] {path.name} 缺少必要設施: granary")
+        for s in bm["structures"]:
+            if not (0 <= s["x"] < w and 0 <= s["y"] < h):
+                fail(errors, f"[battle_map] {path.name} 設施越界: {s}")
         if formations_path in parsed:
-            check_battle_map("hulao_luoyang_mvp", bm, parsed[formations_path], errors)
-        print(f"[OK] hulao_luoyang_mvp.json：{w}×{h} 六邊形戰場（Pointy-Top Odd-R）與設施驗證通過")
+            check_battle_map(path.name, bm, parsed[formations_path], errors)
+    if map_files:
+        print(f"[OK] 戰場圖：{names(map_files)}，形狀、設施、部署格與關隘檢查完成")
     else:
-        fail(errors, "[battle_map] 缺少 data/battle_maps/hulao_luoyang_mvp.json")
+        fail(errors, "[battle_map] data/battle_maps/ 沒有任何檔案")
 
-    # 7. 驗證 scenarios/01_yellow_turbans.json
-    scen_path = DATA_DIR / "scenarios" / "01_yellow_turbans.json"
-    if scen_path in parsed:
-        scen = parsed[scen_path]
-        for fac in scen.get("factions", []):
-            rid = fac.get("ruler_id")
-            if rid not in officer_ids:
-                fail(errors, f"[scenario] 勢力 {fac.get('id')} ruler_id 不存在: {rid}")
-            for cid in fac.get("cities", []):
+    # 7. 驗證 scenarios/*.json
+    scenario_ids: set[str] = set()
+    scenario_files = by_dir("scenarios")
+    for path, scen in scenario_files.items():
+        if not scen["id"] or scen["id"] in scenario_ids:
+            fail(errors, f"[scenario] {path.name} 重複或空白 id: {scen['id']}")
+        scenario_ids.add(scen["id"])
+        for fac in scen["factions"]:
+            if fac["ruler_id"] not in officer_ids:
+                fail(errors, f"[scenario] {path.name} 勢力 {fac['id']} ruler_id 不存在: {fac['ruler_id']}")
+            for cid in fac["cities"]:
                 if cid not in city_ids:
-                    fail(errors, f"[scenario] 勢力 {fac.get('id')} 引用不存在城池: {cid}")
-            for oid in fac.get("officers", []):
+                    fail(errors, f"[scenario] {path.name} 勢力 {fac['id']} 引用不存在城池: {cid}")
+            for oid in fac["officers"]:
                 if oid not in officer_ids:
-                    fail(errors, f"[scenario] 勢力 {fac.get('id')} 引用不存在武將: {oid}")
-        print(f"[OK] 01_yellow_turbans.json：{len(scen.get('factions', []))} 勢力引用驗證通過")
+                    fail(errors, f"[scenario] {path.name} 勢力 {fac['id']} 引用不存在武將: {oid}")
+    if scenario_files:
+        print(f"[OK] 劇本：{names(scenario_files)}，勢力引用檢查完成")
     else:
-        fail(errors, "[scenario] 缺少 data/scenarios/01_yellow_turbans.json")
+        fail(errors, "[scenario] data/scenarios/ 沒有任何檔案")
 
     # 8. 驗證 consorts/sample_consorts.json（後宮妃嬪外鍵與五圍範圍）
     consorts_path = DATA_DIR / "consorts" / "sample_consorts.json"
@@ -492,12 +525,6 @@ def main() -> int:
         base_ids = {u.get("id") for u in base_units}
         if len(base_units) != 4 or base_ids != {"infantry", "cavalry", "archer", "navy"}:
             fail(errors, f"[units] base_units 必須剛好為 infantry/cavalry/archer/navy，實際為 {sorted(base_ids)}")
-        matrix = udata["class_matchup_matrix"]
-        if set(matrix) != base_ids or any(
-            set(row) != base_ids or not all(isinstance(v, (int, float)) and v > 0 for v in row.values())
-            for row in matrix.values()
-        ):
-            fail(errors, "[units] class_matchup_matrix 必須是 4×4 且皆為正數")
         if len(elite_units) != 12:
             fail(errors, f"[units] elite_units 數量應為 12，實際為 {len(elite_units)}")
         seen_ids = set(base_ids)
@@ -589,18 +616,15 @@ def main() -> int:
         print(f"[OK] {path.name}：{len(ids)} 筆 id 與外鍵檢查完成")
 
     # 14. 驗證 battle_setups/*.json（編制）
-    by_dir = lambda name: {p: d for p, d in parsed.items() if p.parent.name == name}
     if errors:  # 編制引用武將、官爵與地圖，那些有錯就先不查
         return report(errors)
-    maps = {d["id"]: d for d in by_dir("battle_maps").values()}
-    officers_by_id = {o["id"]: o for d in by_dir("officers").values() for o in d["officers"]}
     setups = by_dir("battle_setups")
     if not setups:
         fail(errors, "[battle_setup] data/battle_setups/ 沒有任何檔案")
     for path, setup in setups.items():
-        check_battle_setup(path.name, setup, maps, officers_by_id, ranks["general_ranks"], parsed[const_path]["battle"], errors)
+        check_battle_setup(path.name, setup, maps, officers, ranks["general_ranks"], parsed[const_path]["battle"], errors)
     if not errors:
-        print(f"[OK] 編制：{', '.join(p.name for p in setups)} 的武將、陣型、兵力上限、部署格與總大將驗證通過")
+        print(f"[OK] 編制：{names(setups)}，武將、陣型、兵力上限、部署格與總大將檢查完成")
 
     return report(errors)
 

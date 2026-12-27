@@ -1,0 +1,489 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "san5/constants.schema.json",
+  "title": "San5PK Global Constants Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "battle",
+    "strategic",
+    "pk_wall_skills",
+    "dynasty_harem",
+    "fog_of_war",
+    "seasonal_tactics",
+    "replay_and_camera",
+    "endgame",
+    "game_modes"
+  ],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "battle": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "grid_type",
+        "coord_system",
+        "max_days",
+        "directions",
+        "direction_damage_multiplier",
+        "weathers",
+        "winds",
+        "max_troops_per_unit",
+        "default_unranked_max_troops",
+        "max_attack_units",
+        "max_defend_units",
+        "damage",
+        "turn",
+        "movement",
+        "archery",
+        "joint_attack",
+        "wounded",
+        "morale",
+        "supply",
+        "weather",
+        "fire",
+        "provisional_keys"
+      ],
+      "properties": {
+        "grid_type": { "const": "hex_pointy_top" },
+        "coord_system": { "const": "axial_cube_with_oddr_storage" },
+        "max_days": { "type": "integer", "minimum": 1, "maximum": 60 },
+        "directions": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "code", "name_zh", "dq", "dr"],
+            "properties": {
+              "id": { "type": "integer", "minimum": 0, "maximum": 5 },
+              "code": { "enum": ["E", "NE", "NW", "W", "SW", "SE"] },
+              "name_zh": { "type": "string", "minLength": 1 },
+              "dq": { "type": "integer", "minimum": -1, "maximum": 1 },
+              "dr": { "type": "integer", "minimum": -1, "maximum": 1 }
+            }
+          }
+        },
+        "direction_damage_multiplier": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["front", "front_flank", "rear_flank", "rear"],
+          "properties": {
+            "front": { "type": "number", "minimum": 0.5, "maximum": 3 },
+            "front_flank": { "type": "number", "minimum": 0.5, "maximum": 3 },
+            "rear_flank": { "type": "number", "minimum": 0.5, "maximum": 3 },
+            "rear": { "type": "number", "minimum": 0.5, "maximum": 3 }
+          }
+        },
+        "weathers": { "const": ["sunny", "cloudy", "rain", "storm"] },
+        "winds": { "const": ["E", "NE", "NW", "W", "SW", "SE"] },
+        "max_troops_per_unit": { "type": "integer", "minimum": 1000, "maximum": 50000 },
+        "default_unranked_max_troops": { "type": "integer", "minimum": 1000, "maximum": 50000 },
+        "max_attack_units": { "type": "integer", "minimum": 1, "maximum": 10 },
+        "max_defend_units": { "type": "integer", "minimum": 1, "maximum": 10 },
+        "damage": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "troops_exponent",
+            "lea_war_base",
+            "lea_war_divisor",
+            "training_morale_base",
+            "training_morale_divisor",
+            "lead_def_base",
+            "lead_def_divisor",
+            "random_permille_min",
+            "random_permille_max",
+            "overall_multiplier",
+            "min_damage",
+            "counter_ratio"
+          ],
+          "properties": {
+            "troops_exponent": { "type": "number", "minimum": 0.1, "maximum": 1 },
+            "lea_war_base": { "type": "number", "minimum": 0, "maximum": 5 },
+            "lea_war_divisor": { "type": "number", "minimum": 1, "maximum": 2000 },
+            "training_morale_base": { "type": "number", "minimum": 0, "maximum": 5 },
+            "training_morale_divisor": { "type": "number", "minimum": 1, "maximum": 2000 },
+            "lead_def_base": { "type": "number", "minimum": 0.1, "maximum": 5 },
+            "lead_def_divisor": { "type": "number", "minimum": 1, "maximum": 2000 },
+            "random_permille_min": { "type": "integer", "minimum": 1, "maximum": 2000 },
+            "random_permille_max": { "type": "integer", "minimum": 1, "maximum": 2000 },
+            "overall_multiplier": { "type": "number", "minimum": 0.1, "maximum": 100 },
+            "min_damage": { "type": "integer", "minimum": 1, "maximum": 1000 },
+            "counter_ratio": { "type": "number", "minimum": 0, "maximum": 1 }
+          }
+        },
+        "turn": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["first_side", "day_end_order"],
+          "properties": {
+            "first_side": { "enum": ["attacker", "defender"] },
+            "day_end_order": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": { "enum": ["fire", "weather", "supply", "wounded", "rout", "victory"] },
+              "minItems": 6
+            }
+          }
+        },
+        "movement": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["weather_cost_percent", "zoc_enabled", "zoc_cost_percent"],
+          "properties": {
+            "weather_cost_percent": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["sunny", "cloudy", "rain", "storm"],
+              "properties": {
+                "sunny": { "type": "integer", "minimum": 1, "maximum": 1000 },
+                "cloudy": { "type": "integer", "minimum": 1, "maximum": 1000 },
+                "rain": { "type": "integer", "minimum": 1, "maximum": 1000 },
+                "storm": { "type": "integer", "minimum": 1, "maximum": 1000 }
+              }
+            },
+            "zoc_enabled": { "type": "boolean" },
+            "zoc_cost_percent": { "type": "integer", "minimum": 1, "maximum": 1000 }
+          }
+        },
+        "archery": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["min_range", "rain_damage_multiplier", "blocked_weathers"],
+          "properties": {
+            "min_range": { "type": "integer", "minimum": 1, "maximum": 5 },
+            "rain_damage_multiplier": { "type": "number", "minimum": 0, "maximum": 1 },
+            "blocked_weathers": { "type": "array", "uniqueItems": true, "items": {"enum": ["sunny", "cloudy", "rain", "storm"]} }
+          }
+        },
+        "joint_attack": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["bonus_per_helper"],
+          "properties": { "bonus_per_helper": {"type": "number", "minimum": 0, "maximum": 1} }
+        },
+        "wounded": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["base_percent", "recovery_percent", "stronghold_recovery_percent", "stronghold_terrains"],
+          "properties": {
+            "base_percent": { "$ref": "#/$defs/percent" },
+            "recovery_percent": { "$ref": "#/$defs/percent" },
+            "stronghold_recovery_percent": { "$ref": "#/$defs/percent" },
+            "stronghold_terrains": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": { "enum": ["castle", "pass", "plain", "road", "forest", "mountain", "swamp", "water"] }
+            }
+          }
+        },
+        "morale": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["max", "melee_loss", "archery_loss", "destroy_enemy_gain", "ally_destroyed_loss"],
+          "properties": {
+            "max": { "type": "integer", "minimum": 1, "maximum": 200 },
+            "melee_loss": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["front", "front_flank", "rear_flank", "rear"],
+              "properties": {
+                "front": { "type": "integer", "minimum": 0, "maximum": 100 },
+                "front_flank": { "type": "integer", "minimum": 0, "maximum": 100 },
+                "rear_flank": { "type": "integer", "minimum": 0, "maximum": 100 },
+                "rear": { "type": "integer", "minimum": 0, "maximum": 100 }
+              }
+            },
+            "archery_loss": { "type": "integer", "minimum": 0, "maximum": 100 },
+            "destroy_enemy_gain": { "type": "integer", "minimum": 0, "maximum": 100 },
+            "ally_destroyed_loss": { "type": "integer", "minimum": 0, "maximum": 100 }
+          }
+        },
+        "supply": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["troops_per_food", "granary_loss_percent", "starvation_morale_loss", "starvation_troop_loss_percent"],
+          "properties": {
+            "troops_per_food": { "type": "integer", "minimum": 1, "maximum": 1000 },
+            "granary_loss_percent": { "$ref": "#/$defs/percent" },
+            "starvation_morale_loss": { "type": "integer", "minimum": 0, "maximum": 100 },
+            "starvation_troop_loss_percent": { "$ref": "#/$defs/percent" }
+          }
+        },
+        "weather": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["transition_percent", "wind_change_percent"],
+          "properties": {
+            "transition_percent": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["sunny", "cloudy", "rain", "storm"],
+              "properties": {
+                "sunny": { "$ref": "#/$defs/weather_row" },
+                "cloudy": { "$ref": "#/$defs/weather_row" },
+                "rain": { "$ref": "#/$defs/weather_row" },
+                "storm": { "$ref": "#/$defs/weather_row" }
+              }
+            },
+            "wind_change_percent": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["keep", "clockwise", "counterclockwise", "reroll"],
+              "properties": {
+                "keep": { "$ref": "#/$defs/percent" },
+                "clockwise": { "$ref": "#/$defs/percent" },
+                "counterclockwise": { "$ref": "#/$defs/percent" },
+                "reroll": { "$ref": "#/$defs/percent" }
+              }
+            }
+          }
+        },
+        "fire": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "ignite_int_divisor",
+            "burnable_terrains",
+            "suppressed_by",
+            "spread_downwind_percent",
+            "spread_downwind_forest_percent",
+            "spread_side_percent",
+            "burn_troop_loss_percent",
+            "burn_morale_loss",
+            "max_age_days"
+          ],
+          "properties": {
+            "ignite_int_divisor": { "type": "integer", "minimum": 1, "maximum": 1000 },
+            "burnable_terrains": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": { "enum": ["castle", "pass", "plain", "road", "forest", "mountain", "swamp", "water"] }
+            },
+            "suppressed_by": { "type": "array", "uniqueItems": true, "items": {"enum": ["sunny", "cloudy", "rain", "storm"]} },
+            "spread_downwind_percent": { "$ref": "#/$defs/percent" },
+            "spread_downwind_forest_percent": { "$ref": "#/$defs/percent" },
+            "spread_side_percent": { "$ref": "#/$defs/percent" },
+            "burn_troop_loss_percent": { "$ref": "#/$defs/percent" },
+            "burn_morale_loss": { "type": "integer", "minimum": 0, "maximum": 100 },
+            "max_age_days": { "type": "integer", "minimum": 1, "maximum": 30 }
+          }
+        },
+        "provisional_keys": { "type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1} }
+      }
+    },
+    "strategic": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fame_min",
+        "fame_max",
+        "exp_max",
+        "strategist_min_int",
+        "strategist_min_pol",
+        "council_min_departments",
+        "council_month",
+        "departments",
+        "seasons"
+      ],
+      "properties": {
+        "fame_min": { "type": "integer", "minimum": 0, "maximum": 1000 },
+        "fame_max": { "type": "integer", "minimum": 0, "maximum": 1000 },
+        "exp_max": { "type": "integer", "minimum": 1, "maximum": 1000000 },
+        "strategist_min_int": { "type": "integer", "minimum": 1, "maximum": 100 },
+        "strategist_min_pol": { "type": "integer", "minimum": 1, "maximum": 100 },
+        "council_min_departments": { "type": "integer", "minimum": 1, "maximum": 6 },
+        "council_month": { "type": "integer", "minimum": 1, "maximum": 12 },
+        "departments": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 },
+          "minItems": 6,
+          "maxItems": 6
+        },
+        "seasons": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "name_zh", "months"],
+            "properties": {
+              "id": { "enum": ["spring", "summer", "autumn", "winter"] },
+              "name_zh": { "type": "string", "minLength": 1 },
+              "months": {
+                "type": "array",
+                "uniqueItems": true,
+                "items": { "type": "integer", "minimum": 1, "maximum": 12 },
+                "minItems": 3,
+                "maxItems": 3
+              }
+            }
+          }
+        }
+      }
+    },
+    "pk_wall_skills": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["min_fame", "thresholds"],
+      "properties": {
+        "min_fame": { "type": "integer", "minimum": 0, "maximum": 1000 },
+        "thresholds": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["fire_wall", "orochi_slash", "meteor", "lightning"],
+          "properties": {
+            "fire_wall": { "type": "integer", "minimum": 0, "maximum": 1000 },
+            "orochi_slash": { "type": "integer", "minimum": 0, "maximum": 1000 },
+            "meteor": { "type": "integer", "minimum": 0, "maximum": 1000 },
+            "lightning": { "type": "integer", "minimum": 0, "maximum": 1000 }
+          }
+        }
+      }
+    },
+    "dynasty_harem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "enabled_by_default",
+        "banquet_action_points",
+        "banquet_cost_per_consort",
+        "gestation_months",
+        "adult_age",
+        "tutor_start_age",
+        "child_female_ratio",
+        "princess_commission_min_stat",
+        "allow_female_heir",
+        "neglect_warning_months",
+        "neglect_min_consorts",
+        "marriage_alliance_months",
+        "capture_release_fame_delta",
+        "capture_take_consort_fame_delta",
+        "inheritance_weights"
+      ],
+      "properties": {
+        "enabled_by_default": { "type": "boolean" },
+        "banquet_action_points": { "type": "integer", "minimum": 0, "maximum": 100 },
+        "banquet_cost_per_consort": { "type": "integer", "minimum": 0, "maximum": 100000 },
+        "gestation_months": { "type": "integer", "minimum": 1, "maximum": 24 },
+        "adult_age": { "type": "integer", "minimum": 15, "maximum": 30 },
+        "tutor_start_age": { "type": "integer", "minimum": 1, "maximum": 30 },
+        "child_female_ratio": { "type": "number", "minimum": 0, "maximum": 1 },
+        "princess_commission_min_stat": { "type": "integer", "minimum": 1, "maximum": 100 },
+        "allow_female_heir": { "type": "boolean" },
+        "neglect_warning_months": { "type": "integer", "minimum": 1, "maximum": 120 },
+        "neglect_min_consorts": { "type": "integer", "minimum": 1, "maximum": 100 },
+        "marriage_alliance_months": { "type": "integer", "minimum": 1, "maximum": 120 },
+        "capture_release_fame_delta": { "type": "integer", "minimum": -1000, "maximum": 1000 },
+        "capture_take_consort_fame_delta": { "type": "integer", "minimum": -1000, "maximum": 1000 },
+        "inheritance_weights": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["father", "mother", "capital_culture"],
+          "properties": {
+            "father": { "type": "number", "minimum": 0, "maximum": 1 },
+            "mother": { "type": "number", "minimum": 0, "maximum": 1 },
+            "capital_culture": { "type": "number", "minimum": 0, "maximum": 1 }
+          }
+        }
+      }
+    },
+    "fog_of_war": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["enabled_by_default", "base_vision_range", "forest_blocks_los", "highland_vision_bonus", "cavalry_vision_bonus"],
+      "properties": {
+        "enabled_by_default": { "type": "boolean" },
+        "base_vision_range": { "type": "integer", "minimum": 1, "maximum": 20 },
+        "forest_blocks_los": { "type": "boolean" },
+        "highland_vision_bonus": { "type": "integer", "minimum": 0, "maximum": 10 },
+        "cavalry_vision_bonus": { "type": "integer", "minimum": 0, "maximum": 10 }
+      }
+    },
+    "seasonal_tactics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "spring_water_bonus_mult",
+        "summer_heavy_rain_chance",
+        "autumn_fire_spread_bonus_mult",
+        "winter_march_supply_mult",
+        "winter_north_river_freeze"
+      ],
+      "properties": {
+        "spring_water_bonus_mult": { "type": "number", "minimum": 0.5, "maximum": 3 },
+        "summer_heavy_rain_chance": { "type": "number", "minimum": 0, "maximum": 1 },
+        "autumn_fire_spread_bonus_mult": { "type": "number", "minimum": 0.5, "maximum": 3 },
+        "winter_march_supply_mult": { "type": "number", "minimum": 0.5, "maximum": 3 },
+        "winter_north_river_freeze": { "type": "boolean" }
+      }
+    },
+    "replay_and_camera": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["format_version", "extension", "action_cam_default_enabled", "crisis_bgm_remaining_days"],
+      "properties": {
+        "format_version": { "type": "integer", "minimum": 1, "maximum": 1000 },
+        "extension": { "type": "string", "pattern": "^\\.[a-z]+$" },
+        "action_cam_default_enabled": { "type": "boolean" },
+        "crisis_bgm_remaining_days": { "type": "integer", "minimum": 0, "maximum": 60 }
+      }
+    },
+    "endgame": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["viceroy_unlock_cities", "surrender_min_fame", "surrender_force_ratio", "hegemon_city_threshold"],
+      "properties": {
+        "viceroy_unlock_cities": { "type": "integer", "minimum": 1, "maximum": 47 },
+        "surrender_min_fame": { "type": "integer", "minimum": 0, "maximum": 1000 },
+        "surrender_force_ratio": { "type": "number", "minimum": 1, "maximum": 100 },
+        "hegemon_city_threshold": { "type": "integer", "minimum": 1, "maximum": 47 }
+      }
+    },
+    "game_modes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["classic_pk", "realistic"],
+      "properties": { "classic_pk": {"$ref": "#/$defs/game_mode"}, "realistic": {"$ref": "#/$defs/game_mode"} }
+    }
+  },
+  "$defs": {
+    "percent": { "type": "integer", "minimum": 0, "maximum": 100 },
+    "weather_row": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sunny", "cloudy", "rain", "storm"],
+      "properties": {
+        "sunny": { "$ref": "#/$defs/percent" },
+        "cloudy": { "$ref": "#/$defs/percent" },
+        "rain": { "$ref": "#/$defs/percent" },
+        "storm": { "$ref": "#/$defs/percent" }
+      }
+    },
+    "game_mode": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name_zh",
+        "allow_supernatural_skills",
+        "allow_wall_hidden_skills",
+        "allow_immortal_sages",
+        "allow_classic_duel_bait",
+        "enable_dynasty_harem_default"
+      ],
+      "properties": {
+        "name_zh": { "type": "string", "minLength": 1 },
+        "allow_supernatural_skills": { "type": "boolean" },
+        "allow_wall_hidden_skills": { "type": "boolean" },
+        "allow_immortal_sages": { "type": "boolean" },
+        "allow_classic_duel_bait": { "type": "boolean" },
+        "enable_dynasty_harem_default": { "type": "boolean" }
+      }
+    }
+  }
+}

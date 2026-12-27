@@ -43,7 +43,7 @@
 | 3D 資產管線 | **Blender LTS（glTF 2.0 `.glb`）** | `5.2.2 LTS` |
 | 離線 AI 美術管線 | **Image-gen（ComfyUI + mflux MLX）** | 僅限合法授權模型，離線匯入 |
 | 離線音樂管線 | **music-gen（`ACE-Step 1.5` / `ACE Music v1 Flash` + ABC/FluidSynth）** | 雙軌離線渲染為 `.ogg` / `.wav` |
-| 資料驅動層 | **JSON + JSON Schema**（Python 驗證器 / Rust `serde`） | **14 份 Schema**、`29/29` 合法 JSON 已通過 |
+| 資料驅動層 | **JSON + JSON Schema**（Python 驗證器 / Rust `serde`） | **15 份 Schema**、`30/30` 合法 JSON 已通過 |
 | 目標平台 | **macOS Apple Silicon**（基準機：M4 / 24 GB RAM） | 1920×1080 / Retina HiDPI 60 FPS |
 
 ---
@@ -74,7 +74,7 @@ mcgrady-san/
 │   ├── AI_ARCHITECTURE.md           # 四層次協同 AI、君主人格與無頭壓測規格
 │   └── ENHANCED_SYSTEMS.md          # 迷霧、四季戰術化、重播鏡頭、macOS 原生與終局防疲勞
 ├── data/                            # 100% 純資料驅動層（支援 PK 編輯器與 Mod）
-│   ├── schemas/                     # 14 份 JSON Schema 驗證規格
+│   ├── schemas/                     # 15 份 JSON Schema 驗證規格
 │   ├── rules/                       # 核心規則真資料（常數/12陣型/4+12兵種/32+4特技/官爵/AI人格）
 │   ├── world/                       # 47 座城池拓撲連線與座標
 │   ├── officers/                    # 武將主表（Phase 0 含 12 位代表名將範本）
@@ -97,7 +97,7 @@ mcgrady-san/
 └── tools/
     ├── check.sh                     # 一鍵檢查（提交前必跑）
     ├── validate_data.py             # JSON Schema、外鍵、47 城連通性、戰場地圖驗證器（需 jsonschema）
-    ├── test_validate_data.py        # 驗證器的反向測試（39 種壞法都要抓到）
+    ├── test_validate_data.py        # 驗證器的反向測試（71 種壞法都要抓到）
     ├── check_links.py               # Markdown 本地連結檢查
     └── sync_art_from_imagegen.py    # 離線寫實美術資產同步工具
 ```

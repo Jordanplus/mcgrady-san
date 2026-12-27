@@ -3,43 +3,101 @@
   "$id": "san5/formations.schema.json",
   "title": "San5PK Formations Schema",
   "type": "object",
+  "additionalProperties": false,
   "required": ["schema_version", "terrain_defense", "terrain_move_cost", "formations"],
   "properties": {
     "schema_version": { "type": "integer", "const": 1 },
-    "terrain_defense": { "type": "object" },
-    "terrain_move_cost": { "type": "object" },
+    "terrain_defense": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["castle", "pass", "plain", "road", "forest", "mountain", "swamp", "water"],
+      "properties": {
+        "castle": { "$ref": "#/$defs/defense_row" },
+        "pass": { "$ref": "#/$defs/defense_row" },
+        "plain": { "$ref": "#/$defs/defense_row" },
+        "road": { "$ref": "#/$defs/defense_row" },
+        "forest": { "$ref": "#/$defs/defense_row" },
+        "mountain": { "$ref": "#/$defs/defense_row" },
+        "swamp": { "$ref": "#/$defs/defense_row" },
+        "water": { "$ref": "#/$defs/defense_row" }
+      }
+    },
+    "terrain_move_cost": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["castle", "pass", "plain", "road", "forest", "mountain", "swamp", "water"],
+      "properties": {
+        "castle": { "$ref": "#/$defs/cost_row" },
+        "pass": { "$ref": "#/$defs/cost_row" },
+        "plain": { "$ref": "#/$defs/cost_row" },
+        "road": { "$ref": "#/$defs/cost_row" },
+        "forest": { "$ref": "#/$defs/cost_row" },
+        "mountain": { "$ref": "#/$defs/cost_row" },
+        "swamp": { "$ref": "#/$defs/cost_row" },
+        "water": { "$ref": "#/$defs/cost_row" }
+      }
+    },
     "formations": {
       "type": "array",
       "minItems": 12,
       "maxItems": 12,
       "items": {
         "type": "object",
+        "additionalProperties": false,
         "required": [
           "id", "grid_index", "name_zh", "terrain_type",
-          "atk", "def", "bow_atk", "bow_def", "mobility", "range", "flags"
+          "atk", "def", "bow_atk", "bow_def", "mobility", "range", "flags", "description_zh"
         ],
         "properties": {
           "id": { "type": "string" },
           "grid_index": { "type": "integer", "minimum": 0, "maximum": 11 },
           "name_zh": { "type": "string" },
           "terrain_type": { "enum": ["plain", "mountain", "water", "hybrid"] },
-          "atk": { "type": "integer", "minimum": 1 },
-          "def": { "type": "integer", "minimum": 1 },
-          "bow_atk": { "type": "integer", "minimum": 1 },
-          "bow_def": { "type": "integer", "minimum": 1 },
-          "mobility": { "type": "integer", "minimum": 1 },
-          "range": { "type": "integer", "minimum": 1 },
+          "atk": { "type": "integer", "minimum": 1, "maximum": 30 },
+          "def": { "type": "integer", "minimum": 1, "maximum": 30 },
+          "bow_atk": { "type": "integer", "minimum": 1, "maximum": 30 },
+          "bow_def": { "type": "integer", "minimum": 1, "maximum": 30 },
+          "mobility": { "type": "integer", "minimum": 1, "maximum": 40 },
+          "range": { "type": "integer", "minimum": 1, "maximum": 5 },
           "flags": {
             "type": "object",
+            "additionalProperties": false,
+            "required": ["can_joint_attack", "high_wounded_ratio", "wounded_ratio_bonus"],
             "properties": {
               "can_joint_attack": { "type": "boolean" },
               "high_wounded_ratio": { "type": "boolean" },
-              "wounded_ratio_bonus": { "type": "number" }
+              "wounded_ratio_bonus": { "type": "number", "minimum": 0, "maximum": 0.7 }
             }
           },
           "description_zh": { "type": "string" }
         }
       }
     }
+  },
+  "$defs": {
+    "defense_row": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["plain", "mountain", "water", "hybrid"],
+      "properties": {
+        "plain": { "$ref": "#/$defs/defense" },
+        "mountain": { "$ref": "#/$defs/defense" },
+        "water": { "$ref": "#/$defs/defense" },
+        "hybrid": { "$ref": "#/$defs/defense" }
+      }
+    },
+    "cost_row": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["plain", "mountain", "water", "hybrid"],
+      "properties": {
+        "plain": { "$ref": "#/$defs/cost" },
+        "mountain": { "$ref": "#/$defs/cost" },
+        "water": { "$ref": "#/$defs/cost" },
+        "hybrid": { "$ref": "#/$defs/cost" }
+      }
+    },
+    "defense": { "type": "integer", "minimum": 1, "maximum": 30 },
+    "cost": { "description": "99 是不可通行", "type": "integer", "minimum": 1, "maximum": 99 }
   }
 }

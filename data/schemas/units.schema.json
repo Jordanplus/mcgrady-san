@@ -3,16 +3,29 @@
   "$id": "san5/units.schema.json",
   "title": "San5PK Base Unit Classes & Elite Regiments Schema",
   "type": "object",
+  "additionalProperties": false,
   "required": ["schema_version", "class_matchup_matrix", "base_units", "elite_units"],
   "properties": {
     "schema_version": { "type": "integer", "const": 1 },
-    "class_matchup_matrix": { "type": "object" },
+    "class_matchup_matrix": {
+      "description": "外層是攻方兵科，內層是守方兵科",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["infantry", "cavalry", "archer", "navy"],
+      "properties": {
+        "infantry": { "$ref": "#/$defs/matchup_row" },
+        "cavalry": { "$ref": "#/$defs/matchup_row" },
+        "archer": { "$ref": "#/$defs/matchup_row" },
+        "navy": { "$ref": "#/$defs/matchup_row" }
+      }
+    },
     "base_units": {
       "type": "array",
       "minItems": 4,
       "maxItems": 4,
       "items": {
         "type": "object",
+        "additionalProperties": false,
         "required": ["id", "name_zh", "visual_model_tag", "description_zh"],
         "properties": {
           "id": { "enum": ["infantry", "cavalry", "archer", "navy"] },
@@ -27,6 +40,7 @@
       "minItems": 12,
       "items": {
         "type": "object",
+        "additionalProperties": false,
         "required": [
           "id", "name_zh", "base_class", "historical_tier", "mode_availability",
           "unlock_cities", "min_training", "recruit_gold_cost", "max_per_faction",
@@ -46,12 +60,36 @@
           "min_training": { "type": "integer", "minimum": 0, "maximum": 100 },
           "recruit_gold_cost": { "type": "integer", "minimum": 0 },
           "max_per_faction": { "type": "integer", "minimum": 1 },
-          "stat_modifiers": { "type": "object" },
+          "stat_modifiers": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "atk": { "type": "integer", "minimum": -10, "maximum": 10 },
+              "def": { "type": "integer", "minimum": -10, "maximum": 10 },
+              "bow_atk": { "type": "integer", "minimum": -10, "maximum": 10 },
+              "bow_def": { "type": "integer", "minimum": -10, "maximum": 10 },
+              "mobility": { "type": "integer", "minimum": -10, "maximum": 10 }
+            }
+          },
           "special_traits": { "type": "array", "items": { "type": "string" } },
           "visual_model_tag": { "type": "string" },
           "description_zh": { "type": "string" }
         }
       }
     }
+  },
+  "$defs": {
+    "matchup_row": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["infantry", "cavalry", "archer", "navy"],
+      "properties": {
+        "infantry": { "$ref": "#/$defs/matchup" },
+        "cavalry": { "$ref": "#/$defs/matchup" },
+        "archer": { "$ref": "#/$defs/matchup" },
+        "navy": { "$ref": "#/$defs/matchup" }
+      }
+    },
+    "matchup": { "type": "number", "minimum": 0.5, "maximum": 2 }
   }
 }
