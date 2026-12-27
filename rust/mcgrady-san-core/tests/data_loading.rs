@@ -183,6 +183,18 @@ fn broken_data_is_rejected() {
     );
     check(consts(r#""fog_of_war""#, r#""fog_of_wars""#), "fog_of_wars");
     check(consts(r#""rear_flank""#, r#""rear_flnk""#), "rear_flnk");
+    check(
+        consts(r#""rain": 40, "storm": 15"#, r#""rain": 40, "storm": 14"#),
+        "Rain 的天候轉移機率總和是 99",
+    );
+    check(
+        consts(r#""reroll": 10"#, r#""reroll": 11"#),
+        "風向變化機率總和是 101",
+    );
+    check(
+        consts(r#""rout", "victory""#, r#""rout", "rout""#),
+        "day_end_order 有重複",
+    );
 
     let units = |a, b| Units::from_json(&broken("rules/units.json", a, b));
     check(
@@ -350,6 +362,28 @@ fn table_lookups_match_json() {
                 raw["class_matchup_matrix"][an][dn],
                 units.matchup(a, d),
                 "{an} {dn}"
+            );
+        }
+    }
+}
+
+/// 天候表的每一格都要和 JSON 相同；外層是今天、內層是明天。
+#[test]
+fn weather_tables_match_json() {
+    let raw: Value = serde_json::from_str(&read("rules/constants.json")).unwrap();
+    let raw = &raw["battle"];
+    let battle = Constants::from_json(&read("rules/constants.json"))
+        .unwrap()
+        .battle;
+    let names = ["sunny", "cloudy", "rain", "storm"];
+    for (a, an) in Weather::ALL.into_iter().zip(names) {
+        let cost = battle.movement.weather_cost_percent.get(a);
+        assert_eq!(raw["movement"]["weather_cost_percent"][an], *cost, "{an}");
+        for (b, bn) in Weather::ALL.into_iter().zip(names) {
+            let p = battle.weather.transition_percent.get(a).get(b);
+            assert_eq!(
+                raw["weather"]["transition_percent"][an][bn], *p,
+                "{an} {bn}"
             );
         }
     }

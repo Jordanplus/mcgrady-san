@@ -62,6 +62,7 @@ mcgrady-san/
 ├── .gitignore
 ├── docs/
 │   ├── DATA_SCHEMA.md               # 資料結構設計與實體關聯圖（ER Diagram）
+│   ├── BATTLE_RULES_1A.md           # Phase 1a 戰鬥規則（P1-3a 照這份實作）
 │   ├── UI_WIREFRAMES.md             # 7 大核心介面 ASCII Wireframe（16:9 Retina）
 │   ├── ART_PIPELINE.md              # 寫實美術命名、Prompt 與離線生產規範
 │   ├── AUDIO_PIPELINE.md            # 動態四季交響配樂、Foley 與語音管線

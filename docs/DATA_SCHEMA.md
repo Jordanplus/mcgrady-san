@@ -28,7 +28,7 @@ erDiagram
 
 | 檔案路徑 | Schema 檔案 | 主鍵 | 核心說明 |
 | :--- | :--- | :--- | :--- |
-| `data/rules/constants.json` | — | — | 全域常數：30日、名聲1000、經驗60000、軍師門檻、方向傷害倍率、城防絕招門檻、四季與雙模式 |
+| `data/rules/constants.json` | — | — | 全域常數：戰鬥規則（`battle`，逐項說明見 [BATTLE_RULES_1A.md](BATTLE_RULES_1A.md)）、名聲1000、經驗60000、軍師門檻、城防絕招門檻、四季與雙模式 |
 | `data/rules/formations.json` | `formations.schema.json` | `id` | **12 種陣型**（依實機 4×3 索引 `0..11` 固定順序）＋ 地形防禦／移動消耗矩陣 |
 | `data/rules/units.json` | `units.schema.json` | `id` | **方案 B 兵種體系**：4 基礎兵科相剋矩陣 ＋ 12 種地域精銳兵種（解鎖城池/訓練門檻/上限） |
 | `data/rules/ai_personalities.json` | `ai_personalities.schema.json` | `id` | **4 階公平難度**（`easy/normal/hard/super_pk`）＋ **8 組歷史君主人格權重** |

@@ -2,7 +2,7 @@
 
 > **版本**：v2.3（使用者已核可 Phase 0 與 Phase 1a，並於 2026-12-28 採納改進計劃；見 STATUS.md〈計劃審核〉）
 > **更新日期**：2026-12-28
-> **關聯文件**：[STATUS.md](STATUS.md) | [docs/DATA_SCHEMA.md](docs/DATA_SCHEMA.md) | [docs/UI_WIREFRAMES.md](docs/UI_WIREFRAMES.md) | [docs/ART_PIPELINE.md](docs/ART_PIPELINE.md) | [docs/AUDIO_PIPELINE.md](docs/AUDIO_PIPELINE.md) | [docs/UNITS_AND_ELITES.md](docs/UNITS_AND_ELITES.md) | [docs/HAREM_DYNASTY_SYSTEM.md](docs/HAREM_DYNASTY_SYSTEM.md) | [docs/AI_ARCHITECTURE.md](docs/AI_ARCHITECTURE.md) | [docs/ENHANCED_SYSTEMS.md](docs/ENHANCED_SYSTEMS.md)
+> **關聯文件**：[STATUS.md](STATUS.md) | [docs/DATA_SCHEMA.md](docs/DATA_SCHEMA.md) | [docs/UI_WIREFRAMES.md](docs/UI_WIREFRAMES.md) | [docs/ART_PIPELINE.md](docs/ART_PIPELINE.md) | [docs/AUDIO_PIPELINE.md](docs/AUDIO_PIPELINE.md) | [docs/UNITS_AND_ELITES.md](docs/UNITS_AND_ELITES.md) | [docs/HAREM_DYNASTY_SYSTEM.md](docs/HAREM_DYNASTY_SYSTEM.md) | [docs/AI_ARCHITECTURE.md](docs/AI_ARCHITECTURE.md) | [docs/ENHANCED_SYSTEMS.md](docs/ENHANCED_SYSTEMS.md) | [docs/BATTLE_RULES_1A.md](docs/BATTLE_RULES_1A.md)
 
 ---
 
@@ -108,23 +108,39 @@ flowchart TB
   * 直線火壁：沿 6 軸任一方向延伸最遠 `8` 格（城防 ≥ 800）。
   * 大蛇薙：60°/120° 六角扇形最遠 `7` 格（城防 ≥ 900）。
   * 隕石 / 雷光：以目標點（雷光為自身）六角半徑 `3` 格範圍判定（城防 ≥ 900 / 950）。
+* **戰鬥規則**：Phase 1a 的完整規則寫在 [docs/BATTLE_RULES_1A.md](docs/BATTLE_RULES_1A.md)，數值在 `data/rules/constants.json` 的 `battle`。本節只列公式骨架，係數一律寫鍵名（省略 `battle.`）。
 * **A\* 尋路成本公式**：
-  $$\text{StepCost} = \text{BaseTerrainCost}[\text{terrain}][\text{formation.terrain\_type}] \times \text{WeatherMod} \times \text{ZocPenalty}$$
-* **方向性傷害公式（概念骨架）**：
-  $$\text{BaseAtk} = \left(\text{Troops}^{0.55} \times \left(0.6 + \frac{\text{Lea} + \text{War}}{200}\right) \times \left(0.5 + \frac{\text{Training} + \text{Morale}}{400}\right)\right)$$
-  $$\text{Damage} = \text{BaseAtk} \times \frac{\text{FormationAtk}}{\text{max}(1, \text{FormationDef} + \text{TerrainDef}) \times \text{LeadDef}} \times \text{UnitMatchupMult} \times \text{DirMult} \times \text{JointMult} \times \text{SkillMult} \times \text{Rand}(0.92, 1.08)$$
-  * `LeadDef`：`0.75 + 守方統帥 / 200`（統帥 100 為 `1.25`、50 為 `1.0`）。係數是起點，由 `P1-3c` 校準。
-  * `UnitMatchupMult`：依 `data/rules/units.json` 的 4 基礎兵科相剋矩陣（`0.85× ~ 1.20×`），精銳兵種另套用地域特性與屬性修正（詳見 [docs/UNITS_AND_ELITES.md](docs/UNITS_AND_ELITES.md)）。
-  * `DirMult`（6 方向 4 級分層）：正面（差 0 格）`1.0`、前側翼（差 1 格）`1.15`、後側翼（差 2 格）`1.25`、背面（差 3 格）`1.4`。
-  * `JointMult`：鶴翼陣可集結相鄰 **6 格** 友軍發動「一齊攻擊」（每增加 1 支協力部隊遞增倍率）。
-  * **傷兵轉化**：依陣型 `high_wounded_ratio`（如箕形/鉤行）將更高比例損失轉入 `wounded`（可用治療/仙術/籠城恢復）。
+
+  ```text
+  StepCost = ceil(terrain_move_cost[地形][陣型的地形適性] × movement.weather_cost_percent / 100 × ZocPenalty)
+  ```
+
+  * `ZocPenalty`：1a 固定 1.0，保留在 `movement.zoc_cost_percent`；控制區是「進入後當日停止」，不加成本。
+* **方向性傷害公式**：
+
+  ```text
+  BaseAtk = Troops ^ damage.troops_exponent
+          × (damage.lea_war_base + (Lea + War) / damage.lea_war_divisor)
+          × (damage.training_morale_base + (Training + Morale) / damage.training_morale_divisor)
+  LeadDef = damage.lead_def_base + 守方統帥 / damage.lead_def_divisor
+  Damage  = BaseAtk × FormationAtk / (max(1, FormationDef + TerrainDef) × LeadDef)
+          × UnitMatchupMult × DirMult × JointMult × SkillMult
+          × damage.overall_multiplier × Rand
+  ```
+
+  * 係數是起點，由 `P1-3c` 校準。`Rand` 在 `damage.random_permille_min` 到 `damage.random_permille_max` 之間抽整數千分比。
+  * `UnitMatchupMult`：依 `data/rules/units.json` 的 4 基礎兵科相剋矩陣，精銳兵種另套用地域特性與屬性修正（詳見 [docs/UNITS_AND_ELITES.md](docs/UNITS_AND_ELITES.md)）。
+  * `DirMult`（6 方向 4 級分層）：依相差 0、1、2、3 格取 `direction_damage_multiplier` 的 `front`、`front_flank`、`rear_flank`、`rear`。
+  * `JointMult`：鶴翼陣可集結相鄰 **6 格** 友軍發動「一齊攻擊」，為 `1 + joint_attack.bonus_per_helper × 協力隊數`。
+  * **傷兵轉化**：損失的 `wounded.base_percent` 轉入 `wounded`，箕形、鉤行再加陣型的 `wounded_ratio_bonus`（可用治療/仙術/籠城恢復）。
 * **天候、風向與火勢蔓延**：
-  * 每回合每日判定天候（`sunny` 晴 / `cloudy` 陰 / `rain` 雨 / `storm` 豪雨）與 **6 向風向**（`E/NE/NW/W/SW/SE`）。
-  * `rain`/`storm` 自動撲滅火格並禁止火計與火箭；晴/陰天火勢每回合以機率向**順風相鄰格**蔓延，並對格上部隊造成燒傷（藤甲部隊傷害加倍；水神水上免疫）。
-* **戰場勝負判定（30 日上限）**：
-  * 攻方勝：佔領主城、擊破敵總大將、或殲滅全部敵軍。
-  * 守方勝：堅守滿 `30` 日未失主城，或殲滅全部攻方。
-  * 斷糧懲罰：部隊所在勢力兵糧歸零時，每回合士氣暴跌並大量潰散。
+  * 每個日末依 `weather` 區段抽隔日天候（`sunny` 晴 / `cloudy` 陰 / `rain` 雨 / `storm` 豪雨）與 **6 向風向**（`E/NE/NW/W/SW/SE`，代碼是風吹去的方向）。
+  * `rain`/`storm` 自動撲滅火格並禁止火計與火箭；晴/陰天火勢每個日末依 `fire` 區段的機率向**順風相鄰格**蔓延，並對格上部隊造成燒傷（藤甲部隊傷害加倍；水神水上免疫）。
+* **戰場勝負判定**（日數上限 `max_days`）：
+  * 任一方的總大將部隊被擊破或潰散，該方立即戰敗；一方全軍被擊破，也是該方戰敗。
+  * 攻方勝：佔領主城（踏上後到守方回合結束時仍站在上面）。
+  * 守方勝：守滿 `max_days` 日未失主城。
+  * 斷糧懲罰：兵糧歸零後，每個日末依 `supply` 區段扣全軍士氣與兵力。
 
 ### 3.3 單挑與擂台賽狀態機
 * **戰場單挑**：相鄰部隊發起 → AI 依武力/體力/兵力差評估應戰 → 進入「重視攻擊 / 重視防禦 / 鬥志 / 逃跑 / 委任」回合循環 → 累積必殺珠（1/2/3 珠）施展必殺（受傷武力**變紅暫降**）→ 勝負/逃跑結算士氣、勇名、俘虜機率與換將。

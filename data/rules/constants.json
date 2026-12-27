@@ -23,7 +23,78 @@
     "max_troops_per_unit": 20000,
     "default_unranked_max_troops": 8000,
     "max_attack_units": 5,
-    "max_defend_units": 5
+    "max_defend_units": 5,
+    "damage": {
+      "troops_exponent": 0.55,
+      "lea_war_base": 0.6,
+      "lea_war_divisor": 200,
+      "training_morale_base": 0.5,
+      "training_morale_divisor": 400,
+      "lead_def_base": 0.75,
+      "lead_def_divisor": 200,
+      "random_permille_min": 920,
+      "random_permille_max": 1080,
+      "overall_multiplier": 8.9,
+      "min_damage": 1,
+      "counter_ratio": 0.5
+    },
+    "turn": {
+      "first_side": "attacker",
+      "day_end_order": ["fire", "weather", "supply", "wounded", "rout", "victory"]
+    },
+    "movement": {
+      "weather_cost_percent": { "sunny": 100, "cloudy": 100, "rain": 100, "storm": 150 },
+      "zoc_enabled": true,
+      "zoc_cost_percent": 100
+    },
+    "archery": {
+      "min_range": 2,
+      "rain_damage_multiplier": 0.8,
+      "blocked_weathers": ["storm"]
+    },
+    "joint_attack": {
+      "bonus_per_helper": 0.15
+    },
+    "wounded": {
+      "base_percent": 30,
+      "recovery_percent": 10,
+      "stronghold_recovery_percent": 20,
+      "stronghold_terrains": ["castle", "pass"]
+    },
+    "morale": {
+      "max": 100,
+      "melee_loss": { "front": 3, "front_flank": 4, "rear_flank": 6, "rear": 8 },
+      "archery_loss": 2,
+      "destroy_enemy_gain": 10,
+      "ally_destroyed_loss": 5
+    },
+    "supply": {
+      "troops_per_food": 15,
+      "granary_loss_percent": 50,
+      "starvation_morale_loss": 15,
+      "starvation_troop_loss_percent": 5
+    },
+    "weather": {
+      "transition_percent": {
+        "sunny":  { "sunny": 60, "cloudy": 30, "rain": 10, "storm": 0 },
+        "cloudy": { "sunny": 30, "cloudy": 40, "rain": 25, "storm": 5 },
+        "rain":   { "sunny": 10, "cloudy": 35, "rain": 40, "storm": 15 },
+        "storm":  { "sunny": 0,  "cloudy": 30, "rain": 50, "storm": 20 }
+      },
+      "wind_change_percent": { "keep": 60, "clockwise": 15, "counterclockwise": 15, "reroll": 10 }
+    },
+    "fire": {
+      "ignite_int_divisor": 100,
+      "burnable_terrains": ["plain", "forest"],
+      "suppressed_by": ["rain", "storm"],
+      "spread_downwind_percent": 40,
+      "spread_downwind_forest_percent": 60,
+      "spread_side_percent": 15,
+      "burn_troop_loss_percent": 8,
+      "burn_morale_loss": 10,
+      "max_age_days": 3
+    },
+    "provisional_keys": []
   },
   "strategic": {
     "fame_min": 0,

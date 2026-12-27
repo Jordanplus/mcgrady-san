@@ -1,6 +1,7 @@
 use serde::Deserialize;
 use serde_json::Value;
 
+use super::battle_rules::*;
 use super::{LoadError, SchemaV1, parse};
 use crate::grid::Direction;
 
@@ -16,15 +17,6 @@ pub enum CoordSystem {
     AxialCubeWithOddrStorage,
 }
 
-#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Deserialize)]
-#[serde(rename_all = "snake_case")]
-pub enum Weather {
-    Sunny,
-    Cloudy,
-    Rain,
-    Storm,
-}
-
 #[derive(Debug, Clone, Deserialize)]
 #[serde(deny_unknown_fields)]
 pub struct DirectionDef {
@@ -37,27 +29,30 @@ pub struct DirectionDef {
 
 #[derive(Debug, Clone, Deserialize)]
 #[serde(deny_unknown_fields)]
-pub struct DirectionDamage {
-    pub front: f64,
-    pub front_flank: f64,
-    pub rear_flank: f64,
-    pub rear: f64,
-}
-
-#[derive(Debug, Clone, Deserialize)]
-#[serde(deny_unknown_fields)]
 pub struct BattleConstants {
     pub grid_type: GridType,
     pub coord_system: CoordSystem,
     pub max_days: u32,
     pub directions: [DirectionDef; 6],
-    pub direction_damage_multiplier: DirectionDamage,
+    pub direction_damage_multiplier: ByFacing<f64>,
     pub weathers: [Weather; 4],
     pub winds: [Direction; 6],
     pub max_troops_per_unit: u32,
     pub default_unranked_max_troops: u32,
     pub max_attack_units: usize,
     pub max_defend_units: usize,
+    pub damage: DamageRules,
+    pub turn: TurnRules,
+    pub movement: MovementRules,
+    pub archery: ArcheryRules,
+    pub joint_attack: JointAttackRules,
+    pub wounded: WoundedRules,
+    pub morale: MoraleRules,
+    pub supply: SupplyRules,
+    pub weather: WeatherRules,
+    pub fire: FireRules,
+    /// 夜間自行暫定、還沒經使用者核可的鍵。不影響計算，只供晨報與過關檢查查看。
+    pub provisional_keys: Vec<String>,
 }
 
 /// `constants.json`。1a 只用 `battle`，其餘區段只確認存在且是合法 JSON。
@@ -78,6 +73,9 @@ pub struct Constants {
 
 impl Constants {
     pub fn from_json(json: &str) -> Result<Self, LoadError> {
-        parse(json)
+        let data: Self = parse(json)?;
+        data.battle.turn.check()?;
+        data.battle.weather.check()?;
+        Ok(data)
     }
 }

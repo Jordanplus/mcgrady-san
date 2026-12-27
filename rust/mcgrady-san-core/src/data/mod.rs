@@ -6,6 +6,7 @@
 //! 只涵蓋 Phase 1a 用得到的檔案與區段。載入函式吃字串，不碰檔案系統。
 
 mod battle_map;
+mod battle_rules;
 mod constants;
 mod formations;
 mod officers;
@@ -18,9 +19,12 @@ use serde::de::DeserializeOwned;
 use serde::{Deserialize, Deserializer};
 
 pub use battle_map::{BattleMap, DeployZones, Structure, StructureKind, Terrain};
-pub use constants::{
-    BattleConstants, Constants, CoordSystem, DirectionDamage, DirectionDef, GridType, Weather,
+pub use battle_rules::{
+    ArcheryRules, ByFacing, ByWeather, DamageRules, DayEndStep, FireRules, JointAttackRules,
+    MoraleRules, MovementRules, Side, SupplyRules, TurnRules, Weather, WeatherRules, WindChange,
+    WoundedRules,
 };
+pub use constants::{BattleConstants, Constants, CoordSystem, DirectionDef, GridType};
 pub use formations::{
     DefenseRow, Formation, FormationFlags, FormationId, Formations, MoveCostRow, TerrainTable,
     TerrainType,
