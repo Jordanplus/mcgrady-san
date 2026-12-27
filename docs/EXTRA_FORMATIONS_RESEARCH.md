@@ -388,6 +388,6 @@
    - **第一批（MVP 後首個擴充包，純 Tier A 正史核心 4 陣）**：`ba_zhen`（武侯八陣）、`pian_xiang`（偏廂車陣）、`lou_chuan`（樓船艦陣）、`gong_cheng`（轒轀衝車）——此四陣直接解決原版《三國志5》「水戰僅一陣」、「高城防攻城過慢」、「缺專職反騎車營」與「諸葛亮特色陣缺席」四大經典遺憾。
    - **第二批（精銳與謀略擴充 4 陣）**：`xian_deng`（先登盾弩）、`xian_zhen`（陷陣重步）、`wu_dang`（飛軍林陣）、`xuan_xiang`（玄襄疑兵）。
 2. **解耦實作提醒（嚴守 `AGENTS.md` 紅線）**：
-   - 所有 `flags` 觸發邏輯純粹實作於 `rust/mcgrady-san-core/src/battle/`，隨機判定一律經注入之 `RandomNumberGenerator`。
+   - 所有 `flags` 觸發邏輯純粹實作於 `rust/mcgrady-san-core/src/battle/`，隨機判定一律經核心自帶的亂數產生器。
    - `MultiMeshInstance3D` 陣型幾何座標點建議獨立抽成 `data/visuals/formation_layouts.json`。
    - 合入 `data/rules/formations.json` 時，同步更新 `formations.schema.json` 與 `tools/validate_data.py` 以支援選填擴充陣型開關。

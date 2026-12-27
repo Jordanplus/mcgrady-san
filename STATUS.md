@@ -121,7 +121,7 @@
 | **ADR-008** | 兵種與精銳體系 | **方案 B：無庫存 4 基礎兵科 ＋ 12 地域精銳兵種（與陣型正交）** | 保留五代單一兵力俐落節奏，賦予 47 城真實地緣價值，並極大化 `MultiMesh` 寫實軍團外觀辨識度 |
 | **ADR-009** | 電腦 AI 架構 | **四層次協同 AI ＋ 資料驅動君主人格 ＋ 公平難度階梯** | 拒絕偷改骰子作弊；以 4 張六邊形影響力地圖、Combo 排程、1/2-ply 無頭推演與 Headless Arena 壓測達成真智慧 |
 | **ADR-010** | Apple Silicon 異質運算 | **M4 CPU（Rust+Rayon）＋ GPU（MetalFX/HDR/Compute VAT）＋ NPU（Core ML `.mlpackage`）三核協同** | 各司其職發揮 24GB 統一記憶體效益；AI 預留 `EvaluatorTrait` 接輕量（5–15MB）盤面價值網路上 ANE，選配 1B–3B 對話模型進戰場前自動卸載 |
-| **ADR-011** | 進階寫實、影音、重播與終局防疲勞 | **六大進階系統納入正式規劃（[AUDIO_PIPELINE.md](docs/AUDIO_PIPELINE.md)、[ENHANCED_SYSTEMS.md](docs/ENHANCED_SYSTEMS.md)）** | 涵蓋 Clean-Room 動態四季／危機交響配樂（鎖定 `~/Gemini/music-gen`：Route A `ACE-Step 1.5` / 升級路線 `ACE Music v1 Flash` + Route B ABC/FluidSynth `make_loop.py`）與預烘語音、可開關戰場迷霧、四季氣候戰術化（冬河結冰/耗糧 `1.3×`）、確定性 `.msanreplay` + Action Cam、macOS 原生手勢/Game Mode/ProMotion/iCloud、以及都督/勸降/反霸同盟終局體系 |
+| **ADR-011** | 進階寫實、影音、重播與終局防疲勞 | **六大進階系統納入正式規劃（[AUDIO_PIPELINE.md](docs/AUDIO_PIPELINE.md)、[ENHANCED_SYSTEMS.md](docs/ENHANCED_SYSTEMS.md)）** | 涵蓋原創動態四季／危機交響配樂（鎖定 `~/Gemini/music-gen`：Route A `ACE-Step 1.5` / 升級路線 `ACE Music v1 Flash` + Route B ABC/FluidSynth `make_loop.py`）與預烘語音、可開關戰場迷霧、四季氣候戰術化（冬河結冰/耗糧 `1.3×`）、確定性 `.msanreplay` + Action Cam、macOS 原生手勢/Game Mode/ProMotion/iCloud、以及都督/勸降/反霸同盟終局體系 |
 | **ADR-012** | 開發機轉移 | **主開發機改為 MacBook Pro M5／32 GB**（原 M4／24 GB） | 使用者決定。repo 內連結改相對路徑、外部管線改 `~/Gemini/...`，兩台機器通用；效能基準機維持 M4／24 GB（使用者裁決 D5） |
 | **ADR-013** | Phase 1 拆分 | **1a 規則核心可玩（2D）→ 過關 → 1b 寫實 3D** | 使用者同意（2026-12-27）。避免規則不好玩時賠掉整套 3D 工作；過關門檻已核可（D1） |
 | **ADR-014** | 定妝測試模型 | **`P0-6` 用 `flux3-klein`** | 使用者指定（2026-12-27）。M5 已有權重；授權有條件：年營收低於 US$5M、散布前審圖。ADR-005 的 500+ 立繪主力是否跟著改，等定妝結果再決定 |

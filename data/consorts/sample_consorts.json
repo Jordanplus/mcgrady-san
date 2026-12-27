@@ -109,7 +109,7 @@
       "inheritable_skills": ["discord", "confuse", "inspire"],
       "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
       "historical_note_zh": "《拾遺記》稱江東絕色，孫權晚年立為皇后、孫亮之母。",
-      "art_profile": { "visual_archetype": "wu_bewitching_palace_beauty", "face_lock_required": false }
+      "art_profile": { "visual_archetype": "wu_palace_consort", "face_lock_required": false }
     },
     {
       "id": "lady_xu_kuaiji", "name_zh": "徐氏", "title_zh": "剛烈女傑", "birth_year": 186,
@@ -129,7 +129,7 @@
       "inheritable_skills": ["encourage", "rally_calm", "inspire"],
       "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
       "historical_note_zh": "原秦宜祿之妻，下邳城破後曹操自留納為側室，生金鄉公主、曹林、曹袞。",
-      "art_profile": { "visual_archetype": "alluring_war_torn_noblewoman", "face_lock_required": false }
+      "art_profile": { "visual_archetype": "war_torn_noblewoman", "face_lock_required": false }
     },
     {
       "id": "lady_zou", "name_zh": "鄒氏", "title_zh": "宛城麗人", "birth_year": 168,
@@ -139,7 +139,7 @@
       "inheritable_skills": ["discord", "confuse", "inspire"],
       "historical_tier": "C_public", "mode_availability": ["classic_pk", "realistic"],
       "historical_note_zh": "正史僅載「張濟妻」，無姓氏籍貫；「鄒氏」一名源自《三國演義》宛城之戰。",
-      "art_profile": { "visual_archetype": "wancheng_enchanting_widow", "face_lock_required": false }
+      "art_profile": { "visual_archetype": "wancheng_noble_widow", "face_lock_required": false }
     },
     {
       "id": "lady_fan", "name_zh": "樊氏", "title_zh": "桂陽國色", "birth_year": 186,

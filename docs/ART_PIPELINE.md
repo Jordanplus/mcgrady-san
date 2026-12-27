@@ -9,7 +9,7 @@
 | 資產類型 | 目標路徑（`game/assets/`） | 尺寸 / 格式 | `Image-gen` 主力模型 | 授權 |
 | :--- | :--- | :--- | :--- | :--- |
 | **史實武將立繪（500+）** | `portraits/{officer_id}_{age}.png` | `768×1024`（3:4 直式）PNG | mflux `klein-4b` | Apache-2.0 ✅ |
-| **核心名將鎖臉一致組**（40–60 人） | `portraits/{officer_id}_ref640.png` → `events/` | `640×640` 鎖臉 ref；事件 CG `1920×1080` | ComfyUI `Juggernaut XL v9` + IP-Adapter plus-face / FaceDetailer（或 `FLUX.1-schnell GGUF + PuLID`） | 創作免授權 / Apache-2.0 ✅ |
+| **核心名將鎖臉一致組**（40–60 人） | `portraits/{officer_id}_ref640.png` → `events/` | `640×640` 鎖臉 ref；事件 CG `1920×1080` | ComfyUI `Juggernaut XL v9` + IP-Adapter plus-face / FaceDetailer | 創作免授權 ✅ |
 | **44 件寶物寫實圖鑑** | `treasures/{treasure_id}.png` | `1024×1024` PNG | ComfyUI `Juggernaut XL`（靜物光影） | 創作免授權 ✅ |
 | **4K/8K 主視覺／讀取畫面／背景** | `events/bg_*.png` | `3840×2160` PNG | ComfyUI + `VAEDecodeTiled`（6 參全填）+ 選配 `SeedVR2-3B` | Apache-2.0 ✅ |
 | **多人複雜群像歷史事件 CG** | `events/{event_id}.png` | `1920×1080` / 4K基底 PNG | 雲端 `apipass.dev`（GPT Image 2.6 / Nano Banana 3） | 依條款 |

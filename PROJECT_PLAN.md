@@ -79,7 +79,7 @@ flowchart TB
 
 ### 設計原則
 1. **邏輯與畫面徹底解耦**：`rust/mcgrady-san-core/` 嚴禁引入任何 Godot 節點或 API，以 `cargo test` 獨立高速驗證；`rust/mcgrady-san-gdext/` 僅作薄型資料橋接；`game/` GDScript 僅負責 3D 表現、Shader、音效與 Retina UI。
-2. **確定性亂數（Seeded RNG）**：每場戰役與單挑使用獨立 `RandomNumberGenerator` 種子，支援重播、除錯與平衡驗證。
+2. **確定性亂數（Seeded RNG）**：每場戰役與單挑使用核心自帶的亂數產生器與獨立種子，支援重播、除錯與平衡驗證。
 3. **100% 資料驅動**：所有數值、地圖、劇本與事件集中於 `data/*.json`，PK 內建編輯器與社群 Mod 可直接讀寫相同 Schema。
 
 ---
@@ -182,7 +182,7 @@ stateDiagram-v2
 * **軍團渲染**：以 `MultiMeshInstance3D` 在單格上實例化 30–60 名漢末士兵／騎兵／弓手／戰船，依 12 陣型幾何座標排列並支援變陣插值。
 * **AI 資產雙軌制（M4 24GB 嚴守商用授權）**：
   * **500+ 跨年齡立繪**：mflux `klein-4b`（Apache-2.0，同 seed 青/中/老年三階段）。
-  * **40–60 核心名將鎖臉組 & 事件 CG**：ComfyUI `Juggernaut XL` + IP-Adapter plus-face / FaceDetailer（可商用替代 `FLUX.1-schnell GGUF + PuLID`）。
+  * **40–60 核心名將鎖臉組 & 事件 CG**：ComfyUI `Juggernaut XL` + IP-Adapter plus-face / FaceDetailer（PuLID 依賴非商用人臉模型，不用於正式資產）。
   * **44 寶物與 4K/8K 主視覺**：ComfyUI `VAEDecodeTiled`（6 參數全填零接縫）+ `SeedVR2-3B`（短邊 ≤1536）。
   * **多人複雜歷史事件群像**：`cloud/generate_image.py`（`apipass.dev`）備援。
 

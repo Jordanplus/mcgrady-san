@@ -1,21 +1,23 @@
 # mcgrady-san
 
-> **完全開源 · 非商業專案（Open Project）· 專為 Apple Silicon 打造的現代寫實 3D《三國志5 威力加強版》重製計劃。**
+> **開源 · 作者不營利 · 專為 Apple Silicon 打造的現代寫實 3D《三國志5 威力加強版》重製計劃。**
+>
+> **本專案為非官方的愛好者作品，與原作權利人無關，未獲其授權或背書。**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Platform: macOS Apple Silicon](https://img.shields.io/badge/Platform-macOS%20Apple%20Silicon-000000?logo=apple&logoColor=white)](TOOLCHAIN.md)
 [![Engine: Godot 4.7 Metal](https://img.shields.io/badge/Engine-Godot%204.7%20Metal-478CBF?logo=godotengine&logoColor=white)](PROJECT_PLAN.md)
 [![Core: Rust](https://img.shields.io/badge/Core-Rust%20%2B%20gdext-DEA584?logo=rust&logoColor=black)](PROJECT_PLAN.md)
-[![Status: Phase 0](https://img.shields.io/badge/Status-Phase%200%20Planning%20Complete-success)](STATUS.md)
+[![Status: Phase 1a not started](https://img.shields.io/badge/Status-Phase%201a%20not%20started-lightgrey)](STATUS.md)
 
 ---
 
 ## 專案宣言
 
-- **完全開源（MIT License）**：本專案程式碼、JSON Schema、核心規則資料與規劃文件以 **MIT 授權** 完全公開，歡迎社群自由學習、研究、提 Issue 與發送 Pull Request。
-- **非商業專案（Non-Commercial / Open Project）**：純粹出於對經典三國大戰略遊戲與漢末歷史考據的熱愛而發起，**不打算商用、不設營利或課金機制**。
+- **開源（MIT License）**：本倉庫的程式碼、JSON Schema、規則資料與原創文件採用 **MIT 授權**，歡迎社群自由學習、研究、提 Issue 與發送 Pull Request。
+- **作者不營利**：純粹出於對經典三國大戰略遊戲與漢末歷史考據的熱愛而發起，作者不營利，也不設課金機制；程式碼授權（MIT）不限制商用。
 - **專為 Apple 打造（Apple Silicon First）**：從底層架構就針對 macOS / Apple Silicon（M 系列晶片，基準機 M4 / 24 GB）量身設計，充分釋放 **Metal Forward+ / HDR / MetalFX**、**純 Rust 原生 `aarch64-apple-darwin` 核心模擬** 與 **Apple Neural Engine（Core ML NPU）** 的異質運算優勢，並規劃原生 **Trackpad 多指手勢、Game Mode、ProMotion 120Hz 自適應與 iCloud Drive 跨 Mac 同步**。
-- **版權原則**：**不包含、不解包、不散布光榮原版的程式、圖像（含 `KAODATA.S5` 頭像與地圖點陣圖）、音樂錄音或對白文本**；程式碼、美術與音訊皆為自製。遊戲規則參考公開考據，部分數值目前沿用考據結果，將在 Phase 1a 校準時換成自訂值。亦禁用現代商業遊戲二創角色名（由自動化驗證腳本攔截）。
+- **版權原則**：**不包含、不解包、不散布光榮原版的程式、圖像（含 `KAODATA.S5` 頭像與地圖點陣圖）、音樂錄音或對白文本**；程式碼、美術與音訊皆為自製。遊戲規則參考公開考據，部分數值目前沿用考據結果；Phase 1a 校準時會把陣型、地形防禦與官爵三張表換成自訂值，其餘暫不更換。亦避免使用現代商業遊戲的二創角色名（驗證腳本目前只檢查公主檔的一個名字，其餘靠人工審閱）。
 
 ---
 
@@ -105,14 +107,14 @@ mcgrady-san/
 > 目前專案位於 **Phase 0 收尾階段**（規劃與資料驗證已就緒 `5/6`，計劃已核可，下一步為 Phase 1a：`rust/mcgrady-san-core`）。
 
 ```bash
-# 1. 驗證所有 JSON 資料、外鍵參照、二創角色名禁詞與 47 城雙向連通圖
+# 1. 驗證所有 JSON 資料、外鍵參照與 47 城雙向連通圖
 python3 tools/validate_data.py
 
 # 2. 一鍵檢查：資料、反向測試、文件連結、Rust、Godot 匯入（沒裝的會標 SKIP）
 tools/check.sh
 
 # 3. 開啟 Godot 編輯器（macOS）
-/Applications/Godot.app/Contents/MacOS/Godot --editor --path game
+~/Applications/Godot.app/Contents/MacOS/Godot --editor --path game
 
 # 4. 預覽同步離線美術資產（乾跑模式）
 python3 tools/sync_art_from_imagegen.py --dry-run
@@ -146,7 +148,7 @@ python3 tools/sync_art_from_imagegen.py --dry-run
 
 ## 授權與致謝
 
-- **專案授權**：本倉庫程式碼、資料結構與原創文件採用 [MIT License](LICENSE)（Copyright © 2026 Jordanplus）。
+- **專案授權**：本倉庫的程式碼、JSON Schema、規則資料與原創文件採用 [MIT License](LICENSE)（Copyright © 2026 Jordanplus）。
 - **歷史與典籍**：三國歷史、地名、《三國志》、《後漢書》與《三國演義》皆屬公有領域。
 - **開源與工具生態致謝**：
   - [Godot Engine](https://godotengine.org/)（MIT License）

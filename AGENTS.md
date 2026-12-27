@@ -28,8 +28,9 @@
   ```
 
 ## 4. 版權與開源合規紅線
-- **專案定位**：`mcgrady-san` 為**完全開源（MIT License）、非商業用途、專為 Apple Silicon 打造之 Open Project**。
-- 內容僅可使用公有領域之三國歷史、地名、《三國演義》典故與原創設計；規則可參考公開考據，數值以自訂為準（ADR-016）。對外不得自稱淨室（Clean-Room）開發。
+- **專案定位**：`mcgrady-san` 為**開源（MIT License）、作者不營利、專為 Apple Silicon 打造的非官方愛好者作品**；程式碼授權不限制商用。
+- 內容僅可使用公有領域之三國歷史、地名、《三國演義》典故與原創設計；規則可參考公開考據；部分數值目前沿用考據結果，Phase 1a 校準時把陣型、地形防禦與官爵三張表換成自訂值（ADR-016）。對外不得自稱淨室（Clean-Room）開發。
 - **嚴禁**解包、引用或複製光榮原版執行檔、`KAODATA.S5` 頭像、地圖點陣素材、服部隆之原版配樂錄音或逐字對話文本。
-- 使用 `~/Gemini/Image-gen` 產出正式遊戲資產時，**僅限可商用授權模型**（如 `klein-4b`、`FLUX.1-schnell GGUF + PuLID`、`SeedVR2-3B`、`Juggernaut XL`、符合條件之 `flux3-klein`），嚴禁使用 `klein-9b` 等非商用權重。
+- 使用 `~/Gemini/Image-gen` 產出正式遊戲資產時，**僅限可商用授權模型**（如 `klein-4b`、`SeedVR2-3B`、`Juggernaut XL`、符合條件之 `flux3-klein`），嚴禁使用 `klein-9b` 等非商用權重。**PuLID 路線依賴非商用人臉模型，不得用於正式資產。**
+- **妃嬪與公主立繪一律描繪成年人**：prompt 的外觀年齡下限為 20，不直接代入遊戲內年齡；`visual_archetype` 禁用性暗示字眼。
 - 使用 `~/Gemini/music-gen` 產出正式音樂時，**FluidSynth（LGPL）嚴禁嵌入遊戲本體**，僅供離線渲染為 `.ogg`/`.wav`；`ACE-Step 1.5`（MIT）可無條件商用；若升級採用 `ACE Music v1 Flash`，須遵守其 Community License（個人與關聯企業年總營收逾 **USD 500,000** 須於 30 日內書面通知 `support@acemusic.ai` 另簽授權，且公開散布之產品須於 Credits／關於頁與專案頁面標註 `ACE Music` `https://acemusic.ai`）。

@@ -65,7 +65,7 @@
   5. **切磋才藝（-5 點）**：依據雙方智/武判定，成功大幅提升親密並額外增加君主與妃嬪經驗值。
 
 ### 4.2 懷孕機率與後宮冷落危機
-- **懷孕判定**：單次宮宴結束時，若在席妃嬪親密度 `>= 60` 且未懷孕，依 `(affinity - 50) * 0.6% + ruler_stamina_bonus` 經注入之 `RandomNumberGenerator` 檢定懷孕（**懷胎 `10` 個月**）。
+- **懷孕判定**：單次宮宴結束時，若在席妃嬪親密度 `>= 60` 且未懷孕，依 `(affinity - 50) * 0.6% + ruler_stamina_bonus` 經核心自帶的亂數產生器 檢定懷孕（**懷胎 `10` 個月**）。
 - **爭寵與冷落危機**：若後宮妃嬪數 **`>= 3`** 且連續 **`18` 個月** 未召開內廷宮宴，將觸發「椒房爭寵／內廷不和」事件：消耗國庫資金（或降低君主名聲 `5–15` 與部分妃嬪親密度）。
 
 ---
@@ -73,7 +73,7 @@
 ## 五、 子嗣遺傳公式、太傅培養與血脈繼承
 
 ### 5.1 性別判定與五圍先天遺傳公式
-懷胎 `10` 個月臨盆時，經注入之確定性 `RandomNumberGenerator` 以 **`child_female_ratio`（預設 `0.5`，即 50/50 機率）** 決定誕下 **世子（男）** 或 **公主（女）**。男女雙方同享以下初始五圍（`lea / war / int / pol / cha`）遺傳公式：
+懷胎 `10` 個月臨盆時，經核心自帶的確定性亂數產生器 以 **`child_female_ratio`（預設 `0.5`，即 50/50 機率）** 決定誕下 **世子（男）** 或 **公主（女）**。男女雙方同享以下初始五圍（`lea / war / int / pol / cha`）遺傳公式：
 $$\text{ChildStat} = \text{clamp}\Big(\text{round}\big(0.45 \times \text{FatherStat} + 0.35 \times \text{MotherStat} + 0.10 \times \text{CapitalCultureBonus} + \text{Rand}(-8, +15)\big),\ 25,\ 100\Big)$$
 - 其中 `CapitalCultureBonus` 由首都對應指標（如農業/商業/城防度 `0..999` 換算為 `0..100`）提供。
 
@@ -128,5 +128,5 @@ $$\text{ChildStat} = \text{clamp}\Big(\text{round}\big(0.45 \times \text{FatherS
 - **美術風格基調**：東漢末年典雅寫實厚塗油畫風、嚴守漢代深衣／曲裾／步搖／發髻歷史考據，端莊大氣。
 - **Prompt 範本**：
 ```text
-Realistic historical oil-painted portrait of a dignified noblewoman from the late Eastern Han Dynasty (c. 200 AD), {age} years old Chinese woman, {facial_and_hair_description}, wearing authentic Han dynasty layered silk shenyi robe in muted {color_palette} with delicate embroidered collar and gold hairpins (buyao), serene poised expression, half-body waist-up framing inside a warmly lit wooden palace chamber with paper screen lanterns and distant courtyard garden, fine brushstroke texture, natural skin pores, classical museum oil painting feel, no text, no watermark, no modern makeup
+Realistic historical oil-painted portrait of a dignified noblewoman from the late Eastern Han Dynasty (c. 200 AD), an adult Chinese woman in her twenties or older, {facial_and_hair_description}, wearing authentic Han dynasty layered silk shenyi robe in muted {color_palette} with delicate embroidered collar and gold hairpins (buyao), serene poised expression, half-body waist-up framing inside a warmly lit wooden palace chamber with paper screen lanterns and distant courtyard garden, fine brushstroke texture, natural skin pores, classical museum oil painting feel, no text, no watermark, no modern makeup
 ```

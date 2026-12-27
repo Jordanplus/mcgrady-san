@@ -56,7 +56,7 @@ erDiagram
 每位武將可定義 `art_profile` 供離線批次腳本讀取：
 - `age_stages`：`["youth", "prime", "elder"]`（決定需產出幾張跨年齡寫實立繪）
 - `visual_archetype`：漢末服飾與臉型定位（如 `imperial_warlord`, `shu_strategist`, `heavy_general`）
-- `face_lock_required`：核心名將設 `true`，改走 ComfyUI IP-Adapter / PuLID 鎖臉一致組，確保頭像、單挑與歷史事件 CG 100% 同一張臉。
+- `face_lock_required`：核心名將設 `true`，改走 ComfyUI IP-Adapter 鎖臉一致組，確保頭像、單挑與歷史事件 CG 100% 同一張臉。
 
 ### 3.3 PK 編輯器與存檔相容原則
 - 遊戲本體 `data/` 視為唯讀基準資料；玩家透過 PK 內建編輯器自訂或修改的武將/寶物/劇本，執行期寫入 Godot `user://mods/` 或 `user://saves/` 並以 `id` 覆蓋合併（Overlay Merge）。
