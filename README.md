@@ -82,7 +82,7 @@ mcgrady-san/
 │   ├── scenarios/                   # 11 劇本初始設定（含 184 黃巾之亂範本）
 │   ├── battle_maps/                 # Pointy-Top 六邊形戰場地圖（含洛陽・虎牢關 MVP）
 │   └── events/                      # 歷史事件觸發器與效果定義
-├── rust/                            # Rust 核心模擬與 GDExtension 橋接（規劃中，尚未建立）
+├── rust/                            # Rust 核心模擬與 GDExtension 橋接（已有資料載入、尋路與橋接探針）
 │   ├── mcgrady-san-core/            # 純 Rust crate（確定性模擬 / Rayon AI / serde / cargo test）
 │   │   └── src/                     # grid / battle / strategic / duel / dynasty / ai / replay / events / data
 │   └── mcgrady-san-gdext/           # godot-rust (gdext v0.5.4+) 薄型橋接層
@@ -104,7 +104,7 @@ mcgrady-san/
 
 ## 快速開始
 
-> 目前即將開始 **Phase 1a**（規劃與資料驗證已就緒，Phase 0 只剩美術定妝測試；下一步是 Rust 工作區與橋接探針）。
+> 目前在 **Phase 1a**（規劃與資料驗證已就緒，Phase 0 只剩美術定妝測試；Rust 資料載入、六邊形尋路與 Godot 橋接探針已完成）。
 
 ```bash
 # 1. 驗證所有 JSON 資料、外鍵參照與 47 城雙向連通圖
