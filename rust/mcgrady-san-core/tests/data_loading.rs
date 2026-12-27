@@ -59,8 +59,26 @@ fn constants_match_grid_directions() {
     }
     assert_eq!(battle.winds, Direction::ALL);
     assert_eq!((battle.max_days, battle.max_troops_per_unit), (30, 20_000));
-    assert_eq!(battle.direction_damage_multiplier.rear, 1.4);
-    assert_eq!(battle.weathers[3], Weather::Storm);
+    let d = &battle.direction_damage_multiplier;
+    assert_eq!(
+        [d.front, d.front_flank, d.rear_flank, d.rear],
+        [1.0, 1.15, 1.25, 1.4]
+    );
+    assert_eq!(battle.weathers, Weather::ALL);
+    // 使用者核可的結構性規則（G2、G22），改動要先經同意
+    assert_eq!(battle.turn.first_side, Side::Attacker);
+    assert_eq!(
+        battle.turn.day_end_order,
+        [
+            DayEndStep::Fire,
+            DayEndStep::Weather,
+            DayEndStep::Supply,
+            DayEndStep::Wounded,
+            DayEndStep::Rout,
+            DayEndStep::Victory
+        ]
+    );
+    assert!(battle.movement.zoc_enabled);
 }
 
 #[test]
@@ -219,21 +237,37 @@ fn broken_data_is_rejected() {
         "schema_version",
     );
 
-    let consts = |a, b| Constants::from_json(&broken("rules/constants.json", a, b));
+    let consts = |a: &str, b: &str| Constants::from_json(&broken("rules/constants.json", a, b));
     check(
         consts(r#""max_days""#, r#""max_day""#),
         "unknown field `max_day`",
     );
     check(consts(r#""fog_of_war""#, r#""fog_of_wars""#), "fog_of_wars");
     check(consts(r#""rear_flank""#, r#""rear_flnk""#), "rear_flnk");
+    for (row, day) in [
+        (r#""sunny": 60, "cloudy": "#, "Sunny"),
+        (r#""sunny": 30, "cloudy": "#, "Cloudy"),
+        (r#""sunny": 10, "cloudy": "#, "Rain"),
+        (r#""sunny": 0,  "cloudy": "#, "Storm"),
+    ] {
+        // 在陰天機率前面補一個 1，讓該列總和多 100
+        let bad = row.replace(r#""cloudy": "#, r#""cloudy": 1"#);
+        check(
+            consts(row, &bad),
+            &format!("{day} 的天候轉移機率總和是 200"),
+        );
+    }
     check(
         consts(r#""rain": 40, "storm": 15"#, r#""rain": 40, "storm": 14"#),
         "Rain 的天候轉移機率總和是 99",
     );
-    check(
-        consts(r#""reroll": 10"#, r#""reroll": 11"#),
-        "風向變化機率總和是 101",
-    );
+    for (reroll, sum) in [("9", 99), ("11", 101)] {
+        let bad = format!(r#""reroll": {reroll}"#);
+        check(
+            consts(r#""reroll": 10"#, &bad),
+            &format!("風向變化機率總和是 {sum}"),
+        );
+    }
     check(
         consts(r#""rout", "victory""#, r#""rout", "rout""#),
         "day_end_order 有重複",
@@ -286,6 +320,20 @@ fn broken_data_is_rejected() {
         "attacker 有 0 位總大將",
     );
     check(setup("[17, 5]", "[10, 7]"), "(10, 7) 有兩隊以上");
+    check(setup("[17, 5]", "[18, 6]"), "(18, 6) 有兩隊以上");
+    for (from, to, count) in [(false, true, 2), (true, false, 0)] {
+        let mut bad: Value = serde_json::from_str(&read(SETUP)).unwrap();
+        let units = bad["defender"]["units"].as_array_mut().unwrap();
+        let unit = units
+            .iter_mut()
+            .find(|u| u["is_commander"] == from)
+            .unwrap();
+        unit["is_commander"] = to.into();
+        check(
+            BattleSetup::from_json(&bad.to_string()),
+            &format!("defender 有 {count} 位總大將"),
+        );
+    }
     check(
         setup(r#""initial_wind": null"#, r#""initial_wind": "N""#),
         "unknown variant `N`",

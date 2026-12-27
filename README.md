@@ -97,7 +97,7 @@ mcgrady-san/
 └── tools/
     ├── check.sh                     # 一鍵檢查（提交前必跑）
     ├── validate_data.py             # JSON Schema、外鍵、47 城連通性、戰場地圖驗證器（需 jsonschema）
-    ├── test_validate_data.py        # 驗證器的反向測試（71 種壞法都要抓到）
+    ├── test_validate_data.py        # 驗證器的反向測試（85 種壞法都要抓到）
     ├── check_links.py               # Markdown 本地連結檢查
     └── sync_art_from_imagegen.py    # 離線寫實美術資產同步工具
 ```

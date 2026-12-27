@@ -128,6 +128,20 @@ CASES = [
     ("常數：風向機率總和不是 100", CONST, lambda d: d["battle"]["weather"]["wind_change_percent"].update(reroll=11), "wind_change_percent 總和是 101"),
     ("常數：亂數上下限顛倒", CONST, lambda d: d["battle"]["damage"].update(random_permille_min=1081), "亂數下限大於上限"),
     ("地圖圖例重複鍵", MAP, ('"S": "swamp"', '"S": "swamp", "S": "plain"'), "重複的鍵: ['S']"),
+    ("數值寫成 NaN", CONST, ('"troops_exponent": 0.55', '"troops_exponent": NaN'), "不可使用 NaN"),
+    ("移動成本寫成 2.0", FORM, lambda d: d["terrain_move_cost"]["plain"].update(plain=2.0), "terrain_move_cost/plain/plain: 2.0 is not of type 'integer'"),
+    ("五圍寫成 76.0", OFF, lambda d: d["officers"][0]["stats"].update(lea=76.0), "stats/lea: 76.0 is not of type 'integer'"),
+    ("地圖座標寫成 1.0", MAP, lambda d: d["structures"][0].update(x=1.0), "structures/0/x: 1.0 is not of type 'integer'"),
+    ("糧數超過 32 位元", SETUP, lambda d: d["attacker"].update(food=10**12), "attacker/food: 1000000000000 is greater than"),
+    ("第二份編制 id 重複", "battle_setups/extra.json", second(SETUP), "重複 id: hulao_mvp"),
+    ("資料檔放在更深的目錄", "mods/rules/constants.json", second(CONST), "mods/rules/constants.json 沒有對應的 schema"),
+    ("schema 的 $ref 寫錯", "schemas/battle_setup.schema.json", lambda d: d["properties"]["attacker"].update({"$ref": "#/$defs/sides"}), "battle_setup.schema.json 的 $ref 無法解析"),
+    ("schema 被清空", "schemas/battle_setup.schema.json", lambda d: d.clear(), "battle_setup.schema.json 頂層沒有 type: object"),
+    ("官爵清空", RANKS, lambda d: d["general_ranks"].clear(), "general_ranks: [] should be non-empty"),
+    ("少一個陣型", FORM, lambda d: d["formations"].pop(), "is too short"),
+    ("弓矢最短距離大於射程", CONST, lambda d: d["battle"]["archery"].update(min_range=3), "小於 archery.min_range 3"),
+    ("傷兵比例合計超過 100%", CONST, lambda d: d["battle"]["wounded"].update(base_percent=66), "傷兵比例合計 101%"),
+    ("暫定鍵不存在", CONST, lambda d: d["battle"]["provisional_keys"].append("battle.fire.max_age_dayz"), "battle.fire.max_age_dayz 不存在"),
     ("新增沒有 schema 的資料檔", "rules/mystery.json", lambda d: d.update(x=1), "沒有對應的 schema"),
 ]
 
@@ -147,6 +161,7 @@ def run(case=None):
             else:
                 data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
                 case[2](data)
+                path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
         return subprocess.run([sys.executable, str(repo / "tools" / "validate_data.py")], capture_output=True, text=True)
 

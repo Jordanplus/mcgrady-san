@@ -35,10 +35,11 @@ cargo_test() {
 
 # 架構紅線：core 是純 Rust，連開發與建置用的相依都不得牽到 godot（ADR-017）。
 check_core_deps() {
-  local tree
-  tree=$(cargo tree --manifest-path "$manifest" -p mcgrady-san-core -e normal,build,dev --target all --prefix none 2>&1) || { echo "$tree"; return 1; }
-  if grep -i godot <<<"$tree"; then echo "mcgrady-san-core 不得相依 godot"; return 1; fi
-  echo "$(sort -u <<<"$tree" | wc -l | tr -d ' ') 個套件，不含 godot"
+  local tree names
+  tree=$(cargo tree --manifest-path "$manifest" -p mcgrady-san-core --all-features -e normal,build,dev --target all --prefix none 2>&1) || { echo "$tree"; return 1; }
+  names=$(awk '{ print $1 }' <<<"$tree" | sort -u)  # 只比對套件名，路徑裡有 godot 不算
+  if grep -E 'godot|gdext' <<<"$names"; then echo "mcgrady-san-core 不得相依 godot"; return 1; fi
+  echo "$(wc -l <<<"$names" | tr -d ' ') 個套件，不含 godot"
 }
 
 # --import 有錯也回 exit 0，所以要看輸出；加時限是因為 Godot 出錯會跳對話框等人按。

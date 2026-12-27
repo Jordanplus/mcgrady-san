@@ -22,8 +22,8 @@
           "name_zh": { "type": "string" },
           "courtesy_zh": { "description": "史書沒有記載字的武將是 null", "type": ["string", "null"], "minLength": 1 },
           "gender": { "enum": ["M", "F"] },
-          "birth_year": { "type": "integer" },
-          "death_year": { "type": "integer" },
+          "birth_year": { "type": "integer", "minimum": 0, "maximum": 400 },
+          "death_year": { "type": "integer", "minimum": 0, "maximum": 400 },
           "stats": {
             "type": "object",
             "additionalProperties": false,
@@ -51,7 +51,7 @@
               }
             }
           },
-          "valor": { "type": "integer", "minimum": 0 },
+          "valor": { "type": "integer", "minimum": 0, "maximum": 100000 },
           "is_immortal_sage": { "type": "boolean" },
           "art_profile": {
             "type": "object",

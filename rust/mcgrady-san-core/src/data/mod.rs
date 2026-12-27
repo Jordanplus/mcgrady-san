@@ -1,7 +1,8 @@
 //! `data/` 的強型別。欄位以這裡的型別為準：多一個、少一個或拼錯都會載入失敗
 //! （例外是 `ranks.json` 的 `verified_in_video`，可省略）。
 //!
-//! 物件寫成依序排列的陣列時 serde 不會擋，要靠 `tools/validate_data.py` 的 schema。
+//! 數值範圍（例如除數不可為 0）與「物件寫成依序排列的陣列」這裡不擋，
+//! 要靠 `tools/validate_data.py` 的 schema。
 //!
 //! 只涵蓋 Phase 1a 用得到的檔案與區段。載入函式吃字串，不碰檔案系統。
 

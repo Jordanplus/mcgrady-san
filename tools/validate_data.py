@@ -18,7 +18,8 @@ from collections import deque
 from pathlib import Path
 
 try:
-    from jsonschema import Draft202012Validator, SchemaError
+    from jsonschema import Draft202012Validator, SchemaError, validators
+    from referencing.exceptions import Unresolvable
 except ImportError:
     sys.exit("ERROR: 缺少 jsonschema，請改用：uv run tools/validate_data.py")
 
@@ -45,7 +46,14 @@ SCHEMA_FOR = {
     "world/cities.json": "cities",
 }
 # schema 裡允許出現的關鍵字；拼錯的關鍵字 JSON Schema 會直接忽略，等於沒有檢查
-SCHEMA_KEYWORDS = set(Draft202012Validator.VALIDATORS) | {"$schema", "$id", "$defs", "title", "description"}
+SCHEMA_KEYWORDS = set(Draft202012Validator.VALIDATORS) | {
+    "$schema", "$id", "$defs", "$comment", "title", "description", "default", "examples", "then", "else",
+}
+# JSON Schema 把 1.0 當整數，Rust 的整數型別不收；這裡從嚴
+StrictValidator = validators.extend(
+    Draft202012Validator,
+    type_checker=Draft202012Validator.TYPE_CHECKER.redefine("integer", lambda _, v: type(v) is int),
+)
 # 6 方向的 (id, 代碼, dq, dr)，與 rust/mcgrady-san-core/src/grid 相同
 HEX_DIRECTIONS = [(0, "E", 1, 0), (1, "NE", 1, -1), (2, "NW", 0, -1), (3, "W", -1, 0), (4, "SW", -1, 1), (5, "SE", 0, 1)]
 
@@ -64,7 +72,7 @@ def unknown_keywords(schema, where: str = ""):
         elif key in ("allOf", "anyOf", "oneOf", "prefixItems"):
             for i, sub in enumerate(value):
                 yield from unknown_keywords(sub, f"{at}/{i}")
-        elif key not in ("const", "enum"):
+        elif key not in ("const", "enum", "default", "examples"):
             yield from unknown_keywords(value, at)
 
 
@@ -76,6 +84,8 @@ def check_schemas(parsed: dict[Path, dict], errors: list[str]) -> None:
         except SchemaError as exc:
             fail(errors, f"[schema] {path.name} 本身不合法: {exc.message[:160]}")
             continue
+        if not isinstance(schema, dict) or schema.get("type") != "object":
+            fail(errors, f"[schema] {path.name} 頂層沒有 type: object，等於沒有檢查")
         for at in unknown_keywords(schema):
             fail(errors, f"[schema] {path.name} 有不認得的關鍵字: {at}")
     if errors:
@@ -85,14 +95,19 @@ def check_schemas(parsed: dict[Path, dict], errors: list[str]) -> None:
         rel = path.relative_to(DATA_DIR)
         if path in schemas:
             continue
-        name = next((s for pat, s in SCHEMA_FOR.items() if rel.match(pat)), None)
+        # 只認 data/<類別>/<檔名>；放得更深的檔案不會被後面的檢查掃到，直接當作沒有 schema
+        name = next((s for pat, s in SCHEMA_FOR.items() if len(rel.parts) == 2 and rel.match(pat)), None)
         schema = parsed.get(DATA_DIR / "schemas" / f"{name}.schema.json")
         if schema is None:
             fail(errors, f"[schema] {rel} 沒有對應的 schema")
             continue
-        for err in Draft202012Validator(schema).iter_errors(data):
-            where = "/".join(map(str, err.absolute_path)) or "(root)"
-            fail(errors, f"[schema] {rel} {where}: {err.message[:160]}")
+        try:
+            for err in StrictValidator(schema).iter_errors(data):
+                where = "/".join(map(str, err.absolute_path)) or "(root)"
+                msg = err.message if len(err.message) <= 160 else f"{err.message[:80]} … {err.message[-80:]}"
+                fail(errors, f"[schema] {rel} {where}: {msg}")
+        except (Unresolvable, RecursionError) as exc:
+            fail(errors, f"[schema] {name}.schema.json 的 $ref 無法解析: {type(exc).__name__}")
         checked += 1
     print(f"[INFO] {len(schemas)} 份 schema，套用到 {checked} 檔")
 
@@ -222,9 +237,21 @@ def no_duplicate_keys(pairs: list[tuple]) -> dict:
     return data
 
 
+def no_nan(name: str):
+    raise ValueError(f"不可使用 {name}")
+
+
 def load_json(path: Path) -> dict:
     with path.open("r", encoding="utf-8") as f:
-        return json.load(f, object_pairs_hook=no_duplicate_keys)
+        return json.load(f, object_pairs_hook=no_duplicate_keys, parse_constant=no_nan)
+
+
+def has_key(data: dict, dotted: str) -> bool:
+    for part in dotted.split("."):
+        if not isinstance(data, dict) or part not in data:
+            return False
+        data = data[part]
+    return True
 
 
 def check_constants(data: dict, errors: list[str]) -> None:
@@ -240,6 +267,9 @@ def check_constants(data: dict, errors: list[str]) -> None:
     wind = battle["weather"]["wind_change_percent"]
     if sum(wind.values()) != 100:
         fail(errors, f"[constants] battle.weather.wind_change_percent 總和是 {sum(wind.values())}，應為 100")
+    for key in battle["provisional_keys"]:
+        if not has_key(data, key):
+            fail(errors, f"[constants] provisional_keys 的 {key} 不存在")
     weights = data["dynasty_harem"]["inheritance_weights"]
     if sum(weights.values()) > 1:
         fail(errors, f"[constants] dynasty_harem.inheritance_weights 總和 {sum(weights.values()):.2f} 超過 1")
@@ -301,6 +331,14 @@ def main() -> int:
             indices.add(idx)
         if indices != set(range(12)):
             fail(errors, f"[formations] grid_index 必須剛好為 0..11，實際為 {sorted(indices)}")
+        if const_path in parsed:
+            battle = parsed[const_path]["battle"]
+            shortest = min(f["range"] for f in items)
+            if battle["archery"]["min_range"] > shortest:
+                fail(errors, f"[formations] 有陣型射程 {shortest}，小於 archery.min_range {battle['archery']['min_range']}，永遠射不到")
+            most = battle["wounded"]["base_percent"] + max(round(f["flags"]["wounded_ratio_bonus"] * 100) for f in items)
+            if most > 100:
+                fail(errors, f"[formations] 傷兵比例合計 {most}% 超過 100%")
         print(f"[OK] formations.json：{len(items)} 種陣型，grid_index 0..11 完整")
     else:
         fail(errors, "[formations] 缺少 data/rules/formations.json")
@@ -621,7 +659,11 @@ def main() -> int:
     setups = by_dir("battle_setups")
     if not setups:
         fail(errors, "[battle_setup] data/battle_setups/ 沒有任何檔案")
+    setup_ids: set[str] = set()
     for path, setup in setups.items():
+        if setup["id"] in setup_ids:
+            fail(errors, f"[battle_setup] {path.name} 重複 id: {setup['id']}")
+        setup_ids.add(setup["id"])
         check_battle_setup(path.name, setup, maps, officers, ranks["general_ranks"], parsed[const_path]["battle"], errors)
     if not errors:
         print(f"[OK] 編制：{names(setups)}，武將、陣型、兵力上限、部署格與總大將檢查完成")
