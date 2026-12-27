@@ -72,7 +72,7 @@
 
 ### Phase 0：專案骨架與資料規格定案
 - [x] `P0-1` 建立專案目錄骨架與治理文件（`README.md`、`PROJECT_PLAN.md`、`STATUS.md`、`TOOLCHAIN.md`、`AGENTS.md`、`.gitignore`、`docs/*`）
-- [x] `P0-2` 建立 13 份 JSON Schema（`data/schemas/*.schema.json`）
+- [x] `P0-2` 建立 14 份 JSON Schema（`data/schemas/*.schema.json`）
 - [x] `P0-3` 建立核心規則真資料（`constants.json`、12 陣型 `formations.json`、4+12 兵種 `units.json`、32+4 特技 `skills.json`、官爵與名聲 `ranks.json`、8 組君主人格 `ai_personalities.json`、47 城 `cities.json`）
 - [x] `P0-4` 建立代表性測試範本資料（12 名將、24 名媛、22 諸侯公主、10 寶物、184 劇本、虎牢關戰場、2 歷史事件）
 - [x] `P0-5` 初始化 Godot 4.6.3 專案（`game/project.godot`）、資料驗證器（`tools/validate_data.py`）與美術同步腳本（`tools/sync_art_from_imagegen.py`）

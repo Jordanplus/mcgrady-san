@@ -7,6 +7,7 @@
 
 mod battle_map;
 mod battle_rules;
+mod battle_setup;
 mod constants;
 mod formations;
 mod officers;
@@ -24,6 +25,7 @@ pub use battle_rules::{
     MoraleRules, MovementRules, Side, SupplyRules, TurnRules, Weather, WeatherRules, WindChange,
     WoundedRules,
 };
+pub use battle_setup::{BattleSetup, SideSetup, UnitSetup};
 pub use constants::{BattleConstants, Constants, CoordSystem, DirectionDef, GridType};
 pub use formations::{
     DefenseRow, Formation, FormationFlags, FormationId, Formations, MoveCostRow, TerrainTable,

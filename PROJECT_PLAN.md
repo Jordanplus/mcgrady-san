@@ -210,7 +210,7 @@ stateDiagram-v2
 | 任務 ID | 任務名稱 | 主要交付物 | 驗收標準（DoD） |
 | :--- | :--- | :--- | :--- |
 | `P0-1` | 建立專案目錄骨架與治理文件 | `README.md`, `PROJECT_PLAN.md`, `STATUS.md`, `TOOLCHAIN.md`, `AGENTS.md`, `.gitignore`, `docs/*` | 文件齊全且互相連結有效 |
-| `P0-2` | 建立 13 份 JSON Schema 規格 | `data/schemas/*.schema.json` | 合法 JSON，覆蓋所有核心實體 |
+| `P0-2` | 建立 14 份 JSON Schema 規格 | `data/schemas/*.schema.json` | 合法 JSON，覆蓋所有核心實體 |
 | `P0-3` | 建立核心規則與 47 城真資料 | `data/rules/*.json`（含 `units.json`, `ai_personalities.json`）, `data/world/cities.json` | 12 陣型、4+12 兵種、32+4 特技、官爵表、8 組君主人格、47 城雙向連通無孤島 |
 | `P0-4` | 建立代表性測試範本資料 | `sample_officers.json`, `sample_consorts.json`, `historical_princesses.json`, `sample_treasures.json`, `01_yellow_turbans.json`, `hulao_luoyang_mvp.json`, `sample_events.json` | 所有 ID 外鍵參照一致（含 24 名媛 + 22 諸侯公主） |
 | `P0-5` | 初始化 Godot 4.6.3 專案與工具 | `game/project.godot`, `tools/validate_data.py`, `tools/sync_art_from_imagegen.py` | `tools/check.sh` 通過（資料驗證、反向測試、Godot 匯入無 ERROR） |
@@ -273,7 +273,7 @@ stateDiagram-v2
 | 裁決 | 內容 | 何時執行 |
 | :--- | :--- | :--- |
 | Q4 Godot 版本 | 目標 `4.8.x`；整個 1a 留在 `4.6.3`；等 4.8.1 發布且實測通過再換 | 最晚 1b 開工前 |
-| Q6 對外定位 | 改成「受 1990 年代經典三國戰棋啟發的原創作品」，另取遊戲名，遊戲內標題與 13 份 schema 的 `title`、`$id` 一併替換；玩法與五大支柱不動 | 1b 介面動工前 |
+| Q6 對外定位 | 改成「受 1990 年代經典三國戰棋啟發的原創作品」，另取遊戲名，遊戲內標題與 14 份 schema 的 `title`、`$id` 一併替換；玩法與五大支柱不動 | 1b 介面動工前 |
 | Q7 先做給誰 | 先做給自己玩；承諾只到「單場 3D 戰役的 `.app`」，每到一級再決定要不要往下；README 的特色清單與招募語改寫成願景 | 1a 過關重審 |
 | Q9 資產存放 | 另開資產 repo（可先私有），授權另立聲明；主 repo 只放程式、資料與同步腳本。在那之前，生成的圖檔留在本機、不 commit | 第一批正式立繪前（`P1-7`） |
 | Q10 後宮資格年齡 | 內廷相關資格年齡一律 18 歲以上，修訂納入條件的表述，並由驗證器檢查；預設開關不動 | 後宮解凍或任何名媛立繪生成之前 |

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "hulao_mvp",
+  "name_zh": "虎牢關測試對戰",
+  "map_id": "hulao_luoyang_mvp",
+  "month": 3,
+  "initial_weather": "sunny",
+  "initial_wind": null,
+  "attacker": {
+    "food": 100000,
+    "units": [
+      { "officer_id": "zhang_fei", "troops": 10000, "unit_class": "cavalry", "formation": "feng_shi", "facing": "W", "cell": [17, 5], "morale": 80, "training": 80, "is_commander": false },
+      { "officer_id": "zhang_jiao", "troops": 10000, "unit_class": "archer", "formation": "ji_xing", "facing": "W", "cell": [18, 6], "morale": 80, "training": 80, "is_commander": false },
+      { "officer_id": "guan_yu", "troops": 10000, "unit_class": "infantry", "formation": "yan_yue", "facing": "W", "cell": [17, 7], "morale": 80, "training": 80, "is_commander": false },
+      { "officer_id": "cao_cao", "troops": 10000, "unit_class": "infantry", "formation": "yu_lin", "facing": "W", "cell": [18, 8], "morale": 80, "training": 80, "is_commander": true },
+      { "officer_id": "liu_bei", "troops": 10000, "unit_class": "infantry", "formation": "he_yi", "facing": "W", "cell": [17, 9], "morale": 80, "training": 80, "is_commander": false }
+    ]
+  },
+  "defender": {
+    "food": 100000,
+    "units": [
+      { "officer_id": "zhuge_liang", "troops": 10000, "unit_class": "infantry", "formation": "fang_yuan", "facing": "E", "cell": [10, 7], "morale": 80, "training": 80, "is_commander": false },
+      { "officer_id": "zhou_yu", "troops": 10000, "unit_class": "archer", "formation": "yan_xing", "facing": "E", "cell": [8, 7], "morale": 80, "training": 80, "is_commander": false },
+      { "officer_id": "zhao_yun", "troops": 10000, "unit_class": "infantry", "formation": "yan_yue", "facing": "E", "cell": [10, 13], "morale": 80, "training": 80, "is_commander": false },
+      { "officer_id": "lv_bu", "troops": 10000, "unit_class": "cavalry", "formation": "feng_shi", "facing": "E", "cell": [2, 6], "morale": 80, "training": 80, "is_commander": false },
+      { "officer_id": "he_jin", "troops": 10000, "unit_class": "infantry", "formation": "heng_e", "facing": "E", "cell": [2, 8], "morale": 80, "training": 80, "is_commander": true }
+    ]
+  }
+}

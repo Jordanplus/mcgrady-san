@@ -29,6 +29,7 @@ DATA_DIR = ROOT / "data"
 # 資料檔（相對 data/，可用萬用字元）→ data/schemas/<名稱>.schema.json
 SCHEMA_FOR = {
     "battle_maps/*.json": "battle_map",
+    "battle_setups/*.json": "battle_setup",
     "consorts/sample_consorts.json": "consorts",
     "consorts/historical_princesses.json": "princesses",
     "events/*.json": "events",
@@ -61,7 +62,8 @@ def check_schemas(parsed: dict[Path, dict], errors: list[str]) -> None:
             where = "/".join(map(str, err.absolute_path)) or "(root)"
             fail(errors, f"[schema] {rel} {where}: {err.message[:160]}")
         checked += 1
-    print(f"[INFO] 套用 schema：{checked} 檔；無 schema：{', '.join(sorted(NO_SCHEMA))}")
+    count = sum(p.parent.name == "schemas" for p in parsed)
+    print(f"[INFO] {count} 份 schema，套用到 {checked} 檔；無 schema：{', '.join(sorted(NO_SCHEMA))}")
 
 
 def hex_neighbors(x: int, y: int, w: int, h: int):
@@ -134,6 +136,50 @@ def check_battle_map(name: str, bm: dict, fdata: dict, errors: list[str]) -> Non
             detour = march_cost(terrain, move_cost, ftype, zones["attacker"], castles[0], gates)
             if detour < cost * 1.5:
                 fail(errors, f"[battle_map] {name} 關隘沒有作用：{f['name_zh']} 繞行 {detour} < 走關 {cost} × 1.5")
+
+
+def max_troops(officer: dict, ranks: list[dict], battle: dict) -> int:
+    """勇名可任的最高官爵的帶兵上限，沒有官爵可任用未封官上限，再與單隊上限取小。
+
+    1a 的編制不套用君主與軍師直享 20,000 的例外（行動 A6）。
+    """
+    caps = [r["max_troops"] for r in ranks if r["required_valor"] <= officer["valor"]]
+    return min(max(caps, default=battle["default_unranked_max_troops"]), battle["max_troops_per_unit"])
+
+
+def check_battle_setup(name: str, setup: dict, maps: dict, officers: dict, ranks: list[dict], battle: dict, errors: list[str]) -> None:
+    bmap = maps.get(setup["map_id"])
+    if bmap is None:
+        fail(errors, f"[battle_setup] {name} 引用不存在地圖: {setup['map_id']}")
+        return
+    seen: set[str] = set()
+    for side, limit in (("attacker", battle["max_attack_units"]), ("defender", battle["max_defend_units"])):
+        units = setup[side]["units"]
+        if len(units) > limit:
+            fail(errors, f"[battle_setup] {name} {side} 有 {len(units)} 隊，上限 {limit}")
+        commanders = sum(u["is_commander"] for u in units)
+        if commanders != 1:
+            fail(errors, f"[battle_setup] {name} {side} 總大將必須剛好 1 位，實際為 {commanders}")
+        cells = [tuple(u["cell"]) for u in units]
+        if len(set(cells)) != len(cells):
+            fail(errors, f"[battle_setup] {name} {side} 部署格重複")
+        zone = {tuple(c) for c in bmap["deploy_zones"][side]}
+        for u, cell in zip(units, cells):
+            oid = u["officer_id"]
+            if cell not in zone:
+                fail(errors, f"[battle_setup] {name} {oid} 的 {cell} 不在 {side} 部署區")
+            if oid in seen:
+                fail(errors, f"[battle_setup] {name} 武將重複上場: {oid}")
+            seen.add(oid)
+            officer = officers.get(oid)
+            if officer is None:
+                fail(errors, f"[battle_setup] {name} 引用不存在武將: {oid}")
+                continue
+            if u["formation"] not in officer["formations"]:
+                fail(errors, f"[battle_setup] {name} {oid} 不會陣型 {u['formation']}")
+            cap = max_troops(officer, ranks, battle)
+            if u["troops"] > cap:
+                fail(errors, f"[battle_setup] {name} {oid} 兵力 {u['troops']} 超過帶兵上限 {cap}")
 
 
 def load_json(path: Path) -> dict:
@@ -541,6 +587,20 @@ def main() -> int:
                 if "city_id" in cond and cond["city_id"] not in city_ids:
                     fail(errors, f"[events] {ev['id']} 引用不存在城池: {cond['city_id']}")
         print(f"[OK] {path.name}：{len(ids)} 筆 id 與外鍵檢查完成")
+
+    # 14. 驗證 battle_setups/*.json（編制）
+    by_dir = lambda name: {p: d for p, d in parsed.items() if p.parent.name == name}
+    if errors:  # 編制引用武將、官爵與地圖，那些有錯就先不查
+        return report(errors)
+    maps = {d["id"]: d for d in by_dir("battle_maps").values()}
+    officers_by_id = {o["id"]: o for d in by_dir("officers").values() for o in d["officers"]}
+    setups = by_dir("battle_setups")
+    if not setups:
+        fail(errors, "[battle_setup] data/battle_setups/ 沒有任何檔案")
+    for path, setup in setups.items():
+        check_battle_setup(path.name, setup, maps, officers_by_id, ranks["general_ranks"], parsed[const_path]["battle"], errors)
+    if not errors:
+        print(f"[OK] 編制：{', '.join(p.name for p in setups)} 的武將、陣型、兵力上限、部署格與總大將驗證通過")
 
     return report(errors)
 

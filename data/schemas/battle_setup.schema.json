@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "san5/battle_setup.schema.json",
+  "title": "San5PK Battle Setup Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "id", "name_zh", "map_id", "month", "initial_weather", "initial_wind", "attacker", "defender"],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "id": { "type": "string", "minLength": 1 },
+    "name_zh": { "type": "string", "minLength": 1 },
+    "map_id": { "type": "string" },
+    "month": { "type": "integer", "minimum": 1, "maximum": 12 },
+    "initial_weather": { "enum": ["sunny", "cloudy", "rain", "storm"] },
+    "initial_wind": {
+      "description": "風吹去的方向；null 是由亂數種子抽",
+      "enum": ["E", "NE", "NW", "W", "SW", "SE", null]
+    },
+    "attacker": { "$ref": "#/$defs/side" },
+    "defender": { "$ref": "#/$defs/side" }
+  },
+  "$defs": {
+    "side": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["food", "units"],
+      "properties": {
+        "food": { "type": "integer", "minimum": 0 },
+        "units": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/unit" } }
+      }
+    },
+    "unit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["officer_id", "troops", "unit_class", "formation", "facing", "cell", "morale", "training", "is_commander"],
+      "properties": {
+        "officer_id": { "type": "string" },
+        "troops": { "type": "integer", "minimum": 1 },
+        "unit_class": { "enum": ["infantry", "cavalry", "archer", "navy"] },
+        "formation": { "type": "string" },
+        "facing": { "enum": ["E", "NE", "NW", "W", "SW", "SE"] },
+        "cell": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "integer", "minimum": 0 } },
+        "morale": { "type": "integer", "minimum": 1, "maximum": 100 },
+        "training": { "type": "integer", "minimum": 0, "maximum": 100 },
+        "is_commander": { "type": "boolean" }
+      }
+    }
+  }
+}

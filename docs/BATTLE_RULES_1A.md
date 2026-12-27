@@ -21,7 +21,7 @@
 
 四兵科的相剋矩陣照樣載入，編制只用步、騎、弓。棋盤上可選攻方或守方，預設攻方。
 
-**編制（G1，核可）**：雙方各 5 隊，固定在 `data/battle_setups/hulao_mvp.json`（行動 A6 建立）。
+**編制（G1，核可）**：雙方各 5 隊，固定在 [`hulao_mvp.json`](../data/battle_setups/hulao_mvp.json)，每隊 10,000 兵、傷兵 0。這份檔案是過關量測的固定對象，夜間不得自行修改；基準量測後若要調，先只調兵力並留紀錄，不換將領。帶兵上限是該武將勇名可任的最高官爵的 `max_troops`，沒有官爵可任時用 `default_unranked_max_troops`，再與 `max_troops_per_unit` 取小。
 
 ## 2. 數值型別與取整（G10，可調）
 

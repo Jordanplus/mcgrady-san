@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 MAP = "battle_maps/hulao_luoyang_mvp.json"
 FORM, RANKS, UNITS = "rules/formations.json", "rules/ranks.json", "rules/units.json"
 CONS, PRIN = "consorts/sample_consorts.json", "consorts/historical_princesses.json"
+SETUP = "battle_setups/hulao_mvp.json"
 OFF, EV, TR = "officers/sample_officers.json", "events/sample_events.json", "treasures/sample_treasures.json"
 
 
@@ -25,6 +26,10 @@ def flatten_ridge(d):
 
 def close_castle(d):
     d["deploy_zones"]["attacker"][0] = [3, 7]
+
+
+def unit(d, i=0, side="attacker"):
+    return d[side]["units"][i]
 
 
 # (說明, 檔案, 破壞方式, 錯誤訊息必須包含的字串)
@@ -55,6 +60,18 @@ CASES = [
     ("主城不在城池地形上", MAP, lambda d: d["structures"][0].update(x=3), "main_castle (3,7) 地形應為 castle"),
     ("山脊開洞，關隘失效", MAP, flatten_ridge, "關隘沒有作用"),
     ("攻方貼著主城部署", MAP, close_castle, "第 1 日就能到主城"),
+    ("編制：地圖不存在", SETUP, lambda d: d.update(map_id="nowhere"), "引用不存在地圖: nowhere"),
+    ("編制：武將不存在", SETUP, lambda d: unit(d).update(officer_id="nobody"), "引用不存在武將: nobody"),
+    ("編制：同一武將上場兩次", SETUP, lambda d: unit(d).update(officer_id="guan_yu", formation="yan_yue"), "武將重複上場: guan_yu"),
+    ("編制：陣型不在武將清單", SETUP, lambda d: unit(d).update(formation="shui_zhen"), "zhang_fei 不會陣型 shui_zhen"),
+    ("編制：兵力超過官爵上限", SETUP, lambda d: unit(d).update(troops=13001), "zhang_fei 兵力 13001 超過帶兵上限 13000"),
+    ("編制：君主也不享 20,000 例外", SETUP, lambda d: unit(d, 4).update(troops=10001), "liu_bei 兵力 10001 超過帶兵上限 10000"),
+    ("編制：部署到對方區域", SETUP, lambda d: unit(d).update(cell=[10, 7]), "zhang_fei 的 (10, 7) 不在 attacker 部署區"),
+    ("編制：部署格重複", SETUP, lambda d: unit(d).update(cell=[18, 6]), "attacker 部署格重複"),
+    ("編制：兩位總大將", SETUP, lambda d: unit(d).update(is_commander=True), "attacker 總大將必須剛好 1 位，實際為 2"),
+    ("編制：沒有總大將", SETUP, lambda d: unit(d, 4, "defender").update(is_commander=False), "defender 總大將必須剛好 1 位，實際為 0"),
+    ("編制：隊數超過上限", "rules/constants.json", lambda d: d["battle"].update(max_defend_units=4), "defender 有 5 隊，上限 4"),
+    ("編制：多一個未知欄位", SETUP, lambda d: unit(d).update(wounded=0), "'wounded' was unexpected"),
     ("新增沒有 schema 的資料檔", "rules/mystery.json", lambda d: d.update(x=1), "沒有對應的 schema"),
 ]
 

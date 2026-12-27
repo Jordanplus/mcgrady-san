@@ -23,6 +23,7 @@ fn broken(rel: &str, from: &str, to: &str) -> String {
 }
 
 const MAP: &str = "battle_maps/hulao_luoyang_mvp.json";
+const SETUP: &str = "battle_setups/hulao_mvp.json";
 const OFFICERS: &str = "officers/sample_officers.json";
 
 #[test]
@@ -42,7 +43,7 @@ fn every_data_file_is_valid_json() {
     }
     let mut count = 0;
     walk(&data_dir(), &mut count);
-    assert!(count >= 27, "只找到 {count} 個 JSON");
+    assert!(count >= 29, "只找到 {count} 個 JSON");
 }
 
 #[test]
@@ -116,6 +117,48 @@ fn units_ranks_officers_and_map_load() {
     assert_eq!(map.deploy_zones.attacker[0], Cell::new(17, 5));
     assert_eq!(map.terrain(Cell::new(20, 0)), None);
     assert_eq!(map.terrain(Cell::new(0, -1)), None);
+}
+
+/// 編制照 G1。這份檔案是過關量測的固定對象，改到這裡要先經使用者同意。
+#[test]
+fn hulao_setup_matches_approved_lineup() {
+    let setup = BattleSetup::from_json(&read(SETUP)).unwrap();
+    assert_eq!(
+        (setup.map_id.as_str(), setup.month),
+        ("hulao_luoyang_mvp", 3)
+    );
+    assert_eq!(setup.initial_weather, Weather::Sunny);
+    assert_eq!(setup.initial_wind, None);
+    use FormationId::*;
+    use UnitClass::*;
+    let attacker = [
+        ((17, 5), "zhang_fei", FengShi, Cavalry),
+        ((18, 6), "zhang_jiao", JiXing, Archer),
+        ((17, 7), "guan_yu", YanYue, Infantry),
+        ((18, 8), "cao_cao", YuLin, Infantry),
+        ((17, 9), "liu_bei", HeYi, Infantry),
+    ];
+    let defender = [
+        ((10, 7), "zhuge_liang", FangYuan, Infantry),
+        ((8, 7), "zhou_yu", YanXing, Archer),
+        ((10, 13), "zhao_yun", YanYue, Infantry),
+        ((2, 6), "lv_bu", FengShi, Cavalry),
+        ((2, 8), "he_jin", HengE, Infantry),
+    ];
+    for (side, want, facing, commander) in [
+        (&setup.attacker, attacker, Direction::W, "cao_cao"),
+        (&setup.defender, defender, Direction::E, "he_jin"),
+    ] {
+        assert_eq!(side.food, 100_000);
+        assert_eq!(side.units.len(), want.len());
+        for (u, (cell, officer, formation, class)) in side.units.iter().zip(want) {
+            assert_eq!((u.cell.x, u.cell.y), cell);
+            assert_eq!(u.officer_id, officer);
+            assert_eq!((u.formation, u.unit_class), (formation, class));
+            assert_eq!((u.troops, u.morale, u.training), (10_000, 80, 80));
+            assert_eq!((u.facing, u.is_commander), (facing, officer == commander));
+        }
+    }
 }
 
 #[test]
@@ -233,6 +276,20 @@ fn broken_data_is_rejected() {
         "超出地圖",
     );
     check(map("[2, 8]]", "[2, 16]]"), "超出地圖");
+    let setup = |a, b| BattleSetup::from_json(&broken(SETUP, a, b));
+    check(
+        setup(r#""is_commander": false"#, r#""is_commander": true"#),
+        "attacker 有 2 位總大將",
+    );
+    check(
+        setup(r#""is_commander": true"#, r#""is_commander": false"#),
+        "attacker 有 0 位總大將",
+    );
+    check(setup("[17, 5]", "[10, 7]"), "(10, 7) 有兩隊以上");
+    check(
+        setup(r#""initial_wind": null"#, r#""initial_wind": "N""#),
+        "unknown variant `N`",
+    );
     check(
         units(r#""id": "cavalry""#, r#""id": "infantry""#),
         "基礎兵科 id 重複",
@@ -242,7 +299,7 @@ fn broken_data_is_rejected() {
 type Loader = fn(&str) -> Result<(), LoadError>;
 
 /// 強型別檔案、載入函式，以及不用走訪的頂層區段。
-const TYPED: [(&str, Loader, &[&str]); 6] = [
+const TYPED: [(&str, Loader, &[&str]); 7] = [
     (
         "rules/formations.json",
         |s| Formations::from_json(s).map(drop),
@@ -255,6 +312,7 @@ const TYPED: [(&str, Loader, &[&str]); 6] = [
     ),
     ("rules/ranks.json", |s| Ranks::from_json(s).map(drop), &[]),
     (OFFICERS, |s| Officers::from_json(s).map(drop), &[]),
+    (SETUP, |s| BattleSetup::from_json(s).map(drop), &[]),
     // legend 的 key 是地形字元，不是欄位
     (MAP, |s| BattleMap::from_json(s).map(drop), &["legend"]),
     (
