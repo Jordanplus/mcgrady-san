@@ -1,30 +1,34 @@
 #!/bin/bash
 # 一鍵檢查。任何一項失敗就 exit 1；環境沒有的項目會印 SKIP，不會假裝通過。
+# 互不相依的步驟同時跑，結果照固定順序印出。
 cd "$(dirname "$0")/.." || exit 1
 export PATH="$PATH:$HOME/.cargo/bin"
-failed=0; skipped=0; passed=0
+manifest=rust/Cargo.toml
+tmp=$(mktemp -d) || exit 1
+trap 'rm -rf "$tmp"' EXIT
+names=(); pids=(); skipped=0
 
+godot=""
+for g in "$HOME/Applications/Godot.app" /Applications/Godot.app; do
+  [ -x "$g/Contents/MacOS/Godot" ] && godot="$g/Contents/MacOS/Godot" && break
+done
+echo "rustc：$(rustc --version 2>/dev/null || echo 沒裝)"
+echo "Godot：$([ -n "$godot" ] && "$godot" --version 2>/dev/null || echo 沒裝)"
+
+# 每一步的最後一行輸出會印在結果列，有測試的步驟要在那裡寫出條數。
 step() {
-  local name="$1"; shift
-  if out=$("$@" 2>&1); then
-    passed=$((passed + 1)); echo "PASS  $name — $(echo "$out" | tail -1)"
-  else
-    failed=$((failed + 1)); echo "FAIL  $name"; echo "$out"
-  fi
+  local i=${#names[@]}
+  names+=("$1"); shift
+  "$@" >"$tmp/$i" 2>&1 &
+  pids+=($!)
 }
-skip() { skipped=$((skipped + 1)); echo "SKIP  $1（$2）"; }
+skip() { skipped=$((skipped + 1)); skips+="SKIP  $1（$2）"$'\n'; }
 
-step "資料驗證" python3 tools/validate_data.py
-step "驗證器反向測試" python3 tools/test_validate_data.py
-step "文件連結" python3 tools/check_links.py
-
-if [ -f rust/Cargo.toml ]; then
-  step "cargo fmt" cargo fmt --manifest-path rust/Cargo.toml --all --check
-  step "cargo clippy" cargo clippy --manifest-path rust/Cargo.toml --workspace --all-targets -- -D warnings
-  step "cargo test" cargo test --manifest-path rust/Cargo.toml --workspace
-else
-  skip "Rust" "rust/Cargo.toml 尚未建立，P1-0 才有"
-fi
+cargo_test() {
+  local log
+  log=$(cargo test --manifest-path "$manifest" --workspace 2>&1) || { echo "$log"; return 1; }
+  awk '/^test result:/ { n += $4 } END { print n + 0 " 條通過" }' <<<"$log"
+}
 
 # --import 有錯也回 exit 0，所以要看輸出；加時限是因為 Godot 出錯會跳對話框等人按。
 # 只涵蓋專案設定與資源載入，不檢查 GDScript 語法。
@@ -34,15 +38,27 @@ check_godot() {
   if grep -q "ERROR:" <<<"$log"; then grep -A2 "ERROR:" <<<"$log"; return 1; fi
   echo "匯入無 ERROR（不含 GDScript 語法檢查）"
 }
-godot=""
-for g in "$HOME/Applications/Godot.app" /Applications/Godot.app; do
-  [ -x "$g/Contents/MacOS/Godot" ] && godot="$g/Contents/MacOS/Godot" && break
-done
-if [ -n "$godot" ]; then
-  step "Godot 匯入" check_godot
-else
-  skip "Godot 匯入" "這台沒裝 Godot"
-fi
 
+step "資料驗證" python3 tools/validate_data.py
+step "驗證器反向測試" python3 tools/test_validate_data.py
+step "文件連結" python3 tools/check_links.py
+if command -v cargo >/dev/null; then
+  step "cargo fmt" cargo fmt --manifest-path "$manifest" --all --check
+  step "cargo clippy" cargo clippy --manifest-path "$manifest" --workspace --all-targets -- -D warnings
+  step "cargo test" cargo_test
+else
+  skip "Rust" "這台沒裝 cargo"
+fi
+if [ -n "$godot" ]; then step "Godot 匯入" check_godot; else skip "Godot 匯入" "這台沒裝 Godot"; fi
+
+passed=0; failed=0
+for i in "${!pids[@]}"; do
+  if wait "${pids[$i]}"; then
+    passed=$((passed + 1)); echo "PASS  ${names[$i]} — $(tail -1 "$tmp/$i")"
+  else
+    failed=$((failed + 1)); echo "FAIL  ${names[$i]}"; cat "$tmp/$i"
+  fi
+done
+printf '%s' "$skips"
 echo "---- PASS $passed / FAIL $failed / SKIP $skipped"
 [ "$failed" -eq 0 ]

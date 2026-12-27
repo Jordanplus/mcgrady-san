@@ -1,0 +1,5 @@
+# 決定性（ADR-017）：走訪順序不固定的容器一律不用。
+disallowed-types = [
+  { path = "std::collections::HashMap", reason = "走訪順序不固定，改用 BTreeMap 或 Vec（ADR-017）" },
+  { path = "std::collections::HashSet", reason = "走訪順序不固定，改用 BTreeSet 或 Vec（ADR-017）" },
+]
