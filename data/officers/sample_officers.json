@@ -3,7 +3,7 @@
   "officers": [
     {
       "id": "liu_bei", "name_zh": "劉備", "courtesy_zh": "玄德", "gender": "M", "birth_year": 161, "death_year": 223,
-      "stats": { "war": 75, "int": 78, "pol": 82, "cha": 99 },
+      "stats": { "lea": 76, "war": 75, "int": 78, "pol": 82, "cha": 99 },
       "home_city": "dai_xian",
       "formations": ["he_yi", "fang_yuan", "ji_xing", "yu_lin"],
       "skill_tree": [
@@ -19,7 +19,7 @@
     },
     {
       "id": "guan_yu", "name_zh": "關羽", "courtesy_zh": "雲長", "gender": "M", "birth_year": 160, "death_year": 219,
-      "stats": { "war": 98, "int": 83, "pol": 73, "cha": 96 },
+      "stats": { "lea": 95, "war": 98, "int": 83, "pol": 73, "cha": 96 },
       "home_city": "dai_xian",
       "formations": ["yan_yue", "feng_shi", "yu_lin", "he_yi", "chang_she", "shui_zhen"],
       "skill_tree": [
@@ -35,7 +35,7 @@
     },
     {
       "id": "zhang_fei", "name_zh": "張飛", "courtesy_zh": "翼德", "gender": "M", "birth_year": 167, "death_year": 221,
-      "stats": { "war": 99, "int": 45, "pol": 17, "cha": 44 },
+      "stats": { "lea": 84, "war": 99, "int": 45, "pol": 17, "cha": 44 },
       "home_city": "dai_xian",
       "formations": ["feng_shi", "yu_lin", "zhui_xing", "heng_e"],
       "skill_tree": [
@@ -51,7 +51,7 @@
     },
     {
       "id": "zhao_yun", "name_zh": "趙雲", "courtesy_zh": "子龍", "gender": "M", "birth_year": 168, "death_year": 229,
-      "stats": { "war": 98, "int": 88, "pol": 80, "cha": 95 },
+      "stats": { "lea": 90, "war": 98, "int": 88, "pol": 80, "cha": 95 },
       "home_city": "beiping",
       "formations": ["zhui_xing", "feng_shi", "yu_lin", "yan_yue", "chang_she", "he_yi"],
       "skill_tree": [
@@ -67,7 +67,7 @@
     },
     {
       "id": "cao_cao", "name_zh": "曹操", "courtesy_zh": "孟德", "gender": "M", "birth_year": 155, "death_year": 220,
-      "stats": { "war": 82, "int": 97, "pol": 97, "cha": 98 },
+      "stats": { "lea": 97, "war": 82, "int": 97, "pol": 97, "cha": 98 },
       "home_city": "chenliu",
       "formations": ["yu_lin", "he_yi", "fang_yuan", "yan_xing", "heng_e", "feng_shi"],
       "skill_tree": [
@@ -83,7 +83,7 @@
     },
     {
       "id": "zhuge_liang", "name_zh": "諸葛亮", "courtesy_zh": "孔明", "gender": "M", "birth_year": 181, "death_year": 234,
-      "stats": { "war": 42, "int": 100, "pol": 99, "cha": 96 },
+      "stats": { "lea": 94, "war": 42, "int": 100, "pol": 99, "cha": 96 },
       "home_city": "xiangyang",
       "formations": ["he_yi", "fang_yuan", "heng_e", "yan_xing", "chang_she", "ji_xing"],
       "skill_tree": [
@@ -99,7 +99,7 @@
     },
     {
       "id": "zhou_yu", "name_zh": "周瑜", "courtesy_zh": "公瑾", "gender": "M", "birth_year": 175, "death_year": 210,
-      "stats": { "war": 78, "int": 97, "pol": 90, "cha": 97 },
+      "stats": { "lea": 96, "war": 78, "int": 97, "pol": 90, "cha": 97 },
       "home_city": "lujiang",
       "formations": ["shui_zhen", "he_yi", "yan_xing", "yu_lin", "fang_yuan"],
       "skill_tree": [
@@ -115,7 +115,7 @@
     },
     {
       "id": "lv_bu", "name_zh": "呂布", "courtesy_zh": "奉先", "gender": "M", "birth_year": 161, "death_year": 199,
-      "stats": { "war": 100, "int": 31, "pol": 15, "cha": 62 },
+      "stats": { "lea": 80, "war": 100, "int": 31, "pol": 15, "cha": 62 },
       "home_city": "jinyang",
       "formations": ["feng_shi", "zhui_xing", "yu_lin", "yan_yue"],
       "skill_tree": [
@@ -131,7 +131,7 @@
     },
     {
       "id": "zhang_jiao", "name_zh": "張角", "courtesy_zh": "天公", "gender": "M", "birth_year": 140, "death_year": 184,
-      "stats": { "war": 38, "int": 91, "pol": 74, "cha": 92 },
+      "stats": { "lea": 78, "war": 38, "int": 91, "pol": 74, "cha": 92 },
       "home_city": "ye",
       "formations": ["ji_xing", "fang_yuan", "he_yi", "chang_she"],
       "skill_tree": [
@@ -147,7 +147,7 @@
     },
     {
       "id": "he_jin", "name_zh": "何進", "courtesy_zh": "遂高", "gender": "M", "birth_year": 135, "death_year": 189,
-      "stats": { "war": 71, "int": 43, "pol": 67, "cha": 68 },
+      "stats": { "lea": 48, "war": 71, "int": 43, "pol": 67, "cha": 68 },
       "home_city": "luoyang",
       "formations": ["yu_lin", "he_yi", "fang_yuan", "heng_e"],
       "skill_tree": [
@@ -163,7 +163,7 @@
     },
     {
       "id": "hua_tuo", "name_zh": "華佗", "courtesy_zh": "元化", "gender": "M", "birth_year": 145, "death_year": 250,
-      "stats": { "war": 22, "int": 88, "pol": 85, "cha": 94 },
+      "stats": { "lea": 12, "war": 22, "int": 88, "pol": 85, "cha": 94 },
       "home_city": "qiao",
       "formations": ["ji_xing", "gou_xing", "fang_yuan"],
       "skill_tree": [
@@ -179,7 +179,7 @@
     },
     {
       "id": "zuo_ci", "name_zh": "左慈", "courtesy_zh": "元放", "gender": "M", "birth_year": 120, "death_year": 260,
-      "stats": { "war": 18, "int": 98, "pol": 80, "cha": 90 },
+      "stats": { "lea": 20, "war": 18, "int": 98, "pol": 80, "cha": 90 },
       "home_city": "lujiang",
       "formations": ["ji_xing", "chang_she", "fang_yuan", "he_yi"],
       "skill_tree": [

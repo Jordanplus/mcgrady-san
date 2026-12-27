@@ -24,8 +24,9 @@
           "initial_ruler_id": { "type": ["string", "null"] },
           "stats": {
             "type": "object",
-            "required": ["war", "int", "pol", "cha"],
+            "required": ["lea", "war", "int", "pol", "cha"],
             "properties": {
+              "lea": { "type": "integer", "minimum": 1, "maximum": 100 },
               "war": { "type": "integer", "minimum": 1, "maximum": 100 },
               "int": { "type": "integer", "minimum": 1, "maximum": 100 },
               "pol": { "type": "integer", "minimum": 1, "maximum": 100 },

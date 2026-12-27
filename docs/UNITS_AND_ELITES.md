@@ -1,7 +1,7 @@
 # 兵種系統設計規格（UNITS_AND_ELITES — 方案 B / ADR-008）
 
 > **核心理念**：維持《三國志5》「**零武器庫存、單一兵力數字**」的俐落內政節奏，透過 **「兵種 × 六邊形陣型」正交分工**，為 47 座城池注入真實地緣戰略價值，並極大化 Godot 4 `MultiMeshInstance3D` 寫實軍團的視覺辨識度。
-> **對應資料檔**：[data/rules/units.json](file:///Users/mcgradymac/Gemini/mcgrady-san/data/rules/units.json) · [data/schemas/units.schema.json](file:///Users/mcgradymac/Gemini/mcgrady-san/data/schemas/units.schema.json)
+> **對應資料檔**：[data/rules/units.json](../data/rules/units.json) · [data/schemas/units.schema.json](../data/schemas/units.schema.json)
 
 ---
 
@@ -58,6 +58,6 @@
 
 ## 五、 與 `EXTRA_FORMATIONS_RESEARCH.md` 之職責歸位
 
-依 `ADR-008`（方案 B）定案後，原 [EXTRA_FORMATIONS_RESEARCH.md](file:///Users/mcgradymac/Gemini/mcgrady-san/docs/EXTRA_FORMATIONS_RESEARCH.md) 中的 8 個候選方案清晰切分，不再重疊：
+依 `ADR-008`（方案 B）定案後，原 [EXTRA_FORMATIONS_RESEARCH.md](EXTRA_FORMATIONS_RESEARCH.md) 中的 8 個候選方案清晰切分，不再重疊：
 1. **歸位為 `units.json` 精銳兵種（4 項）**：陷陣營、先登死士、無當飛軍、江東樓船水師。
 2. **保留為後續擴充純幾何／器械陣型（4 項，`grid_index: 12..15`）**：**武侯八陣**（八陣圖／八卦陣）、**偏廂車陣**（反騎移動堡壘）、**玄襄疑兵**（虛報兵力干擾 AI）、**轒轀衝車**（專職破城抗落石）。

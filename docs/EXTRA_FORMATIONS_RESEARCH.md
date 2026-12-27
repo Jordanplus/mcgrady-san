@@ -1,11 +1,11 @@
 # 漢末三國陣型史料考據與《三國志5 PK》寫實復刻版擴充陣型設計提案
 
-> **文件定位**：本報告專為 `/Users/mcgradymac/Gemini/mcgrady-san` 復刻專案（Pointy-Top 六邊形戰場、支援 `classic_pk` 與 `realistic` 雙模式、Godot 4 `MultiMeshInstance3D` 寫實軍團渲染）撰寫，可直接使用為後續擴充包或名將專屬兵陣之設計規格。
+> **文件定位**：本報告專為 `mcgrady-san` 復刻專案（Pointy-Top 六邊形戰場、支援 `classic_pk` 與 `realistic` 雙模式、Godot 4 `MultiMeshInstance3D` 寫實軍團渲染）撰寫，可直接使用為後續擴充包或名將專屬兵陣之設計規格。
 >
 > **排除清單**：本報告已嚴格排除《三國志5》原版既有 12 種陣型——`錐行、鉤行、箕形、鶴翼、魚鱗、偃月、鋒矢、衡軛、長蛇、方圓、雁行、水陣`（僅於戰術對照時提及差異，且所有提案均保留原版 `grid_index: 0..11` 之 4×3 順序不破壞老玩家肌肉記憶）。
 >
 > [!NOTE]
-> **職責歸位更新（`ADR-008` 方案 B 定案）**：專案已拍板導入「4 基礎兵科 ＋ 12 地域精銳兵種」正交體系（詳見 [UNITS_AND_ELITES.md](file:///Users/mcgradymac/Gemini/mcgrady-san/docs/UNITS_AND_ELITES.md)）。因此本報告 8 大候選提案中的 **4 個精銳番號（陷陣營、先登死士、無當飛軍、江東樓船水師）已正式歸位至 `data/rules/units.json`**；後續擴充陣型聚焦於 **4 種純幾何／器械陣型（`grid_index: 12..15`）**：**武侯八陣、偏廂車陣、玄襄疑兵、轒轀衝車**。
+> **職責歸位更新（`ADR-008` 方案 B 定案）**：專案已拍板導入「4 基礎兵科 ＋ 12 地域精銳兵種」正交體系（詳見 [UNITS_AND_ELITES.md](UNITS_AND_ELITES.md)）。因此本報告 8 大候選提案中的 **4 個精銳番號（陷陣營、先登死士、無當飛軍、江東樓船水師）已正式歸位至 `data/rules/units.json`**；後續擴充陣型聚焦於 **4 種純幾何／器械陣型（`grid_index: 12..15`）**：**武侯八陣、偏廂車陣、玄襄疑兵、轒轀衝車**。
 
 ---
 

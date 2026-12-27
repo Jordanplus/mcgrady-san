@@ -1,6 +1,6 @@
 # 資料結構設計規格（DATA_SCHEMA）
 
-本專案採用 **100% 純 JSON 資料驅動架構**，所有資料皆放置於 `/Users/mcgradymac/Gemini/mcgrady-san/data/`，並對應 `data/schemas/*.schema.json` 與 `tools/validate_data.py` 驗證規則。此結構同時支援 **PK 內建編輯器即時寫回** 與 **玩家社群 Mod**。
+本專案採用 **100% 純 JSON 資料驅動架構**，所有資料皆放置於 `data/`，並對應 `data/schemas/*.schema.json` 與 `tools/validate_data.py` 驗證規則。此結構同時支援 **PK 內建編輯器即時寫回** 與 **玩家社群 Mod**。
 
 ---
 
@@ -35,7 +35,7 @@ erDiagram
 | `data/rules/skills.json` | `skills.schema.json` | `id` | **32 項武將特技 + 4 大城防隱藏絕招**，含寫實模式覆寫欄位 `realistic_override` |
 | `data/rules/ranks.json` | `ranks.schema.json` | `id` | 名聲→每月指令書表（3~10）＋ 唯一將軍官爵階梯表（勇名→帶兵上限） |
 | `data/world/cities.json` | `cities.schema.json` | `id` | **47 座三國城池**、州區域、正規化地圖座標、雙向連通鄰接表 |
-| `data/officers/*.json` | `officers.schema.json` | `id` | 武將四圍（無統率）、生卒年、陣型清單、6 特技經驗解鎖樹、勇名、`art_profile` |
+| `data/officers/*.json` | `officers.schema.json` | `id` | 武將五圍（`lea` 統帥、`war`、`int`、`pol`、`cha`）、生卒年、陣型清單、6 特技經驗解鎖樹、勇名、`art_profile` |
 | `data/treasures/*.json` | `treasures.schema.json` | `id` | 寶物分類（劍/馬/兵書/醫書/璽）、屬性/單挑/行軍加成 |
 | `data/scenarios/*.json` | `scenarios.schema.json` | `id` | 劇本年月、勢力、君主、名聲、初始城池歸屬與武將分配 |
 | `data/battle_maps/*.json` | `battle_map.schema.json` | `id` | Pointy-Top 六邊形戰場（`width × height` Odd-R 儲存、地形符號表、主城/關隘/兵糧庫、部署點） |

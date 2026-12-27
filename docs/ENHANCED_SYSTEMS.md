@@ -1,6 +1,6 @@
 # 進階寫實戰爭、重播鏡頭、macOS 原生體驗與終局防疲勞系統（ENHANCED_SYSTEMS.md）
 
-本文件彙整《三國志5 威力加強版》寫實 Mac 重製版除核心內政、陣型、兵種、後宮與 AI 外之五大進階系統設計。所有系統皆遵守 **ADR-002（Pointy-Top Hex Grid）**、**ADR-003（純 Rust `mcgrady-san-core` 確定性模擬）**、**ADR-004（`classic_pk` / `realistic` 雙模式可切換）** 與 **ADR-006（JSON 資料驅動）** 原則，關鍵數值統一收束於 [constants.json](file:///Users/mcgradymac/Gemini/mcgrady-san/data/rules/constants.json)。
+本文件彙整《三國志5 威力加強版》寫實 Mac 重製版除核心內政、陣型、兵種、後宮與 AI 外之五大進階系統設計。所有系統皆遵守 **ADR-002（Pointy-Top Hex Grid）**、**ADR-003（純 Rust `mcgrady-san-core` 確定性模擬）**、**ADR-004（`classic_pk` / `realistic` 雙模式可切換）** 與 **ADR-006（JSON 資料驅動）** 原則，關鍵數值統一收束於 [constants.json](../data/rules/constants.json)。
 
 ---
 
@@ -15,7 +15,7 @@
   - `forest` / `deep_forest` 具視線遮蔽效果（需相鄰 1 格或進入林地才可偵破內部未行動之伏兵，除非擁有偵察特技或 `無當飛軍`）。
 - **兵種與特技加成**：
   - 騎兵類（`cavalry` 基礎兵科及西涼鐵騎、白馬義從等精銳）機動斥候視野 `+1`。
-  - **真隱身伏擊**：`無當飛軍`（南中／山地特種精銳，詳見 [UNITS_AND_ELITES.md](file:///Users/mcgradymac/Gemini/mcgrady-san/docs/UNITS_AND_ELITES.md)）於 `forest` 或 `mountain` 待機且未發動攻擊時維持真隱身，僅在相鄰距離 `<= 1` 格或遭「火計逼出」時現形。
+  - **真隱身伏擊**：`無當飛軍`（南中／山地特種精銳，詳見 [UNITS_AND_ELITES.md](UNITS_AND_ELITES.md)）於 `forest` 或 `mountain` 待機且未發動攻擊時維持真隱身，僅在相鄰距離 `<= 1` 格或遭「火計逼出」時現形。
   - 連動 `玄襄疑兵` 擴充陣型／計略：未經高智力部隊偵察確認前，迷霧邊緣的敵方旗幟將呈現虛實難辨之疑兵標記。
 - **三階迷霧視覺（Godot 表現層）**：
   1. **未探索（Unexplored）**：覆蓋寫實宣紙墨霧／低層山嵐雲海，僅見大尺度地形輪廓。
@@ -84,7 +84,7 @@
 
 ### 5.1 前線都督委任軍團（Viceroy / Legion Automation）
 - **解鎖條件**：勢力擁有城池數 `>= 8`（`viceroy_unlock_cities: 8`）。
-- **核心機制**：玩家可任命高統率／高政治武將為**「前線都督」**，劃分後方經濟區（自動運糧徵兵）或前線攻伐區（指定攻略目標城池）。
+- **核心機制**：玩家可任命高統帥（`lea`）／高政治武將為**「前線都督」**，劃分後方經濟區（自動運糧徵兵）或前線攻伐區（指定攻略目標城池）。
 - **AI 接管與指令權**：被委任軍團直接復用 `ADR-009` 之四層次戰略與戰術 AI 獨立運作（遵守君主人格權重），玩家可隨時介入調整目標、抽調精銳或收回直轄權，將注意力集中於關鍵主戰場。
 
 ### 5.2 高名聲威望勸降（Prestige Surrender）
@@ -95,7 +95,7 @@
 - **觸發條件**：勢力城池數達到 `>= 20`（`hegemon_city_threshold: 20`），且天下尚存至少 2 個具備抵抗能力之獨立勢力時，觸發「**稱王／霸業震動天下**」史詩事件。
 - **同盟AI行為**：
   - 剩餘諸侯將克服短暫嫌隙組成「**反霸同盟**」，暫停內耗並共享戰場視野與聯軍援軍。
-  - 系統同步推升 [AUDIO_PIPELINE.md](file:///Users/mcgradymac/Gemini/mcgrady-san/docs/AUDIO_PIPELINE.md) 之危機與終局交響層，帶來一場真正考驗整體調度、精銳兵團與名將陣容的高潮大決戰。
+  - 系統同步推升 [AUDIO_PIPELINE.md](AUDIO_PIPELINE.md) 之危機與終局交響層，帶來一場真正考驗整體調度、精銳兵團與名將陣容的高潮大決戰。
 - **結算回饋**：擊潰反霸同盟主力或完成威望收編後，觸發動態編年史回顧（串聯 `.msanreplay` 關鍵戰役、家族世系譜與名將列傳）。
 
 ---
@@ -109,4 +109,4 @@
 | 確定性戰役重播 & Action Cam | `replay_and_camera` | `P1-9` |
 | macOS Trackpad / Game Mode / ProMotion / iCloud | （系統原生與表現層設定） | `P5-6` |
 | 前線都督 / 威望勸降 / 反霸同盟 | `endgame` | `P2-9` |
-| 動態音訊與語音管線 | 詳見 [AUDIO_PIPELINE.md](file:///Users/mcgradymac/Gemini/mcgrady-san/docs/AUDIO_PIPELINE.md) | `P5-2` |
+| 動態音訊與語音管線 | 詳見 [AUDIO_PIPELINE.md](AUDIO_PIPELINE.md) | `P5-2` |

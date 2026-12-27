@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""將 /Users/mcgradymac/Gemini/Image-gen/outputs/mcgrady-san 產出同步至 game/assets/。"""
+"""將 ~/Gemini/Image-gen/outputs/mcgrady-san 產出同步至 game/assets/。"""
 
 from __future__ import annotations
 
@@ -8,7 +8,7 @@ import shutil
 import sys
 from pathlib import Path
 
-DEFAULT_SOURCE = Path("/Users/mcgradymac/Gemini/Image-gen/outputs/mcgrady-san")
+DEFAULT_SOURCE = Path.home() / "Gemini" / "Image-gen" / "outputs" / "mcgrady-san"
 DEFAULT_DEST = Path(__file__).resolve().parent.parent / "game" / "assets"
 VALID_CATEGORIES = ("portraits", "events", "treasures")
 VALID_EXTS = {".png", ".jpg", ".jpeg", ".webp"}

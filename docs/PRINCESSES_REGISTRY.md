@@ -1,15 +1,15 @@
 # 三國諸侯之女（公主／郡主）完整考據與宗女補位規格（PRINCESSES_REGISTRY）
 
-> **文件定位**：補強 [HAREM_DYNASTY_SYSTEM.md](file:///Users/mcgradymac/Gemini/mcgrady-san/docs/HAREM_DYNASTY_SYSTEM.md) 在遊戲前 15 年（自生子嗣尚未成年期間）與小勢力缺乏聯姻公主的痛點。
-> **資料來源**：對應 [data/consorts/historical_princesses.json](file:///Users/mcgradymac/Gemini/mcgrady-san/data/consorts/historical_princesses.json)（首期收錄 **22 位** 考據公主／郡主）。
+> **文件定位**：補強 [HAREM_DYNASTY_SYSTEM.md](HAREM_DYNASTY_SYSTEM.md) 在遊戲前 15 年（自生子嗣尚未成年期間）與小勢力缺乏聯姻公主的痛點。
+> **資料來源**：對應 [data/consorts/historical_princesses.json](../data/consorts/historical_princesses.json)（首期收錄 **22 位** 考據公主／郡主）。
 
 ---
 
-## 一、 史料背景與 Clean-Room 命名原則
+## 一、 史料背景與命名原則
 
 在漢末正史《三國志》及《後漢書》中，絕大多數頂級諸侯的女兒因宗法禮教限制，**並未留下閨名（本名）**，通常僅以「姓氏」「公主／鄉主封號」或「夫家」稱之；唯有牽涉重大政治事件者（如入漢宮之曹節、捲入孫吳立儲風波之孫魯班與孫魯育、裴注中董卓所封之董白）方有本名或表字留存。
 
-為兼顧歷史嚴謹與 **Clean-Room 版權紅線**，本專案採四級標籤與統一命名規範：
+為兼顧歷史嚴謹與 **版權紅線**，本專案採四級標籤與統一命名規範：
 
 | 史實分級 (`historical_tier`) | 定義 | 命名策略 |
 | :--- | :--- | :--- |
@@ -19,7 +19,7 @@
 | **`C_public`** | 公有領域明清戲曲／演義人物（如清代京劇《龍鳳巾》之花鬘） | 僅於 `classic_pk` 模式登場 |
 
 > [!CAUTION]
-> **Clean-Room 禁詞規範**：嚴禁挪用任何現代商業遊戲公司（如光榮、三國殺等）之原創角色名（例如 **「呂玲綺」**、`關銀屏` 等現代流行二創名須避免或嚴格審視授權來源；本專案對呂布之女採原創名 **`呂昭華`**，由 `tools/validate_data.py` 自動攔截禁詞）。
+> **禁詞規範**：嚴禁挪用任何現代商業遊戲公司（如光榮、三國殺等）之原創角色名（例如 **「呂玲綺」**、`關銀屏` 等現代流行二創名須避免或嚴格審視授權來源；本專案對呂布之女採原創名 **`呂昭華`**，由 `tools/validate_data.py` 自動攔截禁詞）。
 
 ---
 

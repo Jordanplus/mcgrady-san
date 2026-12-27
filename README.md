@@ -1,6 +1,6 @@
 # mcgrady-san
 
-> **完全開源 · 非商業專案（Open Project）· 專為 Apple Silicon 打造的現代寫實 3D《三國志5 威力加強版》淨室復刻計劃。**
+> **完全開源 · 非商業專案（Open Project）· 專為 Apple Silicon 打造的現代寫實 3D《三國志5 威力加強版》重製計劃。**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Platform: macOS Apple Silicon](https://img.shields.io/badge/Platform-macOS%20Apple%20Silicon-000000?logo=apple&logoColor=white)](TOOLCHAIN.md)
@@ -15,7 +15,7 @@
 - **完全開源（MIT License）**：本專案程式碼、JSON Schema、核心規則資料與規劃文件以 **MIT 授權** 完全公開，歡迎社群自由學習、研究、提 Issue 與發送 Pull Request。
 - **非商業專案（Non-Commercial / Open Project）**：純粹出於對經典三國大戰略遊戲與漢末歷史考據的熱愛而發起，**不打算商用、不設營利或課金機制**。
 - **專為 Apple 打造（Apple Silicon First）**：從底層架構就針對 macOS / Apple Silicon（M 系列晶片，基準機 M4 / 24 GB）量身設計，充分釋放 **Metal Forward+ / HDR / MetalFX**、**純 Rust 原生 `aarch64-apple-darwin` 核心模擬** 與 **Apple Neural Engine（Core ML NPU）** 的異質運算優勢，並規劃原生 **Trackpad 多指手勢、Game Mode、ProMotion 120Hz 自適應與 iCloud Drive 跨 Mac 同步**。
-- **Clean-Room 淨室開發原則**：嚴守版權紅線——所有程式碼、資料、美術與音訊皆採公有領域歷史與原創管線產製，**絕不包含、解包或散布任何光榮原版遊戲執行檔、`KAODATA.S5` 頭像、地圖點陣圖、服部隆之原版配樂錄音或逐字對白**，亦禁用現代商業遊戲二創角色名（由自動化驗證腳本攔截）。
+- **版權原則**：**不包含、不解包、不散布光榮原版的程式、圖像（含 `KAODATA.S5` 頭像與地圖點陣圖）、音樂錄音或對白文本**；程式碼、美術與音訊皆為自製。遊戲規則參考公開考據，部分數值目前沿用考據結果，將在 Phase 1a 校準時換成自訂值。亦禁用現代商業遊戲二創角色名（由自動化驗證腳本攔截）。
 
 ---
 
@@ -23,6 +23,7 @@
 
 - **雙模式開關（`classic_pk` / `realistic`）**：兼顧原汁原味演義奇術（仙術/幻術/城防四大絕招）與寫實史實體驗。
 - **Pointy-Top 六邊形寫實 3D 戰場**：由原版四向方格升級為六邊形拓撲（Odd-R 儲存 + Axial/Cube 運算、6 朝向、4 級側背倍率、6 向順風火勢），結合 GPU Compute + `MultiMesh` + VAT 呈現千人寫實軍團。
+- **五圍武將能力**：在原版的武力、智力、政治、魅力之外新增**統帥**，讓善於帶兵的名將與單挑猛將各有所長。
 - **經典 12 陣型 × 方案 B 兵種正交體系**：鎖定原版 `4×3` 陣型肌肉記憶並考據擴充陣（武侯八陣、偏廂車陣、玄襄疑兵、轒轀衝車）；導入無庫存 **4 基礎兵科 + 12 地域精銳兵種**，賦予 47 座城池真實地緣價值。
 - **類《成吉思汗4》內廷後宮與王朝傳承（可開關）**：20 點宮宴互動、懷胎 10 月、雙性別世子/公主 50/50 誕生與四大成年出路（招婿封駙馬、外交和親 48 月同盟、巾幗入仕、女儲君繼承）、血親禁婚防呆，已考據入庫 **46 位**（22 諸侯公主／郡主 + 24 三國著名美女）。
 - **四層次協同 AI + 歷史君主人格**：拒絕對骰子作弊；結合大戰略前後方輸血、戰場 4 張影響力地圖、Combo 排程、1/2-ply 無頭推演與 **8 組君主人格權重**，並預留 `EvaluatorTrait` 接軌 Core ML NPU 盤面評估網路。
@@ -51,7 +52,7 @@
 mcgrady-san/
 ├── README.md                        # 專案總覽與開源宣言（本檔）
 ├── LICENSE                          # MIT License
-├── PROJECT_PLAN.md                  # 完整詳細開發規劃書 v2.0（架構/演算法/WBS）
+├── PROJECT_PLAN.md                  # 完整詳細開發規劃書 v2.2（架構/演算法/WBS）
 ├── STATUS.md                        # 活體專案狀態追蹤、Checklist 與 ADR（SSOT）
 ├── TOOLCHAIN.md                     # Apple Silicon 工具鏈與本機操作規範
 ├── AGENTS.md                        # AI 與人類協作開發守則
@@ -90,7 +91,10 @@ mcgrady-san/
 │   ├── assets/                      # portraits / consorts / events / treasures / models / textures / audio
 │   └── tests/                       # 表現層整合測試
 └── tools/
-    ├── validate_data.py             # 資料完整性、Clean-Room 禁詞與 47 城連通性驗證器
+    ├── check.sh                     # 一鍵檢查（提交前必跑）
+    ├── validate_data.py             # JSON Schema、外鍵、47 城連通性、戰場地圖驗證器（需 jsonschema）
+    ├── test_validate_data.py        # 驗證器的反向測試（27 種壞法都要抓到）
+    ├── check_links.py               # Markdown 本地連結檢查
     └── sync_art_from_imagegen.py    # 離線寫實美術資產同步工具
 ```
 
@@ -98,14 +102,14 @@ mcgrady-san/
 
 ## 快速開始
 
-> 目前專案位於 **Phase 0 收尾階段**（規劃與資料驗證已就緒 `5/6`，尚未進入 `rust/mcgrady-san-core` 實作）。
+> 目前專案位於 **Phase 0 收尾階段**（規劃與資料驗證已就緒 `5/6`，計劃已核可，下一步為 Phase 1a：`rust/mcgrady-san-core`）。
 
 ```bash
-# 1. 驗證所有 JSON 資料、外鍵參照、Clean-Room 禁詞與 47 城雙向連通圖
+# 1. 驗證所有 JSON 資料、外鍵參照、二創角色名禁詞與 47 城雙向連通圖
 python3 tools/validate_data.py
 
-# 2. 無頭驗證 Godot 專案載入（macOS）
-/Applications/Godot.app/Contents/MacOS/Godot --headless --path game --quit
+# 2. 一鍵檢查：資料、反向測試、文件連結、Rust、Godot 匯入（沒裝的會標 SKIP）
+tools/check.sh
 
 # 3. 開啟 Godot 編輯器（macOS）
 /Applications/Godot.app/Contents/MacOS/Godot --editor --path game

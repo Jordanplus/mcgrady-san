@@ -1,7 +1,7 @@
 # 四層次協同 AI 與歷史君主人格架構規格（AI_ARCHITECTURE — ADR-009）
 
 > **核心理念**：拒絕靠偷改骰子或無限資源的「假難度」作弊，善用 `rust/mcgrady-san-core/` 純 Rust 解耦引擎與 Apple M4 算力，以 **四層次協同決策 ＋ 資料驅動歷史君主人格** 打造「聰明、會配合、有個性、公平透明」的三國 AI。
-> **對應資料檔**：[data/rules/ai_personalities.json](file:///Users/mcgradymac/Gemini/mcgrady-san/data/rules/ai_personalities.json) · [data/schemas/ai_personalities.schema.json](file:///Users/mcgradymac/Gemini/mcgrady-san/data/schemas/ai_personalities.schema.json)
+> **對應資料檔**：[data/rules/ai_personalities.json](../data/rules/ai_personalities.json) · [data/schemas/ai_personalities.schema.json](../data/schemas/ai_personalities.schema.json)
 
 ---
 
@@ -13,7 +13,7 @@
    - 後方城維持最低守備並全力開發農商，定期自動輸送兵、金、糧往前線樞紐，徹底根除原版「後方囤十萬、前線五千送頭」痛點。
 2. **名聲指令書邊際收益排程**：
    - 將每月 `3–10` 張指令書依當前局面（名聲、戰備、忠誠、威脅）進行效用評分動態配置。
-   - 每年 1 月評定優先挑選**達成率最高**之年度目標以穩定推升名聲；六大擔當官依四圍最佳配適（高智計謀、高政內政、高武訓練、高魅募兵）。
+   - 每年 1 月評定優先挑選**達成率最高**之年度目標以穩定推升名聲；六大擔當官依五圍最佳配適（高智計謀、高政內政、高統帥訓練、高魅募兵）。
 3. **地緣精銳導向（連動方案 B `units.json`）**：
    - 辨識 47 城精銳產地權重（如西涼/天水→西涼鐵騎、成都→無當飛軍/元戎連弩、建業/江陵→樓船水師），優先攻略關鍵州郡並將高訓練前線軍升級為精銳番號。
 4. **反滾雪球合縱外交（連動後宮和親）**：

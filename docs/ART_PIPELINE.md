@@ -1,6 +1,6 @@
 # 寫實美術生產管線規格（ART_PIPELINE）
 
-> 串接本機 **`/Users/mcgradymac/Gemini/Image-gen`** 與 **Blender 5.2.2 LTS**，在 **Apple M4 / 24 GB** 硬體與 **商用授權合規** 前提下，建立可批次擴充的東漢末年寫實厚塗美術管線。
+> 串接本機 **`~/Gemini/Image-gen`** 與 **Blender 5.2.2 LTS**，在 **Apple M4 / 24 GB** 硬體與 **商用授權合規** 前提下，建立可批次擴充的東漢末年寫實厚塗美術管線。
 
 ---
 
@@ -50,11 +50,11 @@ Photorealistic museum-style studio close-up of an ancient Chinese {item_descript
 
 ## 四、 批次產出與同步工作流
 
-1. 於 `/Users/mcgradymac/Gemini/Image-gen` 根目錄執行生圖腳本（先確認無其他模型常駐記憶體；ComfyUI 批次須每張 `POST /free {"free_memory":true,"unload_models":true}`）。
-2. 生圖輸出集中於 `/Users/mcgradymac/Gemini/Image-gen/outputs/mcgrady-san/`。
+1. 於 `~/Gemini/Image-gen` 根目錄執行生圖腳本（先確認無其他模型常駐記憶體；ComfyUI 批次須每張 `POST /free {"free_memory":true,"unload_models":true}`）。
+2. 生圖輸出集中於 `~/Gemini/Image-gen/outputs/mcgrady-san/`。
 3. 執行同步腳本驗證命名並複製進專案：
    ```bash
-   python3 /Users/mcgradymac/Gemini/mcgrady-san/tools/sync_art_from_imagegen.py --dry-run
-   python3 /Users/mcgradymac/Gemini/mcgrady-san/tools/sync_art_from_imagegen.py
+   python3 tools/sync_art_from_imagegen.py --dry-run
+   python3 tools/sync_art_from_imagegen.py
    ```
 4. 經人工視覺抽檢（臉型一致性、無時代穿幫、無多指瑕疵）後正式入庫。

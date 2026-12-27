@@ -1,15 +1,139 @@
 #!/usr/bin/env python3
-"""mcgrady-san — 資料完整性與 47 城拓撲驗證器（僅使用標準函式庫）。"""
+# /// script
+# requires-python = ">=3.11"
+# dependencies = ["jsonschema>=4.20"]
+# ///
+"""mcgrady-san — 資料驗證器：JSON Schema、外鍵、47 城拓撲與戰場地圖。
+
+需要 jsonschema；沒裝的話改用 `uv run tools/validate_data.py`。
+"""
 
 from __future__ import annotations
 
+import heapq
 import json
+import math
 import sys
 from collections import deque
 from pathlib import Path
 
+try:
+    from jsonschema import Draft202012Validator
+except ImportError:
+    sys.exit("ERROR: 缺少 jsonschema，請改用：uv run tools/validate_data.py")
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
+
+
+# 資料檔（相對 data/，可用萬用字元）→ data/schemas/<名稱>.schema.json
+SCHEMA_FOR = {
+    "battle_maps/*.json": "battle_map",
+    "consorts/sample_consorts.json": "consorts",
+    "consorts/historical_princesses.json": "princesses",
+    "events/*.json": "events",
+    "officers/*.json": "officers",
+    "rules/ai_personalities.json": "ai_personalities",
+    "rules/formations.json": "formations",
+    "rules/ranks.json": "ranks",
+    "rules/skills.json": "skills",
+    "rules/units.json": "units",
+    "scenarios/*.json": "scenarios",
+    "treasures/*.json": "treasures",
+    "world/cities.json": "cities",
+}
+NO_SCHEMA = {"rules/constants.json"}  # 只有下方的區段檢查，沒有 schema
+TERRAIN_TYPES = ("plain", "mountain", "water", "hybrid")
+
+
+def check_schemas(parsed: dict[Path, dict], errors: list[str]) -> None:
+    checked = 0
+    for path, data in parsed.items():
+        rel = path.relative_to(DATA_DIR)
+        if rel.parts[0] == "schemas" or rel.as_posix() in NO_SCHEMA:
+            continue
+        name = next((s for pat, s in SCHEMA_FOR.items() if rel.match(pat)), None)
+        schema = parsed.get(DATA_DIR / "schemas" / f"{name}.schema.json")
+        if schema is None:
+            fail(errors, f"[schema] {rel} 沒有對應的 schema")
+            continue
+        for err in Draft202012Validator(schema).iter_errors(data):
+            where = "/".join(map(str, err.absolute_path)) or "(root)"
+            fail(errors, f"[schema] {rel} {where}: {err.message[:160]}")
+        checked += 1
+    print(f"[INFO] 套用 schema：{checked} 檔；無 schema：{', '.join(sorted(NO_SCHEMA))}")
+
+
+def hex_neighbors(x: int, y: int, w: int, h: int):
+    """Pointy-Top Odd-R 的 6 個鄰格。"""
+    o = y & 1
+    for nx, ny in ((x + 1, y), (x - 1, y), (x + o, y - 1), (x + o - 1, y - 1), (x + o, y + 1), (x + o - 1, y + 1)):
+        if 0 <= nx < w and 0 <= ny < h:
+            yield nx, ny
+
+
+def march_cost(terrain: list[list[str]], move_cost: dict, ftype: str, starts, goal, sealed=frozenset()) -> float:
+    """部署區任一格到 goal 的最低移動成本；走不到回傳 inf。"""
+    best = {tuple(s): 0 for s in starts}
+    queue = [(0, s) for s in best]
+    while queue:
+        dist, pos = heapq.heappop(queue)
+        if pos == goal:
+            return dist
+        if dist > best[pos]:
+            continue
+        for nxt in hex_neighbors(*pos, len(terrain[0]), len(terrain)):
+            if nxt in sealed:
+                continue
+            nd = dist + move_cost[terrain[nxt[1]][nxt[0]]][ftype]
+            if nd < best.get(nxt, math.inf):
+                best[nxt] = nd
+                heapq.heappush(queue, (nd, nxt))
+    return math.inf
+
+
+def check_battle_map(name: str, bm: dict, fdata: dict, errors: list[str]) -> None:
+    w, h, rows, legend = bm["width"], bm["height"], bm["rows"], bm["legend"]
+    if len(rows) != h or any(len(r) != w for r in rows) or set("".join(rows)) - set(legend):
+        return  # 形狀或字元錯誤已由呼叫端回報
+    move_cost = fdata["terrain_move_cost"]
+    if set(legend.values()) - set(move_cost):
+        fail(errors, f"[battle_map] {name} 地形不在 formations.terrain_move_cost: {sorted(set(legend.values()) - set(move_cost))}")
+        return
+    terrain = [[legend[c] for c in r] for r in rows]
+    expected = {"main_castle": "castle", "pass": "pass", "gate": "pass"}
+    castles, gates = [], set()
+    for s in bm["structures"]:
+        x, y = s["x"], s["y"]
+        if not (0 <= x < w and 0 <= y < h):
+            continue
+        want = expected.get(s["type"])
+        if want and terrain[y][x] != want:
+            fail(errors, f"[battle_map] {name} {s['type']} ({x},{y}) 地形應為 {want}，實際為 {terrain[y][x]}")
+        if s["type"] == "main_castle":
+            castles.append((x, y))
+        elif want:
+            gates.add((x, y))
+    zones = bm["deploy_zones"]
+    cells = [tuple(c) for side in ("attacker", "defender") for c in zones[side]]
+    off = [c for c in cells if c[0] >= w or c[1] >= h]
+    if off:
+        fail(errors, f"[battle_map] {name} 部署格越界: {off}")
+    if len(set(cells)) != len(cells):
+        fail(errors, f"[battle_map] {name} 部署格重複")
+    if len(castles) != 1:
+        fail(errors, f"[battle_map] {name} main_castle 必須剛好 1 座，實際為 {len(castles)}")
+    if off or len(castles) != 1:
+        return
+    for f in fdata["formations"]:
+        ftype = f["terrain_type"]
+        cost = march_cost(terrain, move_cost, ftype, zones["attacker"], castles[0])
+        if cost <= f["mobility"]:
+            fail(errors, f"[battle_map] {name} {f['name_zh']} 第 1 日就能到主城（成本 {cost} <= 機動 {f['mobility']}）")
+        if gates and ftype == "plain":  # 山岳／混合陣型本來就能翻山，不要求
+            detour = march_cost(terrain, move_cost, ftype, zones["attacker"], castles[0], gates)
+            if detour < cost * 1.5:
+                fail(errors, f"[battle_map] {name} 關隘沒有作用：{f['name_zh']} 繞行 {detour} < 走關 {cost} × 1.5")
 
 
 def load_json(path: Path) -> dict:
@@ -38,6 +162,9 @@ def main() -> int:
             fail(errors, f"[JSON] 解析失敗 {path.relative_to(ROOT)}: {exc}")
 
     print(f"[INFO] 合法 JSON 掃描：{len(parsed)}/{len(json_files)} 檔")
+    check_schemas(parsed, errors)
+    if errors:  # 結構不對就不往下做，避免後面的檢查讀到缺欄位的資料
+        return report(errors)
 
     # 1.5 驗證 constants.json 六邊形戰場規則與進階系統常數區段
     const_path = DATA_DIR / "rules" / "constants.json"
@@ -77,6 +204,12 @@ def main() -> int:
             indices.add(idx)
         if indices != set(range(12)):
             fail(errors, f"[formations] grid_index 必須剛好為 0..11，實際為 {sorted(indices)}")
+        for table in ("terrain_defense", "terrain_move_cost"):
+            if set(data[table]) != set(data["terrain_defense"]):
+                fail(errors, "[formations] terrain_defense 與 terrain_move_cost 的地形清單不一致")
+            for terrain, row in data[table].items():
+                if set(row) != set(TERRAIN_TYPES) or not all(type(v) is int and v >= 1 for v in row.values()):
+                    fail(errors, f"[formations] {table}.{terrain} 必須含 {TERRAIN_TYPES} 且皆為正整數: {row}")
         print(f"[OK] formations.json：{len(items)} 種陣型，grid_index 0..11 完整")
     else:
         fail(errors, "[formations] 缺少 data/rules/formations.json")
@@ -153,7 +286,7 @@ def main() -> int:
     else:
         fail(errors, "[cities] 缺少 data/world/cities.json")
 
-    # 5. 驗證 sample_officers.json 外鍵與四圍範圍
+    # 5. 驗證 sample_officers.json 外鍵與五圍範圍
     officers_path = DATA_DIR / "officers" / "sample_officers.json"
     officer_ids: set[str] = set()
     if officers_path in parsed:
@@ -166,8 +299,10 @@ def main() -> int:
             hc = o.get("home_city")
             if hc not in city_ids:
                 fail(errors, f"[officers] {oid} 的 home_city 不存在: {hc}")
+            if o["birth_year"] >= o["death_year"]:
+                fail(errors, f"[officers] {oid} 生年 {o['birth_year']} 不早於卒年 {o['death_year']}")
             stats = o.get("stats", {})
-            for k in ("war", "int", "pol", "cha"):
+            for k in ("lea", "war", "int", "pol", "cha"):
                 v = stats.get(k)
                 if not isinstance(v, int) or not (1 <= v <= 100):
                     fail(errors, f"[officers] {oid} stats.{k} 超出 1..100: {v}")
@@ -184,7 +319,7 @@ def main() -> int:
                     fail(errors, f"[officers] {oid} 引用不存在特技: {sid}")
                 if not isinstance(exp, int) or not (0 <= exp <= 60000):
                     fail(errors, f"[officers] {oid} unlock_exp 超出 0..60000: {exp}")
-        print(f"[OK] sample_officers.json：{len(officers)} 位名將外鍵與四圍驗證通過")
+        print(f"[OK] sample_officers.json：{len(officers)} 位名將外鍵與五圍驗證通過")
     else:
         fail(errors, "[officers] 缺少 data/officers/sample_officers.json")
 
@@ -213,6 +348,8 @@ def main() -> int:
             sx, sy = s.get("x", -1), s.get("y", -1)
             if not (0 <= sx < w and 0 <= sy < h):
                 fail(errors, f"[battle_map] 設施越界: {s}")
+        if formations_path in parsed:
+            check_battle_map("hulao_luoyang_mvp", bm, parsed[formations_path], errors)
         print(f"[OK] hulao_luoyang_mvp.json：{w}×{h} 六邊形戰場（Pointy-Top Odd-R）與設施驗證通過")
     else:
         fail(errors, "[battle_map] 缺少 data/battle_maps/hulao_luoyang_mvp.json")
@@ -235,7 +372,7 @@ def main() -> int:
     else:
         fail(errors, "[scenario] 缺少 data/scenarios/01_yellow_turbans.json")
 
-    # 8. 驗證 consorts/sample_consorts.json（後宮妃嬪外鍵與四圍範圍）
+    # 8. 驗證 consorts/sample_consorts.json（後宮妃嬪外鍵與五圍範圍）
     consorts_path = DATA_DIR / "consorts" / "sample_consorts.json"
     if consorts_path in parsed:
         consorts = parsed[consorts_path].get("consorts", [])
@@ -252,18 +389,18 @@ def main() -> int:
             if ir is not None and ir not in officer_ids:
                 fail(errors, f"[consorts] {csid} 的 initial_ruler_id 不存在: {ir}")
             stats = cs.get("stats", {})
-            for k in ("war", "int", "pol", "cha"):
+            for k in ("lea", "war", "int", "pol", "cha"):
                 v = stats.get(k)
                 if not isinstance(v, int) or not (1 <= v <= 100):
                     fail(errors, f"[consorts] {csid} stats.{k} 超出 1..100: {v}")
             for sid in cs.get("inheritable_skills", []):
                 if sid not in officer_skill_ids:
                     fail(errors, f"[consorts] {csid} 引用不存在特技: {sid}")
-        print(f"[OK] sample_consorts.json：{len(consorts)} 位名媛外鍵與四圍驗證通過")
+        print(f"[OK] sample_consorts.json：{len(consorts)} 位名媛外鍵與五圍驗證通過")
     else:
         fail(errors, "[consorts] 缺少 data/consorts/sample_consorts.json")
 
-    # 9. 驗證 consorts/historical_princesses.json（諸侯公主考據與 Clean-Room 禁詞檢核）
+    # 9. 驗證 consorts/historical_princesses.json（諸侯公主考據與二創角色名禁詞檢核）
     princesses_path = DATA_DIR / "consorts" / "historical_princesses.json"
     banned_modern_names = ("呂玲綺",)
     valid_tiers = {"A_named", "A_unnamed", "B", "C_public"}
@@ -281,7 +418,7 @@ def main() -> int:
             title_zh = p.get("historical_title_zh", "")
             for bad in banned_modern_names:
                 if bad in name_zh or bad in title_zh:
-                    fail(errors, f"[princesses] Clean-Room 違規禁詞 '{bad}' 出現於 {pid}")
+                    fail(errors, f"[princesses] 二創角色名禁詞 '{bad}' 出現於 {pid}")
             tier = p.get("historical_tier")
             if tier not in valid_tiers:
                 fail(errors, f"[princesses] {pid} historical_tier 不合法: {tier}")
@@ -289,14 +426,14 @@ def main() -> int:
             if hc not in city_ids:
                 fail(errors, f"[princesses] {pid} 的 home_city 不存在: {hc}")
             stats = p.get("stats", {})
-            for k in ("war", "int", "pol", "cha"):
+            for k in ("lea", "war", "int", "pol", "cha"):
                 v = stats.get(k)
                 if not isinstance(v, int) or not (1 <= v <= 100):
                     fail(errors, f"[princesses] {pid} stats.{k} 超出 1..100: {v}")
             for sid in p.get("inheritable_skills", []):
                 if sid not in officer_skill_ids:
                     fail(errors, f"[princesses] {pid} 引用不存在特技: {sid}")
-        print(f"[OK] historical_princesses.json：{len(princesses)} 位諸侯公主/郡主外鍵與 Clean-Room 驗證通過")
+        print(f"[OK] historical_princesses.json：{len(princesses)} 位諸侯公主/郡主外鍵與禁詞驗證通過")
     else:
         fail(errors, "[princesses] 缺少 data/consorts/historical_princesses.json")
 
@@ -309,6 +446,12 @@ def main() -> int:
         base_ids = {u.get("id") for u in base_units}
         if len(base_units) != 4 or base_ids != {"infantry", "cavalry", "archer", "navy"}:
             fail(errors, f"[units] base_units 必須剛好為 infantry/cavalry/archer/navy，實際為 {sorted(base_ids)}")
+        matrix = udata["class_matchup_matrix"]
+        if set(matrix) != base_ids or any(
+            set(row) != base_ids or not all(isinstance(v, (int, float)) and v > 0 for v in row.values())
+            for row in matrix.values()
+        ):
+            fail(errors, "[units] class_matchup_matrix 必須是 4×4 且皆為正數")
         if len(elite_units) != 12:
             fail(errors, f"[units] elite_units 數量應為 12，實際為 {len(elite_units)}")
         seen_ids = set(base_ids)
@@ -359,6 +502,50 @@ def main() -> int:
     else:
         fail(errors, "[ai] 缺少 data/rules/ai_personalities.json")
 
+    # 12. 驗證 rules/ranks.json（名聲區間連續、官爵單調遞增）
+    ranks = parsed[DATA_DIR / "rules" / "ranks.json"] if DATA_DIR / "rules" / "ranks.json" in parsed else None
+    if ranks:
+        expected_min = 0
+        for band in ranks["fame_commands"]:
+            if band["min_fame"] != expected_min or band["max_fame"] < band["min_fame"]:
+                fail(errors, f"[ranks] fame_commands 區間不連續: {band}（應從 {expected_min} 開始）")
+            expected_min = band["max_fame"] + 1
+        if expected_min != 1001:
+            fail(errors, f"[ranks] fame_commands 未剛好覆蓋 0..1000，止於 {expected_min - 1}")
+        general = ranks["general_ranks"]
+        if len({g["id"] for g in general}) != len(general):
+            fail(errors, "[ranks] general_ranks 有重複 id")
+        for lo, hi in zip(general, general[1:]):
+            if hi["required_valor"] < lo["required_valor"] or hi["max_troops"] < lo["max_troops"]:
+                fail(errors, f"[ranks] 官爵順序倒退: {lo['id']} -> {hi['id']}")
+        print(f"[OK] ranks.json：{len(ranks['fame_commands'])} 段名聲區間連續、{len(general)} 個將軍號單調遞增")
+    else:
+        fail(errors, "[ranks] 缺少 data/rules/ranks.json")
+
+    # 13. 驗證 treasures 與 events 的 id 與外鍵
+    for path, data in parsed.items():
+        kind = path.parent.name
+        if kind not in ("treasures", "events"):
+            continue
+        ids = [i["id"] for i in data[kind]]
+        if len(set(ids)) != len(ids) or not ids:
+            fail(errors, f"[{kind}] {path.name} id 重複或清單為空")
+        if kind == "events":
+            for ev in data["events"]:
+                cond = ev["conditions"]
+                people = cond.get("required_officers_same_city", []) + cond.get("required_rulers", [])
+                for eff in ev["effects"]:
+                    people += eff.get("targets", []) + ([eff["target_ruler"]] if "target_ruler" in eff else [])
+                for oid in sorted(set(people) - officer_ids):
+                    fail(errors, f"[events] {ev['id']} 引用不存在武將: {oid}")
+                if "city_id" in cond and cond["city_id"] not in city_ids:
+                    fail(errors, f"[events] {ev['id']} 引用不存在城池: {cond['city_id']}")
+        print(f"[OK] {path.name}：{len(ids)} 筆 id 與外鍵檢查完成")
+
+    return report(errors)
+
+
+def report(errors: list[str]) -> int:
     if errors:
         print("\n[FAILED] 發現以下資料錯誤：", file=sys.stderr)
         for err in errors:

@@ -1,6 +1,6 @@
 # 工具鏈與本機環境指南（TOOLCHAIN）
 
-> 本文件記錄 **Apple Silicon Mac（M4 / 24 GB）** 上開發本專案所需之本機工具、實測版本、常用命令與踩雷規避守則。
+> 本文件記錄本專案的工具、實測版本、常用命令與踩雷規避守則。**開發機自 2026-12-27 起為 MacBook Pro M5／32 GB**；原 M4／24 GB 的實測數字保留作參考。命令一律從 repo 根目錄執行。
 
 ---
 
@@ -8,15 +8,15 @@
 
 | 項目 | 實測規格 / 版本 | 路徑 |
 | :--- | :--- | :--- |
-| 硬體 | Apple M4 / 24 GB Unified Memory | macOS |
-| 遊戲引擎 | **Godot Engine**（建議升級 **`4.7.x`** 吃 HDR + MetalFX） | 本機目前 `4.6.3.stable` (`/Applications/Godot.app`) |
-| 核心引擎語言 | **Rust**（`mcgrady-san-core` + `godot-rust` `gdext` v0.5.4+） | **待安裝**（`rustup`、`aarch64-apple-darwin`） |
+| 硬體 | **Apple M5（10 核 CPU：4P＋6E／10 核 GPU）／32 GB** | macOS 27.2；內建螢幕 3024×1964 |
+| 遊戲引擎 | **Godot Engine**（規劃目標 `4.7.x`） | M5 已裝 `4.6.3.stable`（`~/Applications/Godot.app`） |
+| 核心引擎語言 | **Rust**（`mcgrady-san-core` + `godot-rust` `gdext` v0.5.4+） | M5 已裝 `1.101.0`（rustup，`~/.cargo/bin`） |
 | NPU 推論橋接 | **Core ML**（`.mlpackage` via `ort` EP 或 Swift 靜態庫） | M4 38 TOPS Neural Engine（Phase 4–5 導入） |
-| 3D 建模 | **Blender LTS**（glTF 2.0 `.glb`，建議微升 `5.2.4 LTS`） | 本機目前 `5.2.2 LTS` (`/Applications/Blender.app`) |
-| 腳本與驗證 | Python 3 (`/opt/homebrew/bin/python3`) | 驗證器僅依賴標準函式庫 |
+| 3D 建模 | **Blender LTS**（glTF 2.0 `.glb`） | **M5 待安裝**（M4 原為 `5.2.2 LTS`） |
+| 腳本與驗證 | Python 3 (`/opt/homebrew/bin/python3`) | 驗證器需要 `jsonschema`；沒裝就用 `uv run tools/validate_data.py` |
 | 影音工具 | `ffmpeg` (`/opt/homebrew/bin/ffmpeg`) | 轉檔與分析輔助 |
-| 本地 AI 生圖站 | **Image-gen**（ComfyUI + mflux MLX + 雲端備援） | `/Users/mcgradymac/Gemini/Image-gen` |
-| 本地音樂生產站 | **music-gen**（`ACE-Step 1.5` 本地 `ca1e85fe`／推薦升級 **`ACE Music v1 Flash`** + `abc2midi 5.03` / `fluidsynth 2.5.5` / `ffmpeg 8.1.1` / `MuseScore_General.sf3`） | `/Users/mcgradymac/Gemini/music-gen` |
+| 本地 AI 生圖站 | **Image-gen**（mflux 0.25 於 `.venv-mflux25`；`flux3-klein`、`seedvr2-3b` 權重已就位；**`klein-4b` 與 ComfyUI 的 Juggernaut／IP-Adapter 權重未下載**） | `~/Gemini/Image-gen` |
+| 本地音樂生產站 | **music-gen**（Route A：`ACE-Step 1.5` `6d467e4`，裝在 `~/acestep-bench/ACE-Step-1.5`；Route B：`.venv`／`mido 1.3.3`、`abc2midi`、`fluidsynth 2.5.7`、`ffmpeg 8.1.2`、`MuseScore_General.sf3`） | `~/Gemini/music-gen` |
 
 ---
 
@@ -24,25 +24,25 @@
 
 ```bash
 # 資料完整性驗證（修改 data/ 後必跑）
-python3 /Users/mcgradymac/Gemini/mcgrady-san/tools/validate_data.py
+python3 tools/validate_data.py
 
-# Godot 4.6.3 無頭載入檢查
-/Applications/Godot.app/Contents/MacOS/Godot --headless --path /Users/mcgradymac/Gemini/mcgrady-san/game --quit
+# 一鍵檢查（提交前必跑；含 Godot 匯入）
+tools/check.sh
 
 # Godot 4.6.3 開啟編輯器
-/Applications/Godot.app/Contents/MacOS/Godot --editor --path /Users/mcgradymac/Gemini/mcgrady-san/game
+~/Applications/Godot.app/Contents/MacOS/Godot --editor --path game
 
 # 預覽美術同步（乾跑）
-python3 /Users/mcgradymac/Gemini/mcgrady-san/tools/sync_art_from_imagegen.py --dry-run
+python3 tools/sync_art_from_imagegen.py --dry-run
 ```
 
 ---
 
-## 3. Image-gen（M4 24GB）安全操作規範
+## 3. Image-gen 安全操作規範（依 M4 24GB 實測訂定，M5 32GB 未重測前沿用）
 
-> 完整細節請見 `/Users/mcgradymac/Gemini/Image-gen/TOOLCHAIN.md` 與 `docs/LOCAL-MODELS.md`。
+> 完整細節請見 `~/Gemini/Image-gen/TOOLCHAIN.md` 與 `docs/LOCAL-MODELS.md`。
 
-1. **CWD 必須在 `/Users/mcgradymac/Gemini/Image-gen` 根目錄**：腳本以相對路徑讀取 `workflows/` 並寫入 `./outputs/`，完成後再用 `tools/sync_art_from_imagegen.py` 同步進 `game/assets/`。
+1. **CWD 必須在 `~/Gemini/Image-gen` 根目錄**：腳本以相對路徑讀取 `workflows/` 並寫入 `./outputs/`，完成後再用 `tools/sync_art_from_imagegen.py` 同步進 `game/assets/`。
 2. **嚴禁多模型並跑**：ComfyUI、mflux 與 `SeedVR2-3B` 必須分時單獨執行。
 3. **24GB 禁用清單**：
    - `z-image-turbo` 官方 F32（31GB 必被系統 SIGKILL）
@@ -60,26 +60,21 @@ python3 /Users/mcgradymac/Gemini/mcgrady-san/tools/sync_art_from_imagegen.py --d
 
 ---
 
-## 4. `music-gen`（M4 24GB）安全操作與 ACE 升級規範
+## 4. `music-gen` 安全操作與 ACE 升級規範（記憶體數字為 M4 24GB 實測）
 
-> 完整音樂架構、Stems 工作流與授權對照請見 [docs/AUDIO_PIPELINE.md](file:///Users/mcgradymac/Gemini/mcgrady-san/docs/AUDIO_PIPELINE.md) 及 `/Users/mcgradymac/Gemini/music-gen/TOOLCHAIN.md`。
+> 完整音樂架構、Stems 工作流與授權對照請見 [docs/AUDIO_PIPELINE.md](docs/AUDIO_PIPELINE.md) 及 `~/Gemini/music-gen/TOOLCHAIN.md`。
 
 1. **雙軌環境設定**：
-   - **Route A（`ACE-Step 1.5 turbo`）**：`music-gen/tools/prompt2bgm.py` 預設 `ACESTEP_HOME` 為 `~/acestep-bench/ACE-Step-1.5`，執行時須顯式指定：
+   - **Route A（`ACE-Step 1.5 turbo`）**：M5 的安裝位置就是 `prompt2bgm.py` 的預設 `ACESTEP_HOME`，不必另外指定：
      ```bash
-     ACESTEP_HOME=/Users/mcgradymac/Gemini/music-gen/ACE-Step-1.5 \
-       /Users/mcgradymac/Gemini/music-gen/ACE-Step-1.5/.venv/bin/python \
-       /Users/mcgradymac/Gemini/music-gen/tools/prompt2bgm.py "<prompt>" 60 20260807 105
+     ~/acestep-bench/ACE-Step-1.5/.venv/bin/python \
+       ~/Gemini/music-gen/tools/prompt2bgm.py "<prompt>" 60 20260807 105
      ```
    - 保留 `prompt2bgm.py` 中的 `mx.random.seed(SEED)`（修復 upstream MLX LM seed bug）；**只用 `acestep-v15-turbo` + `0.6B` LM**，禁用非蒸餾 `base`/`sft`（issue #1259）與 `XL 4B`。
-   - **Route B（ABC / `mido` → FluidSynth）**：本機工具與 `MuseScore_General.sf3` 皆已就緒，待補建虛擬環境：
-     ```bash
-     python3 -m venv /Users/mcgradymac/Gemini/music-gen/.venv
-     /Users/mcgradymac/Gemini/music-gen/.venv/bin/pip install mido
-     ```
+   - **Route B（ABC / `mido` → FluidSynth）**：M5 的 `.venv`（`mido 1.3.3`）、工具與 `MuseScore_General.sf3` 皆已就緒。
 2. **ACE 升級實測評估（2026-12-27）**：
-   - 本機 `ACE-Step-1.5`（`ca1e85fe`）距上游 `main`（`2e59c9d0`）僅差 1 筆 README 文件 commit（`#1409`）。
-   - 新一代升級目標為 **`ACE-Music/ACE-Music-V1-Flash`**（2026-12-11），新增 `--abc`、`--cover`、`retake`/`replace`、`acemusic separate` 拆 Stems 與 `.ogg` 直出。
+   - M4 機的 `ACE-Step-1.5`（`ca1e85fe`，2026-08-29）距上游 `main`（`2e59c9d0`）僅差 1 筆 README 文件 commit（`#1409`）；M5 的是較舊的 `6d467e4`（2026-06-26）。
+   - 新一代升級目標為 **`ACE-Music/ACE-Music-V1-Flash`**（2026-12-11），新增 `--abc`、`--score`（本專案用這個，不用 `--cover`）、`retake`/`replace`、`acemusic separate` 拆 Stems 與 `.ogg` 直出。
 3. **M4 24GB 記憶體紅線**：
    - `ACE-Step 1.5 turbo` 單跑峰值約 `20.7 GB`；嚴禁與 `Image-gen` 或 Godot 並跑。
    - `ACE Music v1 Flash` 預設 MLX 雙載約 `24.9 GB`（LM 4-bit + draft `7.9 GB` + DiT/decoder 含 cache `17 GB`），於 24GB M4 **必須使用 `--staged` 或 `--backend cpp`**（Metal/GGML：LM 4-bit `4.3 GB` + DiT `5.2 GB`）。
@@ -107,8 +102,8 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 rustup target add aarch64-apple-darwin
 
 # 編譯與測試純 Rust 核心（不需開啟 Godot）
-cargo test --manifest-path /Users/mcgradymac/Gemini/mcgrady-san/rust/Cargo.toml
-cargo build --release --target aarch64-apple-darwin --manifest-path /Users/mcgradymac/Gemini/mcgrady-san/rust/Cargo.toml
+cargo test --manifest-path rust/Cargo.toml
+cargo build --release --target aarch64-apple-darwin --manifest-path rust/Cargo.toml
 ```
 
 - **24GB 統一記憶體 NPU 規範**：

@@ -4,7 +4,7 @@
     {
       "id": "lady_gan", "name_zh": "甘夫人", "title_zh": "昭烈皇后", "birth_year": 170,
       "home_city": "xiapi", "initial_ruler_id": "liu_bei",
-      "stats": { "war": 24, "int": 76, "pol": 82, "cha": 95 },
+      "stats": { "lea": 20, "war": 24, "int": 76, "pol": 82, "cha": 95 },
       "personality": "gentle", "talent_school": "medicine",
       "inheritable_skills": ["heal", "rally_calm", "extinguish", "composed"],
       "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
@@ -14,7 +14,7 @@
     {
       "id": "lady_bian", "name_zh": "卞夫人", "title_zh": "武宣皇后", "birth_year": 160,
       "home_city": "chenliu", "initial_ruler_id": "cao_cao",
-      "stats": { "war": 32, "int": 84, "pol": 90, "cha": 91 },
+      "stats": { "lea": 42, "war": 32, "int": 84, "pol": 90, "cha": 91 },
       "personality": "gentle", "talent_school": "statecraft",
       "inheritable_skills": ["composed", "encourage", "rally_calm", "counter_plot"],
       "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
@@ -24,7 +24,7 @@
     {
       "id": "da_qiao", "name_zh": "大喬", "title_zh": "江東絕色", "birth_year": 177,
       "home_city": "lujiang", "initial_ruler_id": null,
-      "stats": { "war": 20, "int": 78, "pol": 74, "cha": 98 },
+      "stats": { "lea": 14, "war": 20, "int": 78, "pol": 74, "cha": 98 },
       "personality": "gentle", "talent_school": "arts_music",
       "inheritable_skills": ["encourage", "inspire", "rally_calm", "water_god"],
       "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
@@ -34,7 +34,7 @@
     {
       "id": "xiao_qiao", "name_zh": "小喬", "title_zh": "江東國色", "birth_year": 179,
       "home_city": "lujiang", "initial_ruler_id": "zhou_yu",
-      "stats": { "war": 22, "int": 82, "pol": 72, "cha": 99 },
+      "stats": { "lea": 14, "war": 22, "int": 82, "pol": 72, "cha": 99 },
       "personality": "lively", "talent_school": "arts_music",
       "inheritable_skills": ["inspire", "encourage", "fire_plot", "water_god"],
       "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
@@ -44,7 +44,7 @@
     {
       "id": "diao_chan", "name_zh": "貂蟬", "title_zh": "閉月佳人", "birth_year": 172,
       "home_city": "luoyang", "initial_ruler_id": null,
-      "stats": { "war": 26, "int": 86, "pol": 78, "cha": 100 },
+      "stats": { "lea": 18, "war": 26, "int": 86, "pol": 78, "cha": 100 },
       "personality": "aloof", "talent_school": "arts_music",
       "inheritable_skills": ["discord", "confuse", "inspire", "counter_plot"],
       "historical_tier": "C_public", "mode_availability": ["classic_pk", "realistic"],
@@ -54,7 +54,7 @@
     {
       "id": "sun_shangxiang", "name_zh": "孫尚香", "title_zh": "弓腰姬", "birth_year": 189,
       "home_city": "jianye", "initial_ruler_id": null,
-      "stats": { "war": 81, "int": 75, "pol": 70, "cha": 94 },
+      "stats": { "lea": 72, "war": 81, "int": 75, "pol": 70, "cha": 94 },
       "personality": "fierce", "talent_school": "military_tactics",
       "inheritable_skills": ["long_shot", "volley", "horse_archer", "swift_attack"],
       "historical_tier": "C_public", "mode_availability": ["classic_pk", "realistic"],
@@ -64,7 +64,7 @@
     {
       "id": "huang_yueying", "name_zh": "黃月英", "title_zh": "沔陽奇才", "birth_year": 182,
       "home_city": "xiangyang", "initial_ruler_id": "zhuge_liang",
-      "stats": { "war": 28, "int": 95, "pol": 92, "cha": 79 },
+      "stats": { "lea": 48, "war": 28, "int": 95, "pol": 92, "cha": 79 },
       "personality": "scholarly", "talent_school": "craft_artifice",
       "inheritable_skills": ["fire_arrow", "rockfall", "formation_master", "counter_plot"],
       "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
@@ -74,7 +74,7 @@
     {
       "id": "lady_zhen", "name_zh": "甄姬", "title_zh": "洛神佳人", "birth_year": 183,
       "home_city": "ye", "initial_ruler_id": null,
-      "stats": { "war": 20, "int": 85, "pol": 82, "cha": 98 },
+      "stats": { "lea": 18, "war": 20, "int": 85, "pol": 82, "cha": 98 },
       "personality": "aloof", "talent_school": "statecraft",
       "inheritable_skills": ["composed", "encourage", "inspire", "rally_calm"],
       "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
@@ -84,7 +84,7 @@
     {
       "id": "cai_wenji", "name_zh": "蔡文姬", "title_zh": "博學才女", "birth_year": 177,
       "home_city": "chenliu", "initial_ruler_id": null,
-      "stats": { "war": 18, "int": 94, "pol": 84, "cha": 93 },
+      "stats": { "lea": 14, "war": 18, "int": 94, "pol": 84, "cha": 93 },
       "personality": "scholarly", "talent_school": "arts_music",
       "inheritable_skills": ["inspire", "rally_calm", "composed", "counter_plot"],
       "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
@@ -94,7 +94,7 @@
     {
       "id": "bu_lianshi", "name_zh": "步練師", "title_zh": "無冕賢后", "birth_year": 181,
       "home_city": "lujiang", "initial_ruler_id": null,
-      "stats": { "war": 20, "int": 82, "pol": 88, "cha": 97 },
+      "stats": { "lea": 20, "war": 20, "int": 82, "pol": 88, "cha": 97 },
       "personality": "gentle", "talent_school": "statecraft",
       "inheritable_skills": ["composed", "rally_calm", "encourage", "heal"],
       "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
@@ -104,7 +104,7 @@
     {
       "id": "pan_shu", "name_zh": "潘淑", "title_zh": "江東絕色", "birth_year": 215,
       "home_city": "kuaiji", "initial_ruler_id": null,
-      "stats": { "war": 18, "int": 80, "pol": 74, "cha": 98 },
+      "stats": { "lea": 12, "war": 18, "int": 80, "pol": 74, "cha": 98 },
       "personality": "aloof", "talent_school": "arts_music",
       "inheritable_skills": ["discord", "confuse", "inspire"],
       "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
@@ -114,7 +114,7 @@
     {
       "id": "lady_xu_kuaiji", "name_zh": "徐氏", "title_zh": "剛烈女傑", "birth_year": 186,
       "home_city": "kuaiji", "initial_ruler_id": null,
-      "stats": { "war": 64, "int": 89, "pol": 84, "cha": 91 },
+      "stats": { "lea": 58, "war": 64, "int": 89, "pol": 84, "cha": 91 },
       "personality": "fierce", "talent_school": "military_tactics",
       "inheritable_skills": ["ambush", "discord", "composed", "counter_plot"],
       "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
@@ -124,7 +124,7 @@
     {
       "id": "lady_du", "name_zh": "杜夫人", "title_zh": "下邳佳人", "birth_year": 176,
       "home_city": "xiapi", "initial_ruler_id": null,
-      "stats": { "war": 18, "int": 72, "pol": 74, "cha": 96 },
+      "stats": { "lea": 12, "war": 18, "int": 72, "pol": 74, "cha": 96 },
       "personality": "gentle", "talent_school": "arts_music",
       "inheritable_skills": ["encourage", "rally_calm", "inspire"],
       "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
@@ -134,7 +134,7 @@
     {
       "id": "lady_zou", "name_zh": "鄒氏", "title_zh": "宛城麗人", "birth_year": 168,
       "home_city": "wan", "initial_ruler_id": null,
-      "stats": { "war": 16, "int": 68, "pol": 66, "cha": 95 },
+      "stats": { "lea": 10, "war": 16, "int": 68, "pol": 66, "cha": 95 },
       "personality": "lively", "talent_school": "arts_music",
       "inheritable_skills": ["discord", "confuse", "inspire"],
       "historical_tier": "C_public", "mode_availability": ["classic_pk", "realistic"],
@@ -144,7 +144,7 @@
     {
       "id": "lady_fan", "name_zh": "樊氏", "title_zh": "桂陽國色", "birth_year": 186,
       "home_city": "guiyang", "initial_ruler_id": null,
-      "stats": { "war": 20, "int": 74, "pol": 76, "cha": 95 },
+      "stats": { "lea": 12, "war": 20, "int": 74, "pol": 76, "cha": 95 },
       "personality": "aloof", "talent_school": "arts_music",
       "inheritable_skills": ["encourage", "rally_calm", "composed"],
       "historical_tier": "B", "mode_availability": ["classic_pk", "realistic"],
@@ -154,7 +154,7 @@
     {
       "id": "guo_nvwang", "name_zh": "郭女王", "title_zh": "文德皇后", "birth_year": 184,
       "home_city": "ye", "initial_ruler_id": null,
-      "stats": { "war": 24, "int": 91, "pol": 92, "cha": 90 },
+      "stats": { "lea": 38, "war": 24, "int": 91, "pol": 92, "cha": 90 },
       "personality": "scholarly", "talent_school": "statecraft",
       "inheritable_skills": ["counter_plot", "confuse", "composed", "encourage"],
       "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
@@ -164,7 +164,7 @@
     {
       "id": "wang_yi", "name_zh": "王異", "title_zh": "忠節女將", "birth_year": 180,
       "home_city": "tianshui", "initial_ruler_id": null,
-      "stats": { "war": 76, "int": 88, "pol": 82, "cha": 88 },
+      "stats": { "lea": 74, "war": 76, "int": 88, "pol": 82, "cha": 88 },
       "personality": "fierce", "talent_school": "military_tactics",
       "inheritable_skills": ["rockfall", "composed", "fervor", "formation_master"],
       "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
@@ -174,7 +174,7 @@
     {
       "id": "xin_xianying", "name_zh": "辛憲英", "title_zh": "明哲才女", "birth_year": 191,
       "home_city": "xuchang", "initial_ruler_id": null,
-      "stats": { "war": 22, "int": 94, "pol": 90, "cha": 90 },
+      "stats": { "lea": 46, "war": 22, "int": 94, "pol": 90, "cha": 90 },
       "personality": "scholarly", "talent_school": "statecraft",
       "inheritable_skills": ["counter_plot", "composed", "rally_calm", "divination"],
       "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
@@ -184,7 +184,7 @@
     {
       "id": "zhang_chunhua", "name_zh": "張春華", "title_zh": "宣穆皇后", "birth_year": 189,
       "home_city": "luoyang", "initial_ruler_id": null,
-      "stats": { "war": 38, "int": 90, "pol": 88, "cha": 86 },
+      "stats": { "lea": 44, "war": 38, "int": 90, "pol": 88, "cha": 86 },
       "personality": "fierce", "talent_school": "statecraft",
       "inheritable_skills": ["composed", "counter_plot", "discord", "ambush"],
       "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
@@ -194,7 +194,7 @@
     {
       "id": "wang_yuanji", "name_zh": "王元姬", "title_zh": "文明皇后", "birth_year": 217,
       "home_city": "xiapi", "initial_ruler_id": null,
-      "stats": { "war": 22, "int": 90, "pol": 92, "cha": 93 },
+      "stats": { "lea": 30, "war": 22, "int": 90, "pol": 92, "cha": 93 },
       "personality": "scholarly", "talent_school": "statecraft",
       "inheritable_skills": ["composed", "counter_plot", "encourage", "rally_calm"],
       "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
@@ -204,7 +204,7 @@
     {
       "id": "lady_mi", "name_zh": "糜夫人", "title_zh": "徐州名媛", "birth_year": 174,
       "home_city": "xuzhou", "initial_ruler_id": null,
-      "stats": { "war": 20, "int": 76, "pol": 84, "cha": 92 },
+      "stats": { "lea": 20, "war": 20, "int": 76, "pol": 84, "cha": 92 },
       "personality": "gentle", "talent_school": "statecraft",
       "inheritable_skills": ["rally_calm", "encourage", "composed"],
       "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
@@ -214,7 +214,7 @@
     {
       "id": "wu_xian", "name_zh": "吳莧", "title_zh": "穆皇后", "birth_year": 184,
       "home_city": "chengdu", "initial_ruler_id": null,
-      "stats": { "war": 22, "int": 78, "pol": 88, "cha": 90 },
+      "stats": { "lea": 22, "war": 22, "int": 78, "pol": 88, "cha": 90 },
       "personality": "gentle", "talent_school": "statecraft",
       "inheritable_skills": ["encourage", "composed", "rally_calm"],
       "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
@@ -224,7 +224,7 @@
     {
       "id": "xiahou_hui", "name_zh": "夏侯徽", "title_zh": "景懷皇后", "birth_year": 211,
       "home_city": "qiao", "initial_ruler_id": null,
-      "stats": { "war": 20, "int": 86, "pol": 84, "cha": 92 },
+      "stats": { "lea": 24, "war": 20, "int": 86, "pol": 84, "cha": 92 },
       "personality": "gentle", "talent_school": "statecraft",
       "inheritable_skills": ["composed", "counter_plot", "rally_calm"],
       "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
@@ -234,7 +234,7 @@
     {
       "id": "lady_zhurong", "name_zh": "祝融夫人", "title_zh": "南蠻火神後裔", "birth_year": 188,
       "home_city": "yunnan", "initial_ruler_id": null,
-      "stats": { "war": 88, "int": 68, "pol": 62, "cha": 88 },
+      "stats": { "lea": 78, "war": 88, "int": 68, "pol": 62, "cha": 88 },
       "personality": "fierce", "talent_school": "frontier",
       "inheritable_skills": ["rattan_armor", "fire_plot", "fervor", "ambush"],
       "historical_tier": "C_public", "mode_availability": ["classic_pk"],

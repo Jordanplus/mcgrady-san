@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mcgrady-san 計劃審核 v2.1</title>
+<style>
+  :root { --ink:#22262b; --soft:#5c6570; --line:#d9dde2; --bg:#fbfaf7; --card:#fff; --accent:#8a3b1e; --guide:#f3eee3;
+          --ok:#1f6b3a; --okbg:#e5f3ea; --warn:#8a5a00; --warnbg:#fbf0d6; --bad:#a02a22; --badbg:#fae5e2; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e6e4df; --soft:#a5a9ae; --line:#3a3f45; --bg:#1a1c1f; --card:#222529; --accent:#e09a78; --guide:#2a2823;
+          --ok:#8fd3a6; --okbg:#1f3427; --warn:#ecc877; --warnbg:#3a301a; --bad:#f0a49c; --badbg:#3e2422; } }
+  * { box-sizing:border-box; }
+  body { font-family:-apple-system,"PingFang TC",sans-serif; color:var(--ink); background:var(--bg); max-width:960px; margin:0 auto; padding:32px 20px 80px; line-height:1.7; }
+  h1 { font-size:1.8rem; margin:0 0 4px; } h2 { font-size:1.35rem; margin:48px 0 12px; border-bottom:2px solid var(--accent); padding-bottom:6px; }
+  h3 { font-size:1.08rem; margin:0 0 8px; }
+  a { color:var(--accent); } code { font-family:ui-monospace,Menlo,monospace; font-size:.88em; overflow-wrap:anywhere; }
+  .meta { color:var(--soft); font-size:.9rem; }
+  .banner { background:var(--warnbg); color:var(--warn); border-radius:8px; padding:16px 20px; font-size:1.1rem; font-weight:600; margin:16px 0; }
+  .guide { background:var(--guide); border-radius:8px; padding:12px 18px; margin:12px 0 20px; font-size:.94rem; }
+  .guide div + div { margin-top:4px; }
+  .scroll { overflow-x:auto; } table { border-collapse:collapse; width:100%; font-size:.94rem; margin:10px 0; }
+  th,td { border-bottom:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; } th { color:var(--soft); font-weight:600; white-space:nowrap; }
+  td.n { font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin:16px 0; }
+  .card dl { margin:0; display:grid; grid-template-columns:5em 1fr; gap:6px 12px; } .card dt { color:var(--soft); font-weight:600; } .card dd { margin:0; }
+  .card ul { margin:0; padding-left:1.2em; }
+  .chip { display:inline-block; border-radius:10px; padding:1px 9px; font-size:.82rem; font-weight:600; white-space:nowrap; }
+  .g { background:var(--okbg); color:var(--ok); } .a { background:var(--warnbg); color:var(--warn); } .r { background:var(--badbg); color:var(--bad); }
+  pre { background:var(--guide); padding:12px 16px; border-radius:8px; white-space:pre-wrap; }
+  .top { position:fixed; right:18px; bottom:18px; background:var(--card); border:1px solid var(--line); border-radius:20px; padding:6px 14px; text-decoration:none; font-size:.9rem; }
+  @media print { .top { display:none; } } @media (max-width:560px) { .card dl { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>mcgrady-san 計劃審核</h1>
+  <div class="meta">2026-12-27｜規劃 v2.1｜依據：<code>PROJECT_PLAN.md</code>、<code>STATUS.md</code>、<code>data/</code>、本機實測</div>
+</header>
+
+<nav id="toc"><h2>目錄</h2><ol>
+  <li><a href="#tldr">結論</a></li><li><a href="#how">怎麼看這份</a></li><li><a href="#scope">整體路線</a></li>
+  <li><a href="#p1a">Phase 1a 做什麼、怎樣算過關</a></li><li><a href="#decide">要你決定的 8 件事</a></li><li><a href="#done">這次已補的 P0</a></li><li><a href="#app">附錄</a></li>
+</ol></nav>
+
+<section id="tldr"><h2>1. 結論</h2>
+  <div class="banner">架構可行，建議先審第 5 節的 D1 與 D2；這兩題定了就能開工。</div>
+  <p>最大的改變是把 Phase 1 拆成兩段：<strong>先用陽春 2D 確認規則好玩，過關才做 3D。</strong>目前最大的風險是傷害公式，照現行係數，兩軍 30 日內打不完。</p>
+</section>
+
+<section id="how"><h2>2. 怎麼看這份</h2>
+  <div class="scroll"><table><tr><th>你想知道</th><th>看哪裡</th></tr>
+  <tr><td>只有 5 分鐘</td><td>第 5 節，每題都有建議；最後有一行可以直接回覆的格式</td></tr>
+  <tr><td>各階段順序、哪些先不做</td><td><a href="#scope">第 3 節</a></td></tr>
+  <tr><td>接下來第一批工作的內容</td><td><a href="#p1a">第 4 節</a></td></tr>
+  <tr><td>開工前的地基穩不穩</td><td><a href="#done">第 6 節</a></td></tr></table></div>
+</section>
+
+<section id="scope"><h2>3. 整體路線</h2>
+  <div class="guide"><div><strong>為什麼看這段：</strong>確認順序與取捨是你要的。</div><div><strong>關注什麼：</strong>1a 與 1b 中間的關卡；最後一列的凍結清單。</div><div><strong>結論：</strong>任務沒有刪減，只是把貴的、花俏的往後移。</div></div>
+  <div class="scroll"><table>
+  <tr><th>階段</th><th>內容</th><th>狀態</th></tr>
+  <tr><td>Phase 0</td><td>資料、規格、工具。只剩 <code>P0-6</code> 定妝測試（已決定用 <code>flux3-klein</code>）</td><td><span class="chip a">等審核</span></td></tr>
+  <tr><td><strong>Phase 1a</strong></td><td>Rust 規則核心、簡化 AI、2D 棋盤</td><td><span class="chip a">等審核</span></td></tr>
+  <tr><td>Phase 1b</td><td>3D 地形、千人軍團、戰場 HUD、完整 AI、重播與特寫鏡頭</td><td>1a 過關後</td></tr>
+  <tr><td>Phase 2</td><td>47 城大地圖、內政外交、存檔、戰略 AI</td><td>未開始</td></tr>
+  <tr><td>Phase 3</td><td>單挑、32 特技、城防絕招</td><td>未開始</td></tr>
+  <tr><td>Phase 4</td><td>500+ 武將、11 劇本、事件、編輯器</td><td>未開始</td></tr>
+  <tr><td>Phase 5</td><td>美術與配樂完工、效能、打包</td><td>未開始</td></tr>
+  <tr><td>凍結</td><td>後宮、NPU、語音、iCloud 同步</td><td>1a 過關前不投入</td></tr></table></div>
+</section>
+
+<section id="p1a"><h2>4. Phase 1a 做什麼、怎樣算過關</h2>
+  <div class="guide"><div><strong>為什麼看這段：</strong>這是核可後最先動工的部分，也是夜間會跑的內容。</div><div><strong>關注什麼：</strong>四個過關條件的數字，那是我的提案，不是考據。</div><div><strong>結論：</strong>完成後你能實際玩一場虎牢關，畫面只有色塊。</div></div>
+  <div class="scroll"><table>
+  <tr><th>編號</th><th>工作</th><th>完成的樣子</th></tr>
+  <tr><td>P1-1</td><td>Rust 專案與資料載入</td><td>讀得進全部 <code>data/</code></td></tr>
+  <tr><td>P1-2</td><td>六邊形與尋路</td><td>12 陣型在各地形的移動成本正確</td></tr>
+  <tr><td>P1-3</td><td>戰鬥模擬、傷害校準、Godot 橋接</td><td>無頭打完一場，結果能在 Godot 讀到</td></tr>
+  <tr><td>P1-4</td><td>天候、風向、火勢</td><td>順風延燒、下雨滅火</td></tr>
+  <tr><td>P1-8a</td><td>簡化 AI 與勝負</td><td>兩邊 AI 能自己打完 30 日</td></tr>
+  <tr><td>P1-10</td><td>2D 除錯棋盤</td><td>能選部隊、移動、選朝向、攻擊</td></tr></table></div>
+  <p><strong>過關條件（提案）</strong></p>
+  <ol><li>你親自玩完一場，並認為值得繼續。</li><li>AI 對打至少 200 場：攻方勝率 35–65%，中位天數 10–25 日。</li><li>沒有必勝陣型：全隊用同一種陣型時，勝率不超過 65%。</li><li>同 seed、同指令重跑，結果完全一致。</li></ol>
+</section>
+
+<section id="decide"><h2>5. 要你決定的 8 件事</h2>
+  <div class="guide"><div><strong>為什麼看這段：</strong>這些我不該替你決定。</div><div><strong>關注什麼：</strong>D1、D2 會擋開工；其餘可以先照建議走。</div><div><strong>結論：</strong>全部同意建議的話，回「全照建議」即可。</div></div>
+
+  <article class="card"><h3>D1　1a 過關門檻 <span class="chip r">擋開工</span></h3><dl>
+    <dt>現況</dt><dd>第 4 節的四個條件，數字是我提的，沒有原版資料可以對照。</dd>
+    <dt>影響</dt><dd>太嚴會一直調平衡，太鬆會帶著不好玩的規則進 3D。</dd>
+    <dt>選項</dt><dd><ul><li><strong>(a) 照提案（建議）</strong>：先有客觀的線，做的過程有依據再調。</li><li>(b) 只留第 1、4 條：最快，但平衡問題會晚發現。</li><li>(c) 你給數字。</li></ul></dd></dl></article>
+
+  <article class="card"><h3>D2　一場仗要多快分出勝負 <span class="chip r">擋開工</span></h3><dl>
+    <dt>現況</dt><dd>用 <code>PROJECT_PLAN.md</code> §3.2 的公式試算（武力 98、訓練加士氣 200、魚鱗打鶴翼、平地正面）：
+      <div class="scroll"><table><tr><th>兵力</th><th>一擊傷害</th><th>占比</th><th>打光同等兵力</th></tr>
+      <tr><td class="n">20,000</td><td class="n">約 220</td><td class="n">1.1%</td><td class="n">約 91 擊</td></tr>
+      <tr><td class="n">10,000</td><td class="n">約 150</td><td class="n">1.5%</td><td class="n">約 67 擊</td></tr>
+      <tr><td class="n">5,000</td><td class="n">約 103</td><td class="n">2.1%</td><td class="n">約 49 擊</td></tr></table></div></dd>
+    <dt>對照</dt><dd>一場只有 30 日。假設每隊每日攻擊一次，守方站著不動就贏。</dd>
+    <dt>選項</dt><dd><ul><li><strong>(a) 約 10 擊擊潰同等兵力（建議）</strong>：正面互攻約 3 分之 1 場分勝負，背擊、齊攻更快，還有時間繞路和斷糧。</li><li>(b) 約 5 擊：節奏快，先手優勢大。</li><li>(c) 約 20 擊：偏消耗戰，糧草與傷兵更重要。</li></ul></dd></dl></article>
+
+  <article class="card"><h3>D3　「淨室開發」的說法 <span class="chip a">建議盡快</span></h3><dl>
+    <dt>現況</dt><dd>README 強調 Clean-Room，但 12 陣型數值與考據報告裡的原版數值表一致，<code>ranks.json</code> 也標了 <code>verified_in_video</code>。repo 已經公開。</dd>
+    <dt>影響</dt><dd>說法和做法不一致，容易被質疑。法律風險我無法判定。</dd>
+    <dt>選項</dt><dd><ul><li><strong>(a) 現在改寫聲明，數值在 1a 校準時換成自己的（建議）</strong>：聲明改為「不含原版程式、圖像、音樂、文本；規則參考公開考據」。</li><li>(b) 現在就全部自訂數值：最乾淨，但 1a 少了參考起點。</li><li>(c) 維持不變。</li></ul></dd></dl></article>
+
+  <article class="card"><h3>D4　2D 棋盤用什麼做</h3><dl>
+    <dt>現況</dt><dd>我之前說 1a 只需要 Rust，是因為誤以為這台沒裝 Godot；實際上已有 4.6.3。</dd>
+    <dt>選項</dt><dd><ul><li><strong>(a) Godot 2D（建議）</strong>：滑鼠操作比較像真的在玩，也提早驗證 Rust 與 Godot 的橋接。</li><li>(b) 終端機文字介面：最快，但六邊形加六個朝向很難操作，之後會丟掉。</li></ul></dd></dl></article>
+
+  <article class="card"><h3>D5　效能標準</h3><dl>
+    <dt>現況</dt><dd>開發機改成 M5／32 GB，文件的效能標準仍是 M4／24 GB。</dd>
+    <dt>選項</dt><dd><ul><li><strong>(a) 維持 M4／24 GB（建議）</strong>：達標時要在 Mac mini 上量。</li><li>(b) 改成 M5／32 GB：開發輕鬆，但較舊的機器可能跑不順。</li></ul></dd></dl></article>
+
+  <article class="card"><h3>D6　音樂轉譜方式</h3><dl>
+    <dt>現況</dt><dd>本專案的音訊規劃用 <code>--cover</code>；你在 <code>music-gen/PROJECT_PLAN.md</code> 記錄它依賴 SheetSage2（CC BY-NC，非商用），並決定改用 <code>--score</code>。</dd>
+    <dt>選項</dt><dd><ul><li><strong>(a) 統一用 <code>--score</code>（建議）</strong>：直接餵自己寫的樂譜。</li><li>(b) 保留 <code>--cover</code>：授權不乾淨。</li></ul></dd></dl></article>
+
+  <article class="card"><h3>D7　「前線都督」看哪個能力</h3><dl>
+    <dt>現況</dt><dd><code>docs/ENHANCED_SYSTEMS.md</code> §5.1 寫「高統率／高政治」，但本作明定沒有統率屬性。</dd>
+    <dt>選項</dt><dd><ul><li><strong>(a) 改成智力與政治（建議）</strong>：委任考的是判斷與後勤。</li><li>(b) 改成武力與政治：偏向猛將領軍。</li></ul></dd></dl></article>
+
+  <article class="card"><h3>D8　夜間成果怎麼進 main</h3><dl>
+    <dt>現況</dt><dd><code>/san-overnight</code> 預設 commit 到本機 <code>overnight/日期</code> 分支，不推送。大航海專案的作法是直接推 main。</dd>
+    <dt>選項</dt><dd><ul><li><strong>(a) 分支、早上你看過再併（建議）</strong>：這個 repo 是公開的。</li><li>(b) 推夜間分支做備份，但不動 main。</li><li>(c) 直接推 main，和大航海一致。</li></ul></dd></dl></article>
+
+  <p><strong>回覆格式範例</strong></p><pre>計劃通過，可做 Phase 1a。D1 a、D2 a、D3 a、D4 a、D5 a、D6 a、D7 a、D8 a</pre>
+</section>
+
+<section id="done"><h2>6. 這次已補的 P0</h2>
+  <div class="guide"><div><strong>為什麼看這段：</strong>確認地基穩了才往上蓋。</div><div><strong>關注什麼：</strong>地圖是重畫的，請看一眼是否合你的想像。</div><div><strong>結論：</strong><code>tools/check.sh</code> 4 項通過、1 項略過（Rust 專案還沒建）。</div></div>
+  <div class="scroll"><table><tr><th>項目</th><th>之前</th><th>現在</th></tr>
+  <tr><td>資料驗證</td><td>13 份 schema 沒有被使用；故意弄壞 8 處都放行</td><td>全部套用，24 種壞法都抓得到</td></tr>
+  <tr><td>虎牢關地圖</td><td>最短成本 12，多數陣型第一天就到主城，繞關不加成本</td><td>最短成本 25，都要 2 日以上；平地陣型繞關要 38，南路 35</td></tr>
+  <tr><td>Godot 檢查</td><td>指令會跳對話框卡住，從未真正通過</td><td>改用匯入檢查，有時限，也會看錯誤訊息</td></tr>
+  <tr><td>Rust</td><td>未安裝</td><td>1.101.0，已試編譯</td></tr></table></div>
+  <p>地圖示意（<code>^</code> 山、<code>~</code> 水、<code>P</code> 關、<code>=</code> 道路、<code>T</code> 林、<code>S</code> 濕地、<code>C</code> 主城）。攻方在右，守方在左：</p>
+<pre style="overflow-x:auto;white-space:pre">~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~
+.S...T.^^^^^^.T..S..
+..T....^^^^^^T......
+.......^^^^^^....T..
+....T..^^^^^^.......
+..T....^^^^^^..T....
+.C.....===PP=.......   ← 虎牢關
+.......^^^^^^..T....
+....T..^^^^^^.......
+.T.....^^^^^^....T..
+......T^^^^^^T......
+...T...^^^^^^..T....
+.......===P==.......   ← 南哨關口
+.T..T..^^^^^^.T...T.
+^^....^^^^^^^^....^^</pre>
+  <p><strong>已知限制：</strong>規則允許所有陸上陣型翻山，所以關隘只能讓繞路變貴，擋不死。成本只算基礎機動，沒算赤兔馬、精銳騎兵的加成，加成後錐行仍可能一天到城下（前提是沒有守軍攔阻）。</p>
+</section>
+
+<section id="app"><h2>7. 附錄</h2>
+  <details><summary>尚未驗證或尚未處理</summary><ul>
+    <li>ACE-Step（音樂 Route A）在這台已安裝但沒有試跑，版本比 M4 那台舊。</li>
+    <li>鎖臉流程需要的 Juggernaut、IP-Adapter 權重這台沒有；<code>P0-6</code> 用 <code>flux3-klein</code> 要另寫腳本。</li>
+    <li>Godot 規劃目標是 4.7.x，現有 4.6.3；升級前要先確認 <code>gdext</code> 相容性。</li>
+    <li><code>constants.json</code> 沒有 schema，只檢查區段是否存在。</li>
+    <li>迷霧與四季規則用到的 <code>highland</code>、<code>deep_forest</code>、<code>snow</code> 不在目前的地形清單，做到該系統時要補定義。</li>
+  </ul></details>
+  <details><summary>重跑檢查</summary><pre>cd ~/claude/mcgrady-san
+tools/check.sh</pre></details>
+</section>
+<a href="#toc" class="top">↑ 目錄</a>
+</body>
+</html>

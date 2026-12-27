@@ -1,7 +1,7 @@
 # 《三國志5 威力加強版》寫實畫面 Mac 版復刻研究報告與實作藍圖
 
-> **專案目標**：徹底考據光榮（KOEI）1995/1996 年經典《三國志V 威力加強版》（San5PK）之完整遊戲機制，結合現代寫實 3D/PBR 視覺工藝與 Apple Silicon（macOS / Metal）原生架構，規劃一套可落地的淨室復刻（Clean-Room Remake）設計規格與開發路線圖。
-> **本機開發環境實測**：Apple M4 / 24 GB Unified Memory / macOS / 已安裝 **Godot 4.6.3**（原生 Metal 後端）與 **Blender 5.2.2 LTS**，以及本機 AI 美術生圖站 **`/Users/mcgradymac/Gemini/Image-gen`**（ComfyUI + mflux MLX + 雲端備援）。
+> **專案目標**：徹底考據光榮（KOEI）1995/1996 年經典《三國志V 威力加強版》（San5PK）之完整遊戲機制，結合現代寫實 3D/PBR 視覺工藝與 Apple Silicon（macOS / Metal）原生架構，規劃一套可落地的重製設計規格與開發路線圖。
+> **本機開發環境實測**：Apple M4 / 24 GB Unified Memory / macOS / 已安裝 **Godot 4.6.3**（原生 Metal 後端）與 **Blender 5.2.2 LTS**，以及本機 AI 美術生圖站 **`~/Gemini/Image-gen`**（ComfyUI + mflux MLX + 雲端備援）。
 
 ---
 
@@ -43,6 +43,8 @@ flowchart TD
 
 > [!IMPORTANT]
 > **關鍵考據**：《三國志5》武將僅有 **四圍屬性（武力、智力、政治、魅力）**，並**沒有「統率」屬性**！部隊戰力由「武力 + 陣型數值 + 地形適性 + 訓練度 + 士氣 + 經驗/特技 + 兵力」共同決定。
+>
+> 本節是原版考據。**本作另外新增「統帥」能力**，規格見 [PROJECT_PLAN.md](PROJECT_PLAN.md) §3.1（ADR-015）。
 
 * **武將基礎欄位**：
   * **武力（1–100）**：影響近戰傷害、單挑勝率、軍事「訓練」效率。
@@ -139,7 +141,7 @@ flowchart TD
 > **實機影片重大勘誤**：透過逐幀檢視 YouTube 實機影片（`gPYavr0bwJA`、`WJ7ca-s831Q`），確認《三國志5》原版戰場採用的是 **正交四向方格（上 / 下 / 左 / 右 4 朝向＋「移動不變」選項）**，而非部分網路攻略文章誤傳（或與 11 代混淆）的六角格。
 >
 > [!NOTE]
-> **實作架構決策（`ADR-002 Rev.2`）**：以上忠實記錄 1995 年原版為正交四向方格之考據事實；**本寫實 3D 重製版之正式實作規格已拍板升級為 Pointy-Top 六邊形戰場**（Odd-R 儲存 + Axial/Cube 運算、6 朝向、4 級側背倍率、6 向順風火勢），詳見 [PROJECT_PLAN.md](file:///Users/mcgradymac/Gemini/mcgrady-san/PROJECT_PLAN.md) 與 [STATUS.md](file:///Users/mcgradymac/Gemini/mcgrady-san/STATUS.md)。
+> **實作架構決策（`ADR-002 Rev.2`）**：以上忠實記錄 1995 年原版為正交四向方格之考據事實；**本寫實 3D 重製版之正式實作規格已拍板升級為 Pointy-Top 六邊形戰場**（Odd-R 儲存 + Axial/Cube 運算、6 朝向、4 級側背倍率、6 向順風火勢），詳見 [PROJECT_PLAN.md](PROJECT_PLAN.md) 與 [STATUS.md](STATUS.md)。
 
 * **戰場勝負與核心設施**：每座城皆具獨立正交方格地形圖（含城池主城、城門、城牆、關卡、**兵糧庫**）。部隊背/側面受擊傷害放大；斷糧則士氣兵力崩盤；傷兵隨回合或籠城/治療恢復；限時 **30 日**。
 * **全國 47 座城池**：襄平、北平、代縣、晉陽、南皮、平原、鄴、北海、濮陽、陳留、洛陽、弘農、長安、安定、天水、西涼、下邳、徐州、許昌、譙、汝南、宛、新野、襄陽、上庸、江夏、江陵、武陵、長沙、桂陽、零陵、壽春、建業、吳、會稽、廬江、豫章、廬陵、鄱陽、成都、江州、梓潼、永安、漢中、下辨、建寧、雲南。
@@ -185,9 +187,9 @@ flowchart TD
 * 實作 **多層動態音軌系統（Adaptive Audio）**：春/夏/秋/冬四首主旋律無縫淡入淡出；進入戰場時依勢力文化（北方雄渾銅管、巴蜀弦樂激昂、江東竹笛水韻）切換戰鬥交響曲；單挑與攻城危機時疊加戰鼓與嗩吶/號角層。
 * 環境 Foley 擬音：萬馬奔騰蹄聲、齊射箭雨呼嘯、衝車撞門木裂聲、暴雨雷鳴、火勢劈啪燃燒聲。
 
-### 3.3 AI 寫實美術生產管線（整合 `/Users/mcgradymac/Gemini/Image-gen`）
+### 3.3 AI 寫實美術生產管線（整合 `~/Gemini/Image-gen`）
 
-專案直接串接本機已建置的 **`/Users/mcgradymac/Gemini/Image-gen`**（支援 **ComfyUI** PyTorch-MPS、**mflux** MLX 原生與 **apipass.dev** 雲端備援），針對 **Apple M4 / 24 GB** 統一記憶體環境與商用授權要求，規劃分層美術生產工作流：
+專案直接串接本機已建置的 **`~/Gemini/Image-gen`**（支援 **ComfyUI** PyTorch-MPS、**mflux** MLX 原生與 **apipass.dev** 雲端備援），針對 **Apple M4 / 24 GB** 統一記憶體環境與商用授權要求，規劃分層美術生產工作流：
 
 #### 資產類型 × 模型／工具對應表
 
@@ -199,7 +201,7 @@ flowchart TD
 | **多人複雜歷史事件群像 CG**（如桃園結義、反董卓會盟、赤壁火海） | **雲端備援：`apipass.dev`（GPT Image 2.6 / Nano Banana 3）** | 依平台商用條款 | 雲端直出 **4K 基底 / 8K** 複雜多人物構圖，再拉回本地統一調色或以本地 `VAEDecodeTiled` 進行 tile-upscale | `cloud/generate_image.py` |
 
 #### M4 24GB 批次生產必守工程規範（來自 Image-gen 踩坑實證）
-1. **專案根 CWD 規範**：所有生圖腳本與批次 runner 一律從 **`/Users/mcgradymac/Gemini/Image-gen`** 根目錄執行（腳本以相對路徑載入 `workflows/`、產出寫入 `./outputs/`），完成後再由同步腳本依命名規則複製／裁切匯入 `/Users/mcgradymac/Gemini/mcgrady-san/assets/`。
+1. **專案根 CWD 規範**：所有生圖腳本與批次 runner 一律從 **`~/Gemini/Image-gen`** 根目錄執行（腳本以相對路徑載入 `workflows/`、產出寫入 `./outputs/`），完成後再由同步腳本依命名規則複製／裁切匯入 `assets/`。
 2. **嚴禁多模型並跑**：ComfyUI、mflux 與 `SeedVR2-3B` 必須嚴格分時單獨執行（`SeedVR2-3B` 單次峰值達 18GB，殘留生圖模型必 OOM）。24GB 環境**禁用** `z-image-turbo` 官方 F32（31GB 必遭系統 SIGKILL）與 `qwen-image-2512`（24GB 滿載導致每步 83 秒卡頓）。
 3. **ComfyUI 長批次防 MPS OOM 協議**：
    * 批次啟動前務必先清殭屍並重啟進程（`pkill -9 -f "main.py --force-fp16"`、`lsof -ti :8188 | xargs -r kill -9`，再以 `venv/bin/python ComfyUI/main.py --force-fp16` 啟動）。
@@ -255,7 +257,7 @@ flowchart TB
         P5["AdaptiveAudioManager<br/>四季與勢力動態交響配樂 + Foley音效"]
     end
 
-    subgraph ArtPipeline["4. 離線美術生產層（Offline Art Pipeline — /Users/mcgradymac/Gemini/Image-gen + Blender 5.2.2）"]
+    subgraph ArtPipeline["4. 離線美術生產層（Offline Art Pipeline — ~/Gemini/Image-gen + Blender 5.2.2）"]
         A1["mflux / ComfyUI / 雲端備援<br/>500+跨年齡立繪 / 鎖臉事件CG / 44寶物"]
         A2["Blender 5.2.2 LTS<br/>DEM地形 / 47城建築 / 軍團與兵器 .glb"]
     end
@@ -280,13 +282,13 @@ flowchart TB
 
 ---
 
-## 五、 版權合規與淨室實作（Clean-Room）原則
+## 五、 版權合規原則
 
 * **公有領域內容（合法自由使用）**：三國歷史史實、47 座漢末地名、《三國演義》經典典故與人物關係皆屬公有領域。
 * **嚴格禁止搬運之項目**：不得解包、逆向複製或散佈光榮原版之執行檔、頭像檔（`KAODATA.S5`）、地圖點陣素材、服部隆之原版配樂錄音或逐字對話文本。
 * **自建資產策略**：
   * **3D 地形與建築**：使用開源 DEM 資料 + Blender 5.2.2 建構模組化漢末城牆/望樓/軍帳/戰船 + CC0 PBR 材質（如 Poly Haven / ambientCG）。
-  * **武將立繪與事件插畫**：由 **`/Users/mcgradymac/Gemini/Image-gen`** 統一美術風格管線原創批次生成，並強制經過 `recipes/local_models.py` 的 `require(key, "commercial")` 授權把關。正式遊戲資產僅採用**可商用授權模型**：`klein-4b`（Apache-2.0）、`FLUX.1-schnell GGUF + PuLID`（Apache-2.0）、`SeedVR2-3B`（Apache-2.0）、`Juggernaut XL`（創作免授權）、有條件商用的 `flux3-klein`（年營收 < US$5M）與雲端 `apipass.dev`（依條款），**嚴禁使用 `klein-9b`（NC）等非商用權重**。
+  * **武將立繪與事件插畫**：由 **`~/Gemini/Image-gen`** 統一美術風格管線原創批次生成，並強制經過 `recipes/local_models.py` 的 `require(key, "commercial")` 授權把關。正式遊戲資產僅採用**可商用授權模型**：`klein-4b`（Apache-2.0）、`FLUX.1-schnell GGUF + PuLID`（Apache-2.0）、`SeedVR2-3B`（Apache-2.0）、`Juggernaut XL`（創作免授權）、有條件商用的 `flux3-klein`（年營收 < US$5M）與雲端 `apipass.dev`（依條款），**嚴禁使用 `klein-9b`（NC）等非商用權重**。
   * **音樂音效**：原創交響樂編曲或採合法商用授權之古風管弦素材庫。
 
 ---
@@ -297,7 +299,7 @@ flowchart TB
 
 | 階段 | 目標里程碑 | 核心交付項目與驗收標準 |
 | :--- | :--- | :--- |
-| **Phase 0** | **專案骨架與資料結構建立** | 建立 Godot 4.6.3 專案（Metal Forward+）、規劃 `core/`、`data/` 與 `assets/` 目錄、定義 12 陣型/32 特技/武將/城池 JSON Schema 與正交四向方格座標單元測試；建立 `san5` ↔ `/Users/mcgradymac/Gemini/Image-gen` 資產同步腳本並執行首批**寫實風格定妝測試（style probe）** |
+| **Phase 0** | **專案骨架與資料結構建立** | 建立 Godot 4.6.3 專案（Metal Forward+）、規劃 `core/`、`data/` 與 `assets/` 目錄、定義 12 陣型/32 特技/武將/城池 JSON Schema 與正交四向方格座標單元測試；建立 `san5` ↔ `~/Gemini/Image-gen` 資產同步腳本並執行首批**寫實風格定妝測試（style probe）** |
 | **Phase 1（MVP）** | **寫實正交方格戰場原型（單場戰役可玩）** | 做出 1 座寫實 3D 城池與野戰正交四向方格（如「虎牢關」或「赤壁」測試圖）；實作 12 陣型移動/換陣/地形係數、物理/弓箭/齊攻/火計順風蔓延、士氣/傷兵/30日判定、`MultiMesh` 寫實陣型軍團視覺與基礎戰術 AI；以 `Image-gen` 為首批測試名將生成 6–10 張寫實立繪驗證 Retina UI |
 | **Phase 2** | **47 城寫實大地圖與戰略循環** | 導入中國 DEM 3D 寫實沙盤與四季 Shader；實作 47 城連線、名聲與指令書、六大擔當官與評定年度目標、完整內政/軍事/人事/外交/計謀/修行指令與存檔系統 |
 | **Phase 3** | **單挑系統、PK 擴充與完整特技** | 實作 3D 寫實單挑演出與獨立「單挑大會（個人/團體）」；補齊全部 32 特技、4 大城防隱藏絕招、外交特殊兵器研發、44 件寶物與寫實/經典雙模式開關 |

@@ -1,7 +1,7 @@
 # 三國著名美女、才女與女傑考據名冊（FAMOUS_BEAUTIES_REGISTRY）
 
-> **文件定位**：配合 [HAREM_DYNASTY_SYSTEM.md](file:///Users/mcgradymac/Gemini/mcgrady-san/docs/HAREM_DYNASTY_SYSTEM.md) 與 [PRINCESSES_REGISTRY.md](file:///Users/mcgradymac/Gemini/mcgrady-san/docs/PRINCESSES_REGISTRY.md)，完整收錄 **24 位** 漢末三國最具代表性之美女、才女、皇后與女傑。
-> **對應資料檔**：[data/consorts/sample_consorts.json](file:///Users/mcgradymac/Gemini/mcgrady-san/data/consorts/sample_consorts.json)（加上 22 位諸侯公主，首期內廷女性角色合計 **46 位**）。
+> **文件定位**：配合 [HAREM_DYNASTY_SYSTEM.md](HAREM_DYNASTY_SYSTEM.md) 與 [PRINCESSES_REGISTRY.md](PRINCESSES_REGISTRY.md)，完整收錄 **24 位** 漢末三國最具代表性之美女、才女、皇后與女傑。
+> **對應資料檔**：[data/consorts/sample_consorts.json](../data/consorts/sample_consorts.json)（加上 22 位諸侯公主，首期內廷女性角色合計 **46 位**）。
 
 ---
 
