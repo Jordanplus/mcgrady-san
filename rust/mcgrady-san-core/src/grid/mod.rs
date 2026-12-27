@@ -1,6 +1,10 @@
 //! Pointy-Top 六邊形：地圖用 Odd-R 偏移座標儲存，運算轉成 Axial／Cube。
 
+mod path;
+
 use serde::{Deserialize, Deserializer};
+
+pub use path::{MoveQuery, Path, Reach, find_path, reachable};
 
 /// Odd-R 偏移座標，和資料檔的 `[x, y]` 相同。排序是由上到下、由左到右。
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
