@@ -104,10 +104,11 @@ pub struct BattleMap {
 impl BattleMap {
     pub fn from_json(json: &str) -> Result<Self, LoadError> {
         let raw: RawBattleMap = parse(json)?;
-        ensure(raw.width > 0 && raw.rows.len() == raw.height, || {
+        ensure(raw.width > 0, || "width 不可為 0".into())?;
+        ensure(raw.rows.len() == raw.height, || {
             format!("rows 有 {} 行，height 是 {}", raw.rows.len(), raw.height)
         })?;
-        let mut terrain = Vec::with_capacity(raw.width * raw.height);
+        let mut terrain = Vec::new();
         for (y, row) in raw.rows.iter().enumerate() {
             ensure(row.chars().count() == raw.width, || {
                 format!("第 {y} 行長度不是 {}", raw.width)

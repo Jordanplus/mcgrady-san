@@ -5,6 +5,7 @@ use std::path::{Path, PathBuf};
 
 use mcgrady_san_core::data::*;
 use mcgrady_san_core::grid::{Cell, Direction};
+use serde_json::Value;
 
 fn data_dir() -> PathBuf {
     Path::new(env!("CARGO_MANIFEST_DIR")).join("../../data")
@@ -176,17 +177,23 @@ fn broken_data_is_rejected() {
     );
 
     let consts = |a, b| Constants::from_json(&broken("rules/constants.json", a, b));
-    check(consts(r#""max_days""#, r#""max_day""#), "max_day");
+    check(
+        consts(r#""max_days""#, r#""max_day""#),
+        "unknown field `max_day`",
+    );
     check(consts(r#""fog_of_war""#, r#""fog_of_wars""#), "fog_of_wars");
     check(consts(r#""rear_flank""#, r#""rear_flnk""#), "rear_flnk");
 
     let units = |a, b| Units::from_json(&broken("rules/units.json", a, b));
     check(
         units(r#""class_matchup_matrix""#, r#""class_matchup""#),
-        "class_matchup",
+        "unknown field `class_matchup`",
     );
     let ranks = |a, b| Ranks::from_json(&broken("rules/ranks.json", a, b));
-    check(ranks(r#""required_valor""#, r#""valor""#), "valor");
+    check(
+        ranks(r#""required_valor""#, r#""valor""#),
+        "unknown field `valor`",
+    );
     let officers = |a, b| Officers::from_json(&broken(OFFICERS, a, b));
     check(officers(r#""lea""#, r#""lead""#), "lead");
     check(officers(r#""he_yi""#, r#""he_yii""#), "he_yii");
@@ -199,4 +206,166 @@ fn broken_data_is_rejected() {
     check(map(r#""height": 16"#, r#""height": 17"#), "height");
     check(map("[17, 5]", "[20, 5]"), "超出地圖");
     check(map(r#""main_castle""#, r#""granary""#), "main_castle");
+    check(map(r#""width": 20"#, r#""width": 0"#), "width");
+    // 不可先照宣告的寬度配置記憶體
+    check(
+        map(r#""width": 20"#, r#""width": 100000000000000000"#),
+        "第 0 行長度",
+    );
+    check(
+        map(r#""type": "granary""#, r#""type": "main_castle""#),
+        "main_castle",
+    );
+    check(
+        map(r#""granary", "x": 3"#, r#""granary", "x": 20"#),
+        "超出地圖",
+    );
+    check(map("[2, 8]]", "[2, 16]]"), "超出地圖");
+    check(
+        units(r#""id": "cavalry""#, r#""id": "infantry""#),
+        "基礎兵科 id 重複",
+    );
+}
+
+type Loader = fn(&str) -> Result<(), LoadError>;
+
+/// 強型別檔案、載入函式，以及不用走訪的頂層區段。
+const TYPED: [(&str, Loader, &[&str]); 6] = [
+    (
+        "rules/formations.json",
+        |s| Formations::from_json(s).map(drop),
+        &[],
+    ),
+    (
+        "rules/units.json",
+        |s| Units::from_json(s).map(drop),
+        &["elite_units"],
+    ),
+    ("rules/ranks.json", |s| Ranks::from_json(s).map(drop), &[]),
+    (OFFICERS, |s| Officers::from_json(s).map(drop), &[]),
+    // legend 的 key 是地形字元，不是欄位
+    (MAP, |s| BattleMap::from_json(s).map(drop), &["legend"]),
+    (
+        "rules/constants.json",
+        |s| Constants::from_json(s).map(drop),
+        &[
+            "strategic",
+            "pk_wall_skills",
+            "dynasty_harem",
+            "fog_of_war",
+            "seasonal_tactics",
+            "replay_and_camera",
+            "endgame",
+            "game_modes",
+        ],
+    ),
+];
+
+/// 每一個物件的 JSON pointer，不進入 `skip` 的頂層區段。
+fn objects(v: &Value, at: String, skip: &[&str], out: &mut Vec<String>) {
+    match v {
+        Value::Object(o) => {
+            out.push(at.clone());
+            for (k, child) in o {
+                if !(at.is_empty() && skip.contains(&k.as_str())) {
+                    objects(child, format!("{at}/{k}"), skip, out);
+                }
+            }
+        }
+        Value::Array(a) => {
+            for (i, child) in a.iter().enumerate() {
+                objects(child, format!("{at}/{i}"), skip, out);
+            }
+        }
+        _ => {}
+    }
+}
+
+/// 走訪每一層物件：多一個欄位、少任何一個欄位都必須載入失敗。
+#[test]
+fn every_object_rejects_extra_and_missing_fields() {
+    for (file, load, skip) in TYPED {
+        let good: Value = serde_json::from_str(&read(file)).unwrap();
+        load(&good.to_string()).unwrap();
+        let mut found = Vec::new();
+        objects(&good, String::new(), skip, &mut found);
+        for at in found {
+            let mut bad = good.clone();
+            let fields = bad.pointer_mut(&at).unwrap().as_object_mut().unwrap();
+            let names: Vec<String> = fields.keys().cloned().collect();
+            fields.insert("zz".into(), 1.into());
+            let err = load(&bad.to_string()).expect_err(&format!("{file} {at} 放行多餘欄位"));
+            assert!(
+                err.to_string().contains("unknown field `zz`"),
+                "{file} {at}: {err}"
+            );
+            for name in names.iter().filter(|n| *n != "verified_in_video") {
+                let mut bad = good.clone();
+                bad.pointer_mut(&at)
+                    .unwrap()
+                    .as_object_mut()
+                    .unwrap()
+                    .remove(name);
+                let err = load(&bad.to_string()).expect_err(&format!("{file} {at} 缺 {name}"));
+                let want = format!("missing field `{name}`");
+                assert!(err.to_string().contains(&want), "{file} {at}: {err}");
+            }
+        }
+    }
+}
+
+/// 查表函式的每一格都要和 JSON 相同，抓欄位接錯。
+#[test]
+fn table_lookups_match_json() {
+    let raw: Value = serde_json::from_str(&read("rules/formations.json")).unwrap();
+    let data = Formations::from_json(&read("rules/formations.json")).unwrap();
+    let terrains = [
+        "castle", "pass", "plain", "road", "forest", "mountain", "swamp", "water",
+    ];
+    let types = ["plain", "mountain", "water", "hybrid"];
+    for (terrain, tn) in Terrain::ALL.into_iter().zip(terrains) {
+        for (kind, kn) in TerrainType::ALL.into_iter().zip(types) {
+            let defense = data.terrain_defense.row(terrain).get(kind);
+            assert_eq!(raw["terrain_defense"][tn][kn], defense, "{tn} {kn}");
+            let cost = data.terrain_move_cost.row(terrain).get(kind);
+            assert_eq!(
+                raw["terrain_move_cost"][tn][kn],
+                cost.unwrap_or(99),
+                "{tn} {kn}"
+            );
+        }
+    }
+    let raw: Value = serde_json::from_str(&read("rules/units.json")).unwrap();
+    let units = Units::from_json(&read("rules/units.json")).unwrap();
+    use UnitClass::*;
+    let classes = [
+        (Infantry, "infantry"),
+        (Cavalry, "cavalry"),
+        (Archer, "archer"),
+        (Navy, "navy"),
+    ];
+    for (a, an) in classes {
+        for (d, dn) in classes {
+            assert_eq!(
+                raw["class_matchup_matrix"][an][dn],
+                units.matchup(a, d),
+                "{an} {dn}"
+            );
+        }
+    }
+}
+
+#[test]
+fn move_cost_99_and_above_is_impassable() {
+    for (raw, want) in [("98", Some(98)), ("99", None), ("100", None)] {
+        let to = format!(r#""castle": {{ "plain": {raw},"#);
+        let json = broken("rules/formations.json", r#""castle": { "plain": 1,"#, &to);
+        let data = Formations::from_json(&json).unwrap();
+        assert_eq!(
+            data.terrain_move_cost
+                .row(Terrain::Castle)
+                .get(TerrainType::Plain),
+            want
+        );
+    }
 }
