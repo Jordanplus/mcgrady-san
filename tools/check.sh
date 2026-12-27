@@ -39,6 +39,25 @@ check_godot() {
   echo "匯入無 ERROR（不含 GDScript 語法檢查）"
 }
 
+# 橋接層要先編好，Godot 匯入時才載得到動態庫，所以兩步放在同一串。
+check_bridge() {
+  local log
+  log=$(perl -e 'alarm 60; exec @ARGV' "$godot" --headless --path game --script res://tests/bridge_probe.gd 2>&1) || { echo "$log"; echo "橋接探針失敗或超過 60 秒"; return 1; }
+  if grep -q "ERROR:" <<<"$log" || ! grep -q "BRIDGE_PROBE PASS" <<<"$log"; then echo "$log"; return 1; fi
+  echo "Rust 動態庫已載入，1 條通過"
+}
+check_godot_all() {
+  if command -v cargo >/dev/null; then
+    cargo build --manifest-path "$manifest" -p mcgrady-san-gdext 2>&1 || return 1
+  fi
+  # 全新快取時，Godot 4.6.3 在匯入途中才發現擴充會於收尾崩潰（signal 11）；先登錄，讓它啟動時就載入。
+  if [ ! -f game/.godot/extension_list.cfg ]; then
+    mkdir -p game/.godot && echo "res://mcgrady_san.gdextension" >game/.godot/extension_list.cfg
+  fi
+  check_godot >"$tmp/import" 2>&1 || { cat "$tmp/import"; return 1; }
+  check_bridge || return 1
+}
+
 step "資料驗證" python3 tools/validate_data.py
 step "驗證器反向測試" python3 tools/test_validate_data.py
 step "文件連結" python3 tools/check_links.py
@@ -49,7 +68,7 @@ if command -v cargo >/dev/null; then
 else
   skip "Rust" "這台沒裝 cargo"
 fi
-if [ -n "$godot" ]; then step "Godot 匯入" check_godot; else skip "Godot 匯入" "這台沒裝 Godot"; fi
+if [ -n "$godot" ]; then step "Godot 匯入與橋接探針" check_godot_all; else skip "Godot 匯入與橋接探針" "這台沒裝 Godot"; fi
 
 passed=0; failed=0
 for i in "${!pids[@]}"; do

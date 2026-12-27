@@ -1,0 +1,12 @@
+[package]
+name = "mcgrady-san-gdext"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+godot = { version = "=0.5.6", features = ["api-4-6"] }

@@ -1,6 +1,6 @@
 [workspace]
 resolver = "3"
-members = ["mcgrady-san-core"]
+members = ["mcgrady-san-core", "mcgrady-san-gdext"]
 
 [workspace.package]
 version = "0.1.0"
