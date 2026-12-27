@@ -23,7 +23,7 @@ if [ -f rust/Cargo.toml ]; then
   step "cargo clippy" cargo clippy --manifest-path rust/Cargo.toml --workspace --all-targets -- -D warnings
   step "cargo test" cargo test --manifest-path rust/Cargo.toml --workspace
 else
-  skip "Rust" "rust/Cargo.toml 尚未建立，P1-1 才有"
+  skip "Rust" "rust/Cargo.toml 尚未建立，P1-0 才有"
 fi
 
 # --import 有錯也回 exit 0，所以要看輸出；加時限是因為 Godot 出錯會跳對話框等人按。

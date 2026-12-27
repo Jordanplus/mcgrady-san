@@ -14,13 +14,13 @@ description: mcgrady-san 專案的夜間自主開發：檢查環境後建立或�
    - `已通過` ⇒ 只做該列寫明的核可範圍。
    - 這個狀態**只能由使用者的話改變**，不可以自己改成通過。
 2. **授權**：把使用者這次的原文照抄進佇列檔。沒寫到的一律用預設：
-   - commit 到本機分支 `overnight/<日期>`，**不推送、不併入 main**（repo 是公開的）。使用者寫「可推」才推該分支，寫「推 main」才推 main；任何情況都不 force。
+   - commit 到本機夜間分支（見第 3 步），**不推送、不併入 main**（repo 是公開的）。使用者寫「可推」才推該分支，寫「推 main」才推 main；任何情況都不 force。
    - 不開 Workflow，不花錢（雲端生圖、付費 API），不裝新的系統軟體。
    - 不跑生圖或音樂模型，除非使用者點名。
    - 收工時間 08:00。
 3. **Git**：`git status --short`、`git log -1`、`git ls-remote origin main`。
    - 工作樹有別人未提交的改動 ⇒ 列進佇列檔，**不提交、不還原、不 stash**。今晚要改到同一個檔 ⇒ 該塊改寫進〈早上待裁決〉，做別塊。
-   - 從目前 HEAD 開 `overnight/<日期>`；分支已存在就接續。
+   - Phase 1a 期間固定使用分支 overnight/1a，不另開 overnight/<日期>。開工時列出所有未併入 main 的 overnight/* 分支，寫進〈開工查證〉。若 main 有 overnight/1a 沒有的 commit，先 git merge main；有衝突就 git merge --abort，寫進〈早上待裁決〉並收工，不 rebase、不 force。白天經使用者核可的修改在 main，夜間的修改在 overnight/1a。
 4. **基線**：`tools/check.sh` 必須 exit 0。紅的 ⇒ 第一塊就是修它；記下 SKIP 了哪些。
 5. **電源**：`pmset -g batt` 要是 AC Power，否則寫進〈只告知〉。背景跑 `caffeinate -i -s -t <到收工的秒數>`，會自己結束。
 6. **自動接續**：先 `CronList`，沒有本 skill 的工作才用 `CronCreate` 建一個（`recurring: true`，cron `13,43 * * * *`），prompt 用下面這段，並把 job id 寫進佇列檔：
@@ -31,7 +31,7 @@ description: mcgrady-san 專案的夜間自主開發：檢查環境後建立或�
 
 ## 1. 佇列檔 `production/overnight/queue-<YYYY-MM-DD>.md`
 
-日期用開工那天。同一晚已有檔案就接續，不另開。
+日期用開工那天。同一晚已有檔案就接續，不另開。production/overnight/ 已列入 .gitignore，佇列檔不提交。
 
 ```
 # 夜間佇列 <日期>：<一句話主題>
@@ -57,6 +57,8 @@ description: mcgrady-san 專案的夜間自主開發：檢查環境後建立或�
 3. `PROJECT_PLAN.md` 的 WBS，照編號與相依順序；**目前階段沒過關，不准跳到下一階段**。
 4. 已完成項目的補強：缺的測試、文件與資料互相矛盾之處。
 
+docs/BATTLE_RULES_1A.md 或 data/battle_setups/hulao_mvp.json 不存在時，不得開始戰鬥模擬以後的 1a 任務。
+
 **審核前可做**（計劃仍是「待審」時）：Phase 0 剩餘項目（`P0-6` 生圖除外）、資料驗證與測試、文件一致性。做完就寫晨報停下，**不要為了跑滿整晚而硬找事做**。
 
 **不挑**：要使用者親眼看或親手玩的、設計方向題、會刪資料或改寫歷史的、`PROJECT_PLAN.md` 標為凍結的系統。
@@ -78,6 +80,7 @@ description: mcgrady-san 專案的夜間自主開發：檢查環境後建立或�
 - 遇到要拍板的事：
   - 有建議、做了能退回（程式、設定、文件）⇒ 照建議先做，**獨立一個 commit**，狀態寫「已先照建議做（`sha`）」。
   - 不能退回、會推翻既有 ADR、或會改變遊戲設計方向 ⇒ 只寫題目，去做別塊。
+- **規則缺口**：docs/BATTLE_RULES_1A.md 有寫的照做。沒寫到的，若是葉節點數值（機率、倍率、門檻），可先用暫定值，但必須登記到 data/rules/constants.json 的 provisional_keys，並逐項寫進晨報；若是結構性規則（回合流程、勝負判定、行動種類），只寫題目，該塊停下。provisional_keys 未清空前，不得宣稱 D1 第 2、3 條過關。
 - 同一個錯修了 3 次還沒過 ⇒ 還原該塊，把試過的與錯誤原文寫進紀錄，換下一塊。
 - **不可以**為了變綠而放寬斷言、刪測試、加 skip 或改完成條件。真的該改就寫進待裁決。
 - 被權限擋下的動作不繞路，寫進〈只告知〉。

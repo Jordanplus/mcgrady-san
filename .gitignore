@@ -38,3 +38,6 @@ venv/
 *.mlmodelc/
 *.gguf
 *.safetensors
+
+# Overnight queue files & local-only full plan
+production/overnight/

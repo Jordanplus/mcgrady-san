@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Platform: macOS Apple Silicon](https://img.shields.io/badge/Platform-macOS%20Apple%20Silicon-000000?logo=apple&logoColor=white)](TOOLCHAIN.md)
-[![Engine: Godot 4.7 Metal](https://img.shields.io/badge/Engine-Godot%204.7%20Metal-478CBF?logo=godotengine&logoColor=white)](PROJECT_PLAN.md)
+[![Engine: Godot 4.6.3 Metal](https://img.shields.io/badge/Engine-Godot%204.6.3%20Metal-478CBF?logo=godotengine&logoColor=white)](PROJECT_PLAN.md)
 [![Core: Rust](https://img.shields.io/badge/Core-Rust%20%2B%20gdext-DEA584?logo=rust&logoColor=black)](PROJECT_PLAN.md)
 [![Status: Phase 1a not started](https://img.shields.io/badge/Status-Phase%201a%20not%20started-lightgrey)](STATUS.md)
 
@@ -37,7 +37,7 @@
 
 | 層級 | 技術選型 | 備註 |
 | :--- | :--- | :--- |
-| 遊戲引擎 | **Godot Engine（原生 Metal Forward+ / HDR / MetalFX）** | 開發基準 `4.6.3`（建議升級 **`4.7.x`**） |
+| 遊戲引擎 | **Godot Engine（原生 Metal Forward+ / HDR / MetalFX）** | Phase 1a 用 `4.6.3`；目標 `4.8.x`，1b 開工前實測通過再換 |
 | 核心模擬與 AI | **Rust `mcgrady-san-core` + `godot-rust` (`gdext` v0.5.4+)** | `aarch64-apple-darwin`、Rayon 多執行緒 |
 | NPU 加速 | **Core ML（ANE）**（透過 `EvaluatorTrait`） | 輕量盤面評估網路 + 選配本地對話模型 |
 | 3D 資產管線 | **Blender LTS（glTF 2.0 `.glb`）** | `5.2.2 LTS` |
@@ -54,7 +54,7 @@
 mcgrady-san/
 ├── README.md                        # 專案總覽與開源宣言（本檔）
 ├── LICENSE                          # MIT License
-├── PROJECT_PLAN.md                  # 完整詳細開發規劃書 v2.2（架構/演算法/WBS）
+├── PROJECT_PLAN.md                  # 完整詳細開發規劃書 v2.3（架構/演算法/WBS）
 ├── STATUS.md                        # 活體專案狀態追蹤、Checklist 與 ADR（SSOT）
 ├── TOOLCHAIN.md                     # Apple Silicon 工具鏈與本機操作規範
 ├── AGENTS.md                        # AI 與人類協作開發守則
@@ -82,11 +82,11 @@ mcgrady-san/
 │   ├── scenarios/                   # 11 劇本初始設定（含 184 黃巾之亂範本）
 │   ├── battle_maps/                 # Pointy-Top 六邊形戰場地圖（含洛陽・虎牢關 MVP）
 │   └── events/                      # 歷史事件觸發器與效果定義
-├── rust/                            # Rust 核心模擬與 GDExtension 橋接（ADR-003 Rev.2）
+├── rust/                            # Rust 核心模擬與 GDExtension 橋接（規劃中，尚未建立）
 │   ├── mcgrady-san-core/            # 純 Rust crate（確定性模擬 / Rayon AI / serde / cargo test）
 │   │   └── src/                     # grid / battle / strategic / duel / dynasty / ai / replay / events / data
 │   └── mcgrady-san-gdext/           # godot-rust (gdext v0.5.4+) 薄型橋接層
-├── game/                            # Godot 4.7 表現層專案根目錄（嚴禁放置核心模擬邏輯）
+├── game/                            # Godot 表現層專案根目錄（目前只有 project.godot，其餘規劃中）
 │   ├── project.godot                # macOS Metal Forward+ / HiDPI 設定
 │   ├── scenes/                      # Godot 視覺場景層（main_menu/world_map/battle/duel/ui）
 │   ├── shaders/                     # 四季地形混色、水體與柔和六邊形投影 Shader
@@ -104,7 +104,7 @@ mcgrady-san/
 
 ## 快速開始
 
-> 目前專案位於 **Phase 0 收尾階段**（規劃與資料驗證已就緒 `5/6`，計劃已核可，下一步為 Phase 1a：`rust/mcgrady-san-core`）。
+> 目前即將開始 **Phase 1a**（規劃與資料驗證已就緒，Phase 0 只剩美術定妝測試；下一步是 Rust 工作區與橋接探針）。
 
 ```bash
 # 1. 驗證所有 JSON 資料、外鍵參照與 47 城雙向連通圖

@@ -1,6 +1,6 @@
 # 音訊、動態四季交響配樂與語音管線（AUDIO_PIPELINE.md）
 
-本文件定義《三國志5 威力加強版》寫實 Mac 重製版之**音效（SFX / Foley）、動態多層適應式配樂（Adaptive Orchestral BGM）與選配本地神經語音**技術規格與資產製作管線。所有音訊資源嚴格遵守版權紅線，並針對 Apple Silicon（M4 / 24 GB Unified Memory）與 Godot 4.7.x（Metal Forward+ / AudioServer）進行低延遲調校。
+本文件定義《三國志5 威力加強版》寫實 Mac 重製版之**音效（SFX / Foley）、動態多層適應式配樂（Adaptive Orchestral BGM）與選配本地神經語音**技術規格與資產製作管線。所有音訊資源嚴格遵守版權紅線，並針對 Apple Silicon（M4 / 24 GB Unified Memory）與 Godot（Metal Forward+ / AudioServer）進行低延遲調校。
 
 ---
 

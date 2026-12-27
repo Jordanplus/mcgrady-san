@@ -1,7 +1,7 @@
 # mcgrady-san（《三國志5 威力加強版》寫實畫面 Mac 版）— 完整開發規劃書（PROJECT_PLAN）
 
-> **版本**：v2.2（使用者已核可 Phase 0 與 Phase 1a；見 STATUS.md〈計劃審核〉）
-> **更新日期**：2026-12-27
+> **版本**：v2.3（使用者已核可 Phase 0 與 Phase 1a，並於 2026-12-28 採納改進計劃；見 STATUS.md〈計劃審核〉）
+> **更新日期**：2026-12-28
 > **關聯文件**：[STATUS.md](STATUS.md) | [docs/DATA_SCHEMA.md](docs/DATA_SCHEMA.md) | [docs/UI_WIREFRAMES.md](docs/UI_WIREFRAMES.md) | [docs/ART_PIPELINE.md](docs/ART_PIPELINE.md) | [docs/AUDIO_PIPELINE.md](docs/AUDIO_PIPELINE.md) | [docs/UNITS_AND_ELITES.md](docs/UNITS_AND_ELITES.md) | [docs/HAREM_DYNASTY_SYSTEM.md](docs/HAREM_DYNASTY_SYSTEM.md) | [docs/AI_ARCHITECTURE.md](docs/AI_ARCHITECTURE.md) | [docs/ENHANCED_SYSTEMS.md](docs/ENHANCED_SYSTEMS.md)
 
 ---
@@ -48,7 +48,7 @@ flowchart TB
         C7["mcgrady-san-gdext（godot-rust v0.5.4+）<br/>薄型 GDExtension C-ABI 橋接層"]
     end
 
-    subgraph PresentationLayer["3. 表現層（game/ — Godot 4.7 Metal Forward+ / HDR / MetalFX）"]
+    subgraph PresentationLayer["3. 表現層（game/ — Godot Metal Forward+ / HDR / MetalFX）"]
         P1["MainMenu & ScenarioSelect"]
         P2["WorldMap3D<br/>DEM 山河沙盤 / 四季 Shader / 47 城模型"]
         P3["Battlefield3D<br/>PBR / HDR / MetalFX / GPU Compute + MultiMesh VAT"]
@@ -74,7 +74,7 @@ flowchart TB
 | 運算單元 | 承載技術棧 | 負責任務 | 24GB 統一記憶體守則 |
 | :--- | :--- | :--- | :--- |
 | **M4 CPU（10 核）** | **Rust `mcgrady-san-core` + Rayon** | 六邊形尋路、全部確定性規則、影響力圖、Combo 排程、1/2-ply 與 MCTS 搜尋樹、Headless AI 壓測 | 核心結構緊湊，零 GC 停頓 |
-| **M4 GPU（Metal）** | **Godot 4.7 Forward+ HDR + MetalFX + Compute Shaders** | 寫實 PBR 地貌、體積煙霧與火海、**GPU Compute 驅動千兵 `MultiMesh` + VAT 動畫**、**MetalFX 70–75% 內部解析度升頻 4K 60FPS** | 壓縮貼圖與 LOD 分級，禁止無上限 4K 來源貼圖進場景 |
+| **M4 GPU（Metal）** | **Godot Forward+ HDR + MetalFX + Compute Shaders** | 寫實 PBR 地貌、體積煙霧與火海、**GPU Compute 驅動千兵 `MultiMesh` + VAT 動畫**、**MetalFX 70–75% 內部解析度升頻 4K 60FPS** | 壓縮貼圖與 LOD 分級，禁止無上限 4K 來源貼圖進場景 |
 | **M4 NPU（38 TOPS ANE）** | **Core ML `.mlpackage`**（經 `ort` EP 或 Swift 靜態庫） | ① **輕量盤面評估網路**（5–15MB，`<1–2ms` 推論大局勝率與候選走法）；② **選配 1B–3B 本地對話模型**（軍師即時建言／椒房殿動態宮宴對話） | 評估網路常駐 `<20MB`；選配對話模型僅於大廳/內廷按需載入，**進 3D 戰場前自動卸載** |
 
 ### 設計原則
@@ -113,7 +113,7 @@ flowchart TB
 * **方向性傷害公式（概念骨架）**：
   $$\text{BaseAtk} = \left(\text{Troops}^{0.55} \times \left(0.6 + \frac{\text{Lea} + \text{War}}{200}\right) \times \left(0.5 + \frac{\text{Training} + \text{Morale}}{400}\right)\right)$$
   $$\text{Damage} = \text{BaseAtk} \times \frac{\text{FormationAtk}}{\text{max}(1, \text{FormationDef} + \text{TerrainDef}) \times \text{LeadDef}} \times \text{UnitMatchupMult} \times \text{DirMult} \times \text{JointMult} \times \text{SkillMult} \times \text{Rand}(0.92, 1.08)$$
-  * `LeadDef`：`0.75 + 守方統帥 / 200`（統帥 100 為 `1.25`、50 為 `1.0`）。係數是起點，由 `P1-3` 校準。
+  * `LeadDef`：`0.75 + 守方統帥 / 200`（統帥 100 為 `1.25`、50 為 `1.0`）。係數是起點，由 `P1-3c` 校準。
   * `UnitMatchupMult`：依 `data/rules/units.json` 的 4 基礎兵科相剋矩陣（`0.85× ~ 1.20×`），精銳兵種另套用地域特性與屬性修正（詳見 [docs/UNITS_AND_ELITES.md](docs/UNITS_AND_ELITES.md)）。
   * `DirMult`（6 方向 4 級分層）：正面（差 0 格）`1.0`、前側翼（差 1 格）`1.15`、後側翼（差 2 格）`1.25`、背面（差 3 格）`1.4`。
   * `JointMult`：鶴翼陣可集結相鄰 **6 格** 友軍發動「一齊攻擊」（每增加 1 支協力部隊遞增倍率）。
@@ -190,7 +190,7 @@ stateDiagram-v2
 
 ## 六、 Phase 0 ~ Phase 5 細部工作分解結構（WBS）
 
-### Phase 0：專案骨架與資料規格定案（當前階段）
+### Phase 0：專案骨架與資料規格定案
 | 任務 ID | 任務名稱 | 主要交付物 | 驗收標準（DoD） |
 | :--- | :--- | :--- | :--- |
 | `P0-1` | 建立專案目錄骨架與治理文件 | `README.md`, `PROJECT_PLAN.md`, `STATUS.md`, `TOOLCHAIN.md`, `AGENTS.md`, `.gitignore`, `docs/*` | 文件齊全且互相連結有效 |
@@ -198,27 +198,48 @@ stateDiagram-v2
 | `P0-3` | 建立核心規則與 47 城真資料 | `data/rules/*.json`（含 `units.json`, `ai_personalities.json`）, `data/world/cities.json` | 12 陣型、4+12 兵種、32+4 特技、官爵表、8 組君主人格、47 城雙向連通無孤島 |
 | `P0-4` | 建立代表性測試範本資料 | `sample_officers.json`, `sample_consorts.json`, `historical_princesses.json`, `sample_treasures.json`, `01_yellow_turbans.json`, `hulao_luoyang_mvp.json`, `sample_events.json` | 所有 ID 外鍵參照一致（含 24 名媛 + 22 諸侯公主） |
 | `P0-5` | 初始化 Godot 4.6.3 專案與工具 | `game/project.godot`, `tools/validate_data.py`, `tools/sync_art_from_imagegen.py` | `tools/check.sh` 通過（資料驗證、反向測試、Godot 匯入無 ERROR） |
-| `P0-6` | 首批 Image-gen 寫實風格定妝測試 | 劉/關/張/曹/諸葛/呂布 風格 probe 與同步驗證 | 確認 `flux3-klein` 漢末寫實厚塗 Prompt 基準（ADR-014；計劃已核可，可以跑） |
+| `P0-6` | 首批 Image-gen 寫實風格定妝測試 | 劉/關/張/曹/諸葛/呂布 風格 probe 與同步驗證 | 確認 `flux3-klein` 漢末寫實厚塗 Prompt 基準（ADR-014；與 1a 並行、不擋 1a，使用者點名才跑） |
 
 ### Phase 1（MVP）：六邊形戰場原型（ADR-013：拆成 1a／1b）
 
 **先證明規則好玩，再投入 3D。1a 沒過關不開始 1b。**
 
 #### Phase 1a：規則核心可玩（陽春 2D，不做美術）
+
+> 任務表於 2026-12-28 重排（使用者同意，Q2）。`G` 編號是規則缺口，原文與預設值在 [改進計劃存檔](docs/reviews/2026-12-27_improvement_plan.json)；裁決以 [STATUS.md](STATUS.md) 為準。各任務的完整驗收見存檔的 `wbs_changes` 與對應行動（`P1-8c` 對 A10、A11，`P1-3c` 對 A13）。
+
 | 任務 ID | 任務名稱 | 主要交付物 | 驗收標準（DoD） |
 | :--- | :--- | :--- | :--- |
-| `P1-1` | Rust 工作區與 `serde` 資料載入器 | `rust/mcgrady-san-core/src/data/` | 無頭讀取 `data/` 全數 JSON 並通過 `cargo test` |
-| `P1-2` | Rust Pointy-Top 六邊形與 A\* 尋路 | `rust/mcgrady-san-core/src/grid/` | 12 陣型跨地形耗時與 6 方向計算 `cargo test` 全過 |
-| `P1-3` | Rust 戰鬥模擬器、傷害校準與 `gdext` 橋接 | `mcgrady-san-core/src/battle/`, `mcgrady-san-gdext/` | 無頭跑完「虎牢關」攻防戰並掛載進 Godot；**§3.2 傷害公式重新校準：正面約 10 擊擊潰同等兵力**（D2；現行係數約 91 擊）；統帥高低有感但不壓過陣型與方向；**12 陣型與官爵數值換成本專案自訂值**（D3），並移除 `ranks.json` 的 `verified_in_video` |
-| `P1-4` | 天候、風向與 6 向火勢順風蔓延 | `weather.rs`, `fire.rs` | 晴天順風擴散、雨天自動滅火與禁火驗證通過 |
-| `P1-8a` | 簡化戰術 AI 與勝負結算 | `rust/mcgrady-san-core/src/ai/` | 會移動、選目標、換陣、搶糧庫；雙方 AI 能無頭打完 30 日 |
-| `P1-10` | 2D 除錯棋盤 | `game/scenes/debug_board/` | 用 Godot 2D 做（D4），色塊六邊形即可；能選部隊、移動、選朝向、攻擊、結束回合 |
+| `P1-0` | 橋接探針 | `rust/` 工作區、最小的 `mcgrady-san-gdext`（`godot = "=0.5.6"`、`api-4-6`） | Godot 4.6.3 不開視窗呼叫 Rust 函式並 assert；`tools/check.sh` 在 Godot 匯入前先 `cargo build`，並多一行橋接探針 PASS，改掉回傳值會變 FAIL。失敗時把 gdext 移出 workspace，不擋 `P1-3a`；期限是 `P1-10a` 動工前 |
+| `P1-1` | `serde` 資料載入器 | `rust/mcgrady-san-core/src/data/` | 1a 用得到的檔案有強型別（`constants.json` 的 `battle` 區段、陣型、基礎兵科與相剋矩陣、官爵、戰場圖、武將；編制檔的型別由行動 A6 補上，不擋本項勾選），以 Rust 型別為準：`deny_unknown_fields`、代碼用 enum、武將的字可為空、載入函式吃字串；其餘檔案只驗證是合法 JSON。提交 repo 根目錄的 `rust-toolchain.toml`、`rust/clippy.toml`、`rust/Cargo.lock` |
+| `P1-2` | Pointy-Top 六邊形與 A\* 尋路 | `rust/mcgrady-san-core/src/grid/` | 12 陣型跨地形耗時與 6 方向計算全過；成本 99 以上不可通行；每日可達格照 G4；可帶入天候係數、不可進入、可穿越不可停留、進入後當日停止的格子；同分路徑的選擇是決定性的；虎牢關平地型陣型到主城最低成本 25、封住三個關隘格後 38，與 Python 驗證器相同 |
+| `P1-10a` | 2D 棋盤第一段：看與移動 | `game/scenes/debug_board/` | 用 Godot 2D 做（D4）；經橋接取得盤面快照，畫出虎牢關與部隊，能選一隊並依可達格移動；附不開視窗的驗證腳本 |
+| `P1-3a` | 戰鬥模擬器 | `rust/mcgrady-san-core/src/battle/` | 實作 `docs/BATTLE_RULES_1A.md`，用腳本化指令不開畫面跑完虎牢關；第一個戰鬥 commit 就附兩個獨立行程的決定性測試；G30 參考對局寫成單元測試，先以起始係數通過 |
+| `P1-3b` | 正式橋接 | `rust/mcgrady-san-gdext/` | 照 G38 的六個入口，指令型別可序列化 |
+| `P1-10b` | 2D 棋盤第二段：雙方都由人操作 | `game/scenes/debug_board/` | 能近戰、弓矢、換陣、齊攻、選朝向、結束回合；顯示日數、天候、風向、雙方糧與每隊狀態；滑過格子顯示地形防禦與移動成本；攻擊前顯示預期傷害區間與方向等級；附陣型對地形速查表 |
+| `P1-8c` | 無頭對戰器與 1a 過關報告 | `rust/mcgrady-san-arena/` | 同參數在兩個獨立行程的輸出逐位元相同；報告含勝率與 95% 區間、天數完整分布、結束原因、行為計數；`tools/check.sh` 含 20 場冒煙測試；先做骨架與節奏探針 |
+| `P1-8a` | 簡化戰術 AI 與勝負結算 | `rust/mcgrady-san-core/src/ai/` | 會移動、選目標、換陣、搶糧庫；雙方 AI 能無頭打完 30 日；對全軍待機的守方勝率至少 95%（G36）；行為計數整批為 0 視為沒測到；回報三個腳本化剝削者對基準 AI 的勝率 |
+| `P1-10c` | 2D 棋盤第三段：對 AI | `game/scenes/debug_board/` | 可選攻方或守方，有勝負畫面，可指定亂數種子重開；不開視窗經橋接跑完固定種子的一場，終局雜湊與純 Rust 相同並納入 `tools/check.sh`；手感與可讀性由使用者白天驗 |
+| `P1-4` | 天候、風向與 6 向火勢順風蔓延 | `weather.rs`, `fire.rs` | 晴天順風擴散、雨天自動滅火與禁火；數值全取自資料（G23–G29），火計是唯一起火來源（G24）；棋盤顯示火格並可下火計；用對戰器比較有火勢與沒有火勢各 200 場 |
+| `P1-3c` | 校準與換值 | `data/rules/`、換損矩陣報告 | **正面約 10 擊擊潰同等兵力**（D2），以 G30 參考對局測試（未加整體係數時約 89 擊，整體係數起始值 8.9 時約 10 擊，G32）；統帥權重照 G33；換損矩陣照 G34；**12 陣型、地形防禦矩陣與官爵換成自訂值**（D3、G35）並移除 `ranks.json` 的 `verified_in_video`；官爵表修正強弓與四平；地圖檢查照 G39 |
+
+**執行順序**（夜間挑工作以此為準，不照編號）：`P1-0` → `P1-1` → `P1-2` → 行動 A5 → A6 → A12 → A9 第 1 項 → `P1-10a` → `P1-3a` → `P1-3b` → `P1-10b` → `P1-8c` → `P1-8a` → `P1-10c` → 第一次基準量測 → `P1-4` → `P1-3c` → 驗收量測與使用者親自玩。行動的做法在存檔的 `actions`。
+
+**`P1-3a` 動工前必須存在**：`docs/BATTLE_RULES_1A.md`（行動 A5）與 `data/battle_setups/hulao_mvp.json`（行動 A6）。**第一次基準量測前必須生效**：量測協定（A25）與夜間受保護路徑（A26）。
 
 **1a 過關條件（使用者 2026-12-27 核可，D1）**
 1. 使用者親自玩完一場虎牢關，並認為值得繼續做。
 2. AI 對打至少 200 場（固定 seed 範圍）：攻方勝率 35–65%，中位天數 10–25 日。
 3. 沒有必勝陣型：任一陣型全隊統一使用時，勝率不超過 65%。
 4. 同 seed、同指令重跑，最終狀態雜湊完全一致。
+
+**1a 規則範圍（G31）**：細節寫在 `docs/BATTLE_RULES_1A.md`（由行動 A5 建立）。
+
+| 納入 | 不納入 |
+| :--- | :--- |
+| 12 陣型與換陣、基礎兵科相剋（編制只用步、騎、弓）、近戰、弓矢、齊攻、傷兵、士氣、糧與糧庫、天候與風向、火計與火勢 | 其餘特技與被動（`SkillMult` 固定 1.0）、12 精銳兵種特性、單挑、援軍、迷霧、四季修正、城防絕招、寶物、突擊、退卻、計略 |
+
+**時間箱與未審上限（Q3）**：對戰器第一次跑出完整報告後，最多 10 個夜間場次或 3 個日曆週，先到為準。到期未過關就依序處理：先把量測範圍縮到陸上陣型並關掉火計；再回頭看 D2 的節奏；仍不行就由使用者三選一（調門檻、改規則、停）。每一步都只能由使用者啟動。另外，累積兩晚未併入 `main` 時，第三晚只做測試與修補，不開新任務（夜間挑工作前先檢查這一條）；使用者每天早上只看四樣：晨報、新增的測試名稱、門檻數字、core 對外介面的變動。這些數字沒有工期基準，跑完三晚後校正一次。
 
 #### Phase 1b：寫實 3D 表現
 | 任務 ID | 任務名稱 | 主要交付物 | 驗收標準（DoD） |
@@ -229,7 +250,17 @@ stateDiagram-v2
 | `P1-8b` | 完整戰術 AI（影響力圖/`EvaluatorTrait`）與結算畫面 | `rust/mcgrady-san-core/src/ai/` | 支援 `Danger/Flank/FireWind/Objective` 與完整 30 日攻防 |
 | `P1-9` | 確定性戰役重播（`.msanreplay`）與 Action Cam | `rust/mcgrady-san-core/src/replay/`, `action_cam.gd` | 支援指令日誌存讀重播（可驗證零漂移）與可切換特寫鏡頭 |
 
-> **凍結到 1a 過關**：內廷後宮（`P3-7`～`P3-9`）、NPU／Core ML（`P5-4` 的選配部分）、語音（`P5-2` 的語音部分）、iCloud 同步（`P5-6` 的一部分）。規格保留，但不投入實作或擴寫。
+> **凍結到 1b 結束（第一個可匯出的 `.app`，Q8）**：內廷後宮（`P3-7`～`P3-9`）、NPU／Core ML（`P5-4` 的選配部分）、語音（`P5-2` 的語音部分）、iCloud 同步（`P5-6` 的一部分）。規格保留，但不投入實作或擴寫。
+
+**1a 過關時的計劃重審**：1b 的過關條件、交付階梯、砍項順序與 Phase 2 以後的任務重排，在那次重審定稿後才寫進本文件。下列裁決已定（使用者 2026-12-28），到期才執行：
+
+| 裁決 | 內容 | 何時執行 |
+| :--- | :--- | :--- |
+| Q4 Godot 版本 | 目標 `4.8.x`；整個 1a 留在 `4.6.3`；等 4.8.1 發布且實測通過再換 | 最晚 1b 開工前 |
+| Q6 對外定位 | 改成「受 1990 年代經典三國戰棋啟發的原創作品」，另取遊戲名，遊戲內標題與 13 份 schema 的 `title`、`$id` 一併替換；玩法與五大支柱不動 | 1b 介面動工前 |
+| Q7 先做給誰 | 先做給自己玩；承諾只到「單場 3D 戰役的 `.app`」，每到一級再決定要不要往下；README 的特色清單與招募語改寫成願景 | 1a 過關重審 |
+| Q9 資產存放 | 另開資產 repo（可先私有），授權另立聲明；主 repo 只放程式、資料與同步腳本。在那之前，生成的圖檔留在本機、不 commit | 第一批正式立繪前（`P1-7`） |
+| Q10 後宮資格年齡 | 內廷相關資格年齡一律 18 歲以上，修訂納入條件的表述，並由驗證器檢查；預設開關不動 | 後宮解凍或任何名媛立繪生成之前 |
 
 ### Phase 2：47 城寫實大地圖與戰略循環
 | 任務 ID | 任務名稱 | 主要交付物 | 驗收標準（DoD） |

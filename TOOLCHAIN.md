@@ -9,7 +9,7 @@
 | 項目 | 實測規格 / 版本 | 路徑 |
 | :--- | :--- | :--- |
 | 硬體 | **Apple M5（10 核 CPU：4P＋6E／10 核 GPU）／32 GB** | macOS 27.2；內建螢幕 3024×1964 |
-| 遊戲引擎 | **Godot Engine**（規劃目標 `4.7.x`） | M5 已裝 `4.6.3.stable`（`~/Applications/Godot.app`） |
+| 遊戲引擎 | **Godot Engine**（1a 用 `4.6.3`；目標 `4.8.x`，ADR-001 Rev.3） | M5 已裝 `4.6.3.stable`（`~/Applications/Godot.app`） |
 | 核心引擎語言 | **Rust**（`mcgrady-san-core` + `godot-rust` `gdext` v0.5.4+） | M5 已裝 `1.101.0`（rustup，`~/.cargo/bin`） |
 | NPU 推論橋接 | **Core ML**（`.mlpackage` via `ort` EP 或 Swift 靜態庫） | M4 38 TOPS Neural Engine（Phase 4–5 導入） |
 | 3D 建模 | **Blender LTS**（glTF 2.0 `.glb`） | **M5 待安裝**（M4 原為 `5.2.2 LTS`） |
