@@ -26,8 +26,8 @@ skip() { skipped=$((skipped + 1)); skips+="SKIP  $1（$2）"$'\n'; }
 
 cargo_test() {
   local log
-  log=$(cargo test --manifest-path "$manifest" --workspace 2>&1) || { echo "$log"; return 1; }
-  awk '/^test result:/ { n += $4 } END { print n + 0 " 條通過" }' <<<"$log"
+  log=$(cargo test --manifest-path "$manifest" --workspace --no-fail-fast 2>&1) || { echo "$log"; return 1; }
+  awk '/^test result:/ { n += $4 } END { print n + 0 " 條通過"; exit n == 0 }' <<<"$log" || { echo "$log"; echo "沒有跑到任何測試"; return 1; }
 }
 
 # --import 有錯也回 exit 0，所以要看輸出；加時限是因為 Godot 出錯會跳對話框等人按。
