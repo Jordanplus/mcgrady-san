@@ -10,7 +10,8 @@ pub struct MoveQuery<'a> {
     pub map: &'a BattleMap,
     pub costs: &'a TerrainTable<MoveCostRow>,
     pub terrain_type: TerrainType,
-    /// 天候移動係數的百分比，100 是 1.0 倍。用整數是為了讓向上取整不受浮點誤差影響。
+    /// 天候移動係數的百分比，100 是 1.0 倍，範圍 1 到 1000。
+    /// 用整數是為了讓向上取整不受浮點誤差影響。
     pub weather_percent: u32,
     /// 不可進入的格子（敵軍）。
     pub blocked: &'a BTreeSet<Cell>,
@@ -41,14 +42,23 @@ impl<'a> MoveQuery<'a> {
     }
 
     fn terrain_cost(&self, terrain: Terrain) -> Option<u32> {
+        // 係數 0 會讓成本變 0，同分規則就不成立；太大會溢位。
+        assert!(
+            (1..=1000).contains(&self.weather_percent),
+            "weather_percent 超出 1..=1000：{}",
+            self.weather_percent
+        );
         let base = self.costs.row(terrain).get(self.terrain_type)?;
         Some((base * self.weather_percent).div_ceil(100))
     }
 
-    /// 進入一格的成本；超出地圖、不可通行或被擋住是 `None`。
+    /// 進入一格的成本；超出地圖、不可通行或進不去是 `None`。
+    ///
+    /// 必須停下、卻站著友軍不能停留的格子，等於進不去。
     pub fn enter_cost(&self, c: Cell) -> Option<u32> {
         let cost = self.terrain_cost(self.map.terrain(c)?)?;
-        (!self.blocked.contains(&c)).then_some(cost)
+        let trapped = self.stop.contains(&c) && self.pass_only.contains(&c);
+        (!self.blocked.contains(&c) && !trapped).then_some(cost)
     }
 
     fn neighbors(&self, c: Cell) -> impl Iterator<Item = (Cell, u32)> + '_ {
@@ -117,8 +127,8 @@ impl Frontier {
 
 /// 任一起點到 `goal` 的最低總成本路徑（A\*）；走不到，或終點不能停留時是 `None`。
 ///
-/// 這是跨多日的行軍成本，不看每日點數，所以 `stop` 只影響要花幾天、不影響這裡的成本；
-/// 當日能走到哪裡用 [`reachable`]。
+/// 這是跨多日的行軍成本，不看每日點數：控制區讓行軍多花幾天，但不增加成本；
+/// 友軍連成一長串、一天穿不過去時，也仍會回傳路徑。當日能走到哪裡用 [`reachable`]。
 pub fn find_path(q: &MoveQuery, starts: &[Cell], goal: Cell) -> Option<Path> {
     let goal_index = q.map.index(goal)?;
     if q.pass_only.contains(&goal) && !starts.contains(&goal) {

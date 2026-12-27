@@ -5,21 +5,24 @@ cd "$(dirname "$0")/.." || exit 1
 export PATH="$PATH:$HOME/.cargo/bin"
 manifest=rust/Cargo.toml
 tmp=$(mktemp -d) || exit 1
-trap 'rm -rf "$tmp"' EXIT
-names=(); pids=(); skipped=0
+names=(); pids=(); skipped=0; skips=""
+set -m  # 每一步各自一個程序群組，中斷時才停得乾淨
+cleanup() { for p in "${pids[@]}"; do kill -- "-$p" 2>/dev/null; done; rm -rf "$tmp"; }
+trap cleanup EXIT
+trap 'exit 130' INT TERM
 
 godot=""
 for g in "$HOME/Applications/Godot.app" /Applications/Godot.app; do
   [ -x "$g/Contents/MacOS/Godot" ] && godot="$g/Contents/MacOS/Godot" && break
 done
 echo "rustc：$(rustc --version 2>/dev/null || echo 沒裝)"
-echo "Godot：$([ -n "$godot" ] && "$godot" --version 2>/dev/null || echo 沒裝)"
+echo "Godot：$([ -n "$godot" ] && perl -e 'alarm 20; exec @ARGV' "$godot" --headless --version 2>/dev/null || echo 沒裝)"
 
 # 每一步的最後一行輸出會印在結果列，有測試的步驟要在那裡寫出條數。
 step() {
   local i=${#names[@]}
   names+=("$1"); shift
-  "$@" >"$tmp/$i" 2>&1 &
+  "$@" >"$tmp/$i" 2>&1 </dev/null &
   pids+=($!)
 }
 skip() { skipped=$((skipped + 1)); skips+="SKIP  $1（$2）"$'\n'; }
@@ -47,9 +50,7 @@ check_bridge() {
   echo "Rust 動態庫已載入，1 條通過"
 }
 check_godot_all() {
-  if command -v cargo >/dev/null; then
-    cargo build --manifest-path "$manifest" -p mcgrady-san-gdext 2>&1 || return 1
-  fi
+  cargo build --manifest-path "$manifest" -p mcgrady-san-gdext 2>&1 || return 1
   # 全新快取時，Godot 4.6.3 在匯入途中才發現擴充會於收尾崩潰（signal 11）；先登錄，讓它啟動時就載入。
   if [ ! -f game/.godot/extension_list.cfg ]; then
     mkdir -p game/.godot && echo "res://mcgrady_san.gdextension" >game/.godot/extension_list.cfg
@@ -68,7 +69,11 @@ if command -v cargo >/dev/null; then
 else
   skip "Rust" "這台沒裝 cargo"
 fi
-if [ -n "$godot" ]; then step "Godot 匯入與橋接探針" check_godot_all; else skip "Godot 匯入與橋接探針" "這台沒裝 Godot"; fi
+if [ -n "$godot" ] && command -v cargo >/dev/null; then
+  step "Godot 匯入與橋接探針" check_godot_all
+else
+  skip "Godot 匯入與橋接探針" "需要 Godot 與 cargo"
+fi
 
 passed=0; failed=0
 for i in "${!pids[@]}"; do

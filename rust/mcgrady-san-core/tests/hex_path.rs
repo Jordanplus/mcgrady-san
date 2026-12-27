@@ -348,6 +348,16 @@ fn enemies_block_and_control_zone_stops() {
         ),
         [0, 1]
     );
+    let q = MoveQuery {
+        stop: &zone,
+        pass_only: &zone,
+        ..base
+    };
+    assert_eq!(find_path(&q, &[Cell::new(0, 0)], Cell::new(5, 0)), None);
+    // 自己也被算進友軍時，起點仍可停留、可離開
+    assert_eq!(xs(&q, 2), [0, 1, 2, 3, 4, 5]);
+    let here = Cell::new(2, 0);
+    assert_eq!(find_path(&q, &[here], here).unwrap().cost, 0);
     // 跨日行軍的總成本不受控制區影響
     let goal = Cell::new(5, 0);
     assert_eq!(
@@ -386,6 +396,29 @@ fn ties_are_broken_the_same_way() {
     );
     let xy: Vec<_> = single.cells.iter().map(|c| (c.x, c.y)).collect();
     assert_eq!(xy, TIE_PATH);
+}
+
+/// 展開順序不會剛好給出最小編號的地圖：平手時不更新前一格就會走 (3,1)。
+#[test]
+fn ties_prefer_the_smallest_previous_cell() {
+    let data = formations();
+    let map = map(&["=CT.C", "^~P=.", "=SC~="]);
+    let q = MoveQuery::new(&map, &data.terrain_move_cost, TerrainType::Hybrid);
+    let path = find_path(&q, &[Cell::new(4, 0)], Cell::new(0, 1)).unwrap();
+    let xy: Vec<_> = path.cells.iter().map(|c| (c.x, c.y)).collect();
+    assert_eq!(xy, [(4, 0), (3, 0), (2, 0), (1, 0), (0, 1)]);
+}
+
+#[test]
+#[should_panic(expected = "weather_percent")]
+fn zero_weather_multiplier_is_rejected() {
+    let data = formations();
+    let map = map(&["=="]);
+    let q = MoveQuery {
+        weather_percent: 0,
+        ..MoveQuery::new(&map, &data.terrain_move_cost, TerrainType::Plain)
+    };
+    reachable(&q, Cell::new(0, 0), 5);
 }
 
 /// 由 Python 依同一條規則另外算出。
