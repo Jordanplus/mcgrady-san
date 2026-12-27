@@ -131,11 +131,11 @@ flowchart TB
   * 係數是起點，由 `P1-3c` 校準。`Rand` 在 `damage.random_permille_min` 到 `damage.random_permille_max` 之間抽整數千分比。
   * `UnitMatchupMult`：依 `data/rules/units.json` 的 4 基礎兵科相剋矩陣，精銳兵種另套用地域特性與屬性修正（詳見 [docs/UNITS_AND_ELITES.md](docs/UNITS_AND_ELITES.md)）。
   * `DirMult`（6 方向 4 級分層）：依相差 0、1、2、3 格取 `direction_damage_multiplier` 的 `front`、`front_flank`、`rear_flank`、`rear`。
-  * `JointMult`：鶴翼陣可集結相鄰 **6 格** 友軍發動「一齊攻擊」，為 `1 + joint_attack.bonus_per_helper × 協力隊數`。
+  * `JointMult`：鶴翼陣發動「一齊攻擊」，與目標相鄰、當日尚未行動的友軍可加入，為 `1 + joint_attack.bonus_per_helper × 協力隊數`。
   * **傷兵轉化**：損失的 `wounded.base_percent` 轉入 `wounded`，箕形、鉤行再加陣型的 `wounded_ratio_bonus`（可用治療/仙術/籠城恢復）。
 * **天候、風向與火勢蔓延**：
   * 每個日末依 `weather` 區段抽隔日天候（`sunny` 晴 / `cloudy` 陰 / `rain` 雨 / `storm` 豪雨）與 **6 向風向**（`E/NE/NW/W/SW/SE`，代碼是風吹去的方向）。
-  * `rain`/`storm` 自動撲滅火格並禁止火計與火箭；晴/陰天火勢每個日末依 `fire` 區段的機率向**順風相鄰格**蔓延，並對格上部隊造成燒傷（藤甲部隊傷害加倍；水神水上免疫）。
+  * `rain`/`storm` 自動撲滅火格並禁止火計與火箭；晴/陰天火勢每個日末依 `fire` 區段的機率向**順風相鄰格**蔓延（左右兩側機率較低）；部隊在自己那一方的回合結束時仍在火格上就燒傷（藤甲部隊傷害加倍；水神水上免疫）。
 * **戰場勝負判定**（日數上限 `max_days`）：
   * 任一方的總大將部隊被擊破或潰散，該方立即戰敗；一方全軍被擊破，也是該方戰敗。
   * 攻方勝：佔領主城（踏上後到守方回合結束時仍站在上面）。
@@ -241,7 +241,7 @@ stateDiagram-v2
 
 **執行順序**（夜間挑工作以此為準，不照編號）：`P1-0` → `P1-1` → `P1-2` → 行動 A5 → A6 → A12 → A9 第 1 項 → `P1-10a` → `P1-3a` → `P1-3b` → `P1-10b` → `P1-8c` → `P1-8a` → `P1-10c` → 第一次基準量測 → `P1-4` → `P1-3c` → 驗收量測與使用者親自玩。行動的做法在存檔的 `actions`。
 
-**`P1-3a` 動工前必須存在**：`docs/BATTLE_RULES_1A.md`（行動 A5）與 `data/battle_setups/hulao_mvp.json`（行動 A6）。**第一次基準量測前必須生效**：量測協定（A25）與夜間受保護路徑（A26）。
+**`P1-3a` 動工前必須存在**：`docs/BATTLE_RULES_1A.md`（行動 A5）與 `data/battle_setups/hulao_mvp.json`（行動 A6），而且規則文件的〈待裁決〉已清空。**第一次基準量測前必須生效**：量測協定（A25）與夜間受保護路徑（A26）。
 
 **1a 過關條件（使用者 2026-12-27 核可，D1）**
 1. 使用者親自玩完一場虎牢關，並認為值得繼續做。
