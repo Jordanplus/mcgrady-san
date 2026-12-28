@@ -146,6 +146,7 @@ func _draw() -> void:
 	_draw_map()
 	for i in state.units.size():
 		_draw_unit(i)
+	_draw_labels()
 	_draw_panel()
 
 
@@ -162,7 +163,16 @@ func _draw_map() -> void:
 	for s in state.map.structures:
 		var at := center(Vector2i(s.x, s.y))
 		draw_polyline(_hexagon(at, HEX_SIZE - 3), Color("5b2c83"), 3.0, true)
-		_text(at + Vector2(0, HEX_SIZE - 10), s.label_zh, 13, Color.BLACK)
+
+
+## 建築名稱最後畫並加白邊，才不會被部隊與鄰格蓋住。
+func _draw_labels() -> void:
+	var font := ThemeDB.fallback_font
+	for s in state.map.structures:
+		var width := font.get_string_size(s.label_zh, HORIZONTAL_ALIGNMENT_LEFT, -1, 15).x
+		var at := center(Vector2i(s.x, s.y)) + Vector2(-width / 2, HEX_SIZE - 2)
+		draw_string_outline(font, at, s.label_zh, HORIZONTAL_ALIGNMENT_LEFT, -1, 15, 5, Color.WHITE)
+		draw_string(font, at, s.label_zh, HORIZONTAL_ALIGNMENT_LEFT, -1, 15, Color("3d1b5b"))
 
 
 func _draw_unit(i: int) -> void:
