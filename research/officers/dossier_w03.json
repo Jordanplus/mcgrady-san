@@ -483,8 +483,8 @@
      ]
     },
     "cha": {
-     "low": 46,
-     "high": 54,
+     "low": 51,
+     "high": 59,
      "evidence": "正史",
      "reason_zh": "甚得寵愛，但本傳直言性妒。",
      "cites": [
@@ -500,7 +500,23 @@
        "quote": "后性妒，惟取潔白長大",
        "layer": "正文"
       }
-     ]
+     ],
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       46,
+       54
+      ],
+      "bonus": 5,
+      "cites": [
+       {
+        "book": "js",
+        "vol": "031",
+        "quote": "姿質美麗",
+        "layer": "正文"
+       }
+      ]
+     }
     }
    },
    "formations": [
@@ -1211,8 +1227,8 @@
      "cites": []
     },
     "cha": {
-     "low": 68,
-     "high": 76,
+     "low": 73,
+     "high": 81,
      "evidence": "正史",
      "reason_zh": "禮法為親族典範，與妯娌和睦。",
      "cites": [
@@ -1228,7 +1244,23 @@
        "quote": "與郝雅相親重，郝不以賤下琰",
        "layer": "正文"
       }
-     ]
+     ],
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       68,
+       76
+      ],
+      "bonus": 5,
+      "cites": [
+       {
+        "book": "js",
+        "vol": "096",
+        "quote": "美容止，善嘯詠",
+        "layer": "正文"
+       }
+      ]
+     }
     }
    },
    "formations": [
@@ -2183,8 +2215,8 @@
      ]
     },
     "cha": {
-     "low": 70,
-     "high": 78,
+     "low": 75,
+     "high": 83,
      "evidence": "民間傳說",
      "reason_zh": "傳說說當地人敬重懷念，世代祭掃。",
      "cites": [
@@ -2196,7 +2228,25 @@
        "quote": "大家都很敬重她，都称她为\"关三小姐\"",
        "layer": "民間傳說"
       }
-     ]
+     ],
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       70,
+       78
+      ],
+      "bonus": 5,
+      "cites": [
+       {
+        "book": "folk",
+        "work": "澄江關三小姐傳說（老家河南家譜館網頁轉錄）",
+        "era": "近代口傳，網頁為 2021 年；同頁所錄墓碑立於清宣統二年（1910）",
+        "url": "https://www.vipjiapu.com/zpzongci/595.html",
+        "quote": "关银屏生得美丽聪慧，十八岁就学得一身武艺",
+        "layer": "民間傳說"
+       }
+      ]
+     }
     }
    },
    "formations": [
@@ -2529,28 +2579,30 @@
      "cites": []
     },
     "cha": {
-     "low": 58,
-     "high": 66,
-     "evidence": "民間傳說",
-     "reason_zh": "貌美剛烈，關索不忍下殺手；她落敗後守信許嫁。",
-     "cites": [
-      {
-       "book": "folk",
-       "work": "《花關索傳》出身傳（說唱詞話）",
-       "era": "明成化十四年（1478）重刊",
-       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
-       "quote": "三娘聽了生嗔怒，便道哥哥作甚人",
-       "layer": "民間傳說"
-      },
-      {
-       "book": "folk",
-       "work": "《花關索傳》出身傳（說唱詞話）",
-       "era": "明成化十四年（1478）重刊",
-       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
-       "quote": "欲待一槍交你死，可惜如花女子身",
-       "layer": "民間傳說"
-      }
-     ]
+     "low": 55,
+     "high": 63,
+     "evidence": "不足",
+     "reason_zh": "只有比武落敗後守信許嫁一事，不足以評判號召力；關索因她貌美而不下手，計入外貌加分。",
+     "cites": [],
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       50,
+       58
+      ],
+      "bonus": 5,
+      "cites": [
+       {
+        "book": "folk",
+        "work": "《花關索傳》出身傳（說唱詞話）",
+        "era": "明成化十四年（1478）重刊",
+        "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
+        "quote": "欲待一槍交你死，可惜如花女子身",
+        "layer": "民間傳說"
+       }
+      ]
+     },
+     "default_role": "武將"
     }
    },
    "skills": [
@@ -3587,22 +3639,7 @@
      "cites": []
     }
    },
-   "skills": [
-    {
-     "skill_id": "divination",
-     "reason_zh": "奉行禳斗（向星斗祈禳）之法。",
-     "cites": [
-      {
-       "book": "folk",
-       "work": "張澍輯《諸葛亮集》引魏了翁《朝真觀記》及附案",
-       "era": "清嘉慶、道光年間（所引魏了翁為南宋）",
-       "url": "https://zh.wikisource.org/wiki/%E8%AB%B8%E8%91%9B%E4%BA%AE%E9%9B%86_(%E5%BC%B5%E6%BE%8D)/%E8%AB%B8%E8%91%9B%E7%AF%87",
-       "quote": "以其奉事禳斗之法",
-       "layer": "民間傳說"
-      }
-     ]
-    }
-   ],
+   "skills": [],
    "formations": [
     {
      "formation_id": "fang_yuan",
@@ -3612,7 +3649,8 @@
    "uncertain": [
     "《仙鑑》原文未查到，「果」名只靠張澍轉引。",
     "正史未載諸葛亮有此女。",
-    "張澍所引《朝真觀記》是節錄改寫；魏了翁原文說此事「典記所佚」，也不把成仙當成事實。"
+    "張澍所引《朝真觀記》是節錄改寫；魏了翁原文說此事「典記所佚」，也不把成仙當成事實。",
+    "原本列有占卜特技，依 P-Q11 移除：史料沒有本人實際占驗的事例。"
    ],
    "omitted_zh": [
     "精簡版省略 personality：性格可由事蹟與能力理由看出，另列會重複。",
@@ -3820,30 +3858,33 @@
      "cites": []
     },
     "cha": {
-     "low": 50,
-     "high": 58,
+     "low": 65,
+     "high": 73,
      "evidence": "不足",
      "default_role": "其他",
      "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
-     "cites": []
+     "cites": [],
+     "looks": {
+      "grade": "絕色",
+      "base": [
+       50,
+       58
+      ],
+      "bonus": 15,
+      "cites": [
+       {
+        "book": "folk",
+        "work": "干寶《搜神記》卷一",
+        "era": "東晉",
+        "url": "https://zh.wikisource.org/wiki/%E6%90%9C%E7%A5%9E%E8%A8%98/%E7%AC%AC01%E5%8D%B7",
+        "quote": "姿顏容體，狀若飛仙",
+        "layer": "民間傳說"
+       }
+      ]
+     }
     }
    },
-   "skills": [
-    {
-     "skill_id": "divination",
-     "reason_zh": "所注《易》可占吉凶。",
-     "cites": [
-      {
-       "book": "folk",
-       "work": "干寶《搜神記》卷一",
-       "era": "東晉",
-       "url": "https://zh.wikisource.org/wiki/%E6%90%9C%E7%A5%9E%E8%A8%98/%E7%AC%AC01%E5%8D%B7",
-       "quote": "又可以占吉凶，猶揚子之太玄",
-       "layer": "民間傳說"
-      }
-     ]
-    }
-   ],
+   "skills": [],
    "formations": [
     {
      "formation_id": "fang_yuan",
@@ -3852,7 +3893,8 @@
    ],
    "uncertain": [
     "神怪故事，非史實。",
-    "弦超故事另見《太平廣記》所引，細節不同，本條依《搜神記》。"
+    "弦超故事另見《太平廣記》所引，細節不同，本條依《搜神記》。",
+    "原本列有占卜特技，依 P-Q11 移除：史料沒有本人實際占驗的事例。"
    ],
    "omitted_zh": [
     "精簡版省略 personality：性格可由事蹟與能力理由看出，另列會重複。",
@@ -4589,20 +4631,30 @@
      "cites": []
     },
     "cha": {
-     "low": 64,
-     "high": 72,
-     "evidence": "民間傳說",
-     "reason_zh": "入宮得寵。",
-     "cites": [
-      {
-       "book": "folk",
-       "work": "王嘉《拾遺記》卷七",
-       "era": "東晉",
-       "url": "https://zh.wikisource.org/wiki/%E6%8B%BE%E9%81%BA%E8%A8%98/%E5%8D%B7%E4%B8%83",
-       "quote": "夜來」，入宮後居寵愛",
-       "layer": "民間傳說"
-      }
-     ]
+     "low": 65,
+     "high": 73,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有待人的事蹟；因容貌得寵的部分計入外貌加分。",
+     "cites": [],
+     "looks": {
+      "grade": "絕色",
+      "base": [
+       50,
+       58
+      ],
+      "bonus": 15,
+      "cites": [
+       {
+        "book": "folk",
+        "work": "王嘉《拾遺記》卷七",
+        "era": "東晉",
+        "url": "https://zh.wikisource.org/wiki/%E6%8B%BE%E9%81%BA%E8%A8%98/%E5%8D%B7%E4%B8%83",
+        "quote": "容貌絕世，鄰中少年夜來竊窺",
+        "layer": "民間傳說"
+       }
+      ]
+     }
     }
    },
    "formations": [

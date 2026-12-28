@@ -3279,7 +3279,23 @@
        "quote": "名重天下，莫不以爲儀表，海内英儁咸宗焉"
       }
      ],
-     "evidence": "正史"
+     "evidence": "正史",
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       90,
+       96
+      ],
+      "bonus": 0,
+      "cites": [
+       {
+        "book": "sgz",
+        "vol": "010",
+        "quote": "彧爲人偉美",
+        "layer": "裴注"
+       }
+      ]
+     }
     }
    },
    "skills": [
@@ -6229,7 +6245,23 @@
        "quote": "備有雄才而甚得眾心"
       }
      ],
-     "evidence": "正史"
+     "evidence": "正史",
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       95,
+       99
+      ],
+      "bonus": 0,
+      "cites": [
+       {
+        "book": "yy",
+        "vol": "001",
+        "quote": "面如冠玉，唇如塗脂",
+        "layer": "演義"
+       }
+      ]
+     }
     }
    },
    "skills": [
@@ -8484,7 +8516,23 @@
        "quote": "百姓遂因時節私祭之於道陌上"
       }
      ],
-     "evidence": "正史"
+     "evidence": "正史",
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       91,
+       98
+      ],
+      "bonus": 0,
+      "cites": [
+       {
+        "book": "yy",
+        "vol": "038",
+        "quote": "面如冠玉，頭戴綸巾",
+        "layer": "演義"
+       }
+      ]
+     }
     }
    },
    "skills": [
@@ -9052,8 +9100,8 @@
      "evidence": "正史"
     },
     "cha": {
-     "low": 68,
-     "high": 77,
+     "low": 73,
+     "high": 82,
      "reason_zh": "很得羌胡人心，威名能嚇降成都；但漢人士族與張魯部眾都不信任他。",
      "cites": [
       {
@@ -9075,7 +9123,23 @@
        "quote": "又魯將楊白等欲害其能"
       }
      ],
-     "evidence": "正史"
+     "evidence": "正史",
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       68,
+       77
+      ],
+      "bonus": 5,
+      "cites": [
+       {
+        "book": "yy",
+        "vol": "010",
+        "quote": "面如冠玉，眼若流星",
+        "layer": "演義"
+       }
+      ]
+     }
     }
    },
    "skills": [
@@ -12321,8 +12385,8 @@
      "evidence": "正史"
     },
     "cha": {
-     "low": 89,
-     "high": 95,
+     "low": 90,
+     "high": 96,
      "reason_zh": "士民見過他的都願效死，舊部與降將歸心。",
      "cites": [
       {
@@ -12338,7 +12402,23 @@
        "quote": "旬日之間，四面雲集，得見兵二萬餘人"
       }
      ],
-     "evidence": "正史"
+     "evidence": "正史",
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       89,
+       95
+      ],
+      "bonus": 1,
+      "cites": [
+       {
+        "book": "sgz",
+        "vol": "046",
+        "quote": "策爲人，美姿顔",
+        "layer": "正文"
+       }
+      ]
+     }
     }
    },
    "skills": [
@@ -13554,8 +13634,8 @@
      "evidence": "正史"
     },
     "cha": {
-     "low": 88,
-     "high": 94,
+     "low": 90,
+     "high": 96,
      "reason_zh": "孫策、孫權兄弟都倚重，連劉備、程普都折服；曹操派人遊說也不成。",
      "cites": [
       {
@@ -13571,7 +13651,23 @@
        "quote": "公瑾文武籌略，萬人之英"
       }
      ],
-     "evidence": "正史"
+     "evidence": "正史",
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       88,
+       94
+      ],
+      "bonus": 2,
+      "cites": [
+       {
+        "book": "sgz",
+        "vol": "054",
+        "quote": "瑜長壯有姿貌",
+        "layer": "正文"
+       }
+      ]
+     }
     }
    },
    "skills": [
@@ -15269,8 +15365,8 @@
      "evidence": "正史"
     },
     "cha": {
-     "low": 78,
-     "high": 86,
+     "low": 83,
+     "high": 91,
      "reason_zh": "能容告發自己的淳于式、保護俘虜眷屬使敵境百姓歸附；但起初資深將領不服。",
      "cites": [
       {
@@ -15286,7 +15382,23 @@
        "quote": "各自矜恃，不相聽從"
       }
      ],
-     "evidence": "正史"
+     "evidence": "正史",
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       78,
+       86
+      ],
+      "bonus": 5,
+      "cites": [
+       {
+        "book": "yy",
+        "vol": "083",
+        "quote": "面如美玉",
+        "layer": "演義"
+       }
+      ]
+     }
     }
    },
    "skills": [
@@ -19115,8 +19227,8 @@
      "evidence": "正史"
     },
     "cha": {
-     "low": 86,
-     "high": 94,
+     "low": 88,
+     "high": 96,
      "reason_zh": "關東群雄推為盟主，家門與名望當世第一；短處是聚人不能用。",
      "cites": [
       {
@@ -19138,7 +19250,23 @@
        "quote": "能聚人而不能用"
       }
      ],
-     "evidence": "正史"
+     "evidence": "正史",
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       86,
+       94
+      ],
+      "bonus": 2,
+      "cites": [
+       {
+        "book": "hhs",
+        "vol": "074a",
+        "quote": "紹有姿貌威容",
+        "layer": "正文"
+       }
+      ]
+     }
     }
    },
    "skills": [
@@ -19732,8 +19860,8 @@
      "evidence": "正史"
     },
     "cha": {
-     "low": 44,
-     "high": 53,
+     "low": 49,
+     "high": 58,
      "reason_zh": "早年得人感佩、劉備趙雲曾依附；殺劉虞後失盡人心。",
      "cites": [
       {
@@ -19749,7 +19877,23 @@
        "quote": "所在侵暴，百姓怨之"
       }
      ],
-     "evidence": "正史"
+     "evidence": "正史",
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       44,
+       53
+      ],
+      "bonus": 5,
+      "cites": [
+       {
+        "book": "hhs",
+        "vol": "073",
+        "quote": "為人美姿貌",
+        "layer": "正文"
+       }
+      ]
+     }
     }
    },
    "skills": [

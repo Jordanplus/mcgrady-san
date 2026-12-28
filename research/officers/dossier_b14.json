@@ -3518,18 +3518,18 @@
    },
    "abilities": {
     "lea": {
-     "low": 60,
-     "high": 68,
+     "low": 30,
+     "high": 38,
      "evidence": "不足",
-     "default_role": "統帥型文臣",
+     "default_role": "文臣",
      "reason_zh": "史料不足，用預設。",
      "cites": []
     },
     "war": {
-     "low": 35,
-     "high": 43,
+     "low": 25,
+     "high": 33,
      "evidence": "不足",
-     "default_role": "統帥型文臣",
+     "default_role": "文臣",
      "reason_zh": "史料不足，用預設。",
      "cites": []
     },
@@ -3790,18 +3790,18 @@
    },
    "abilities": {
     "lea": {
-     "low": 10,
-     "high": 18,
+     "low": 30,
+     "high": 38,
      "evidence": "不足",
-     "default_role": "其他",
+     "default_role": "文臣",
      "reason_zh": "史料不足，用預設。",
      "cites": []
     },
     "war": {
-     "low": 15,
-     "high": 23,
+     "low": 25,
+     "high": 33,
      "evidence": "不足",
-     "default_role": "其他",
+     "default_role": "文臣",
      "reason_zh": "史料不足，用預設。",
      "cites": []
     },

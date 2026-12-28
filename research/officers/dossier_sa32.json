@@ -417,8 +417,8 @@
      ]
     },
     "cha": {
-     "low": 78,
-     "high": 85,
+     "low": 83,
+     "high": 90,
      "evidence": "正史",
      "reason_zh": "謙虛、好施，能率諸將吏一起請命；陳壽惋惜他因守正而死。",
      "cites": [
@@ -434,7 +434,23 @@
        "quote": "吾粲、朱據遭罹屯蹇，以正喪身，悲夫",
        "layer": "正文"
       }
-     ]
+     ],
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       78,
+       85
+      ],
+      "bonus": 5,
+      "cites": [
+       {
+        "book": "sgz",
+        "vol": "057",
+        "quote": "有姿貌膂力",
+        "layer": "正文"
+       }
+      ]
+     }
     }
    },
    "skills": [],
@@ -2957,10 +2973,10 @@
    },
    "abilities": {
     "lea": {
-     "low": 10,
-     "high": 18,
+     "low": 30,
+     "high": 38,
      "evidence": "不足",
-     "default_role": "其他",
+     "default_role": "文臣",
      "reason_zh": "史料不足：沒有領兵。",
      "cites": [
       {
@@ -2972,10 +2988,10 @@
      ]
     },
     "war": {
-     "low": 15,
-     "high": 23,
+     "low": 25,
+     "high": 33,
      "evidence": "不足",
-     "default_role": "其他",
+     "default_role": "文臣",
      "reason_zh": "史料不足：裴注引《吳錄》裡楊竺說他有文武英姿，是推舉之詞，沒有實際武事。",
      "cites": [
       {

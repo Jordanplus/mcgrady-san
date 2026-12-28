@@ -4716,18 +4716,18 @@
    },
    "abilities": {
     "lea": {
-     "low": 10,
-     "high": 18,
+     "low": 30,
+     "high": 38,
      "evidence": "不足",
-     "default_role": "其他",
+     "default_role": "文臣",
      "reason_zh": "十三歲去世，沒有領兵紀錄。",
      "cites": []
     },
     "war": {
-     "low": 15,
-     "high": 23,
+     "low": 25,
+     "high": 33,
      "evidence": "不足",
-     "default_role": "其他",
+     "default_role": "文臣",
      "reason_zh": "沒有武藝紀錄。",
      "cites": []
     },
@@ -4766,8 +4766,8 @@
      ]
     },
     "cha": {
-     "low": 80,
-     "high": 87,
+     "low": 85,
+     "high": 92,
      "evidence": "正史",
      "reason_zh": "仁愛之名與才智使曹操想傳位給他，曹丕也自認比不過。",
      "cites": [
@@ -4783,7 +4783,23 @@
        "quote": "辨察仁愛，與性倶生",
        "layer": "裴注"
       }
-     ]
+     ],
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       80,
+       87
+      ],
+      "bonus": 5,
+      "cites": [
+       {
+        "book": "sgz",
+        "vol": "020",
+        "quote": "容貌姿美",
+        "layer": "裴注"
+       }
+      ]
+     }
     }
    },
    "skills": [],

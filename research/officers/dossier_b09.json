@@ -3233,12 +3233,28 @@
      "cites": []
     },
     "cha": {
-     "low": 50,
-     "high": 58,
+     "low": 55,
+     "high": 63,
      "evidence": "不足",
      "default_role": "武將",
      "reason_zh": "史料不足以判斷魅力，照預設。",
-     "cites": []
+     "cites": [],
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       50,
+       58
+      ],
+      "bonus": 5,
+      "cites": [
+       {
+        "book": "yy",
+        "vol": "112",
+        "quote": "面如傅粉，脣似抹硃",
+        "layer": "演義"
+       }
+      ]
+     }
     }
    },
    "skills": [
@@ -5093,7 +5109,13 @@
       {
        "book": "hhs",
        "vol": "090",
-       "quote": "子樓班年少，從子蹋〔注：大蠟反〕頓有武略，代立",
+       "quote": "子樓班年少，從子蹋",
+       "layer": "正文"
+      },
+      {
+       "book": "hhs",
+       "vol": "090",
+       "quote": "頓有武略，代立",
        "layer": "正文"
       }
      ],

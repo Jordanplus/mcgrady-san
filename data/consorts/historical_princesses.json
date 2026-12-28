@@ -31,7 +31,7 @@
       "stats": { "lea": 30, "war": 28, "int": 84, "pol": 86, "cha": 94 },
       "personality": "fierce", "talent_school": "statecraft",
       "inheritable_skills": ["composed", "counter_plot", "inspire", "encourage"],
-      "historical_note_zh": "曹操之女、漢獻帝皇后，曹丕篡漢時怒擲傳國玉璽。",
+      "historical_note_zh": "曹操之女、漢獻帝皇后，曹丕篡漢時把璽擲於軒下。",
       "art_profile": { "visual_archetype": "defiant_han_empress_regal", "face_lock_required": true }
     },
     {
@@ -53,7 +53,7 @@
       "stats": { "lea": 18, "war": 18, "int": 82, "pol": 80, "cha": 92 },
       "personality": "scholarly", "talent_school": "arts_music",
       "inheritable_skills": ["confuse", "counter_plot", "encourage"],
-      "historical_note_zh": "曹操與杜夫人之女，嫁名士何晏，聰慧明哲。",
+      "historical_note_zh": "曹操之女，嫁名士何晏；生母有爭議（《魏末傳》說是杜夫人，裴松之質疑），聰慧明哲。",
       "art_profile": { "visual_archetype": "wei_literati_princess", "face_lock_required": false }
     },
     {
@@ -90,25 +90,25 @@
       "art_profile": { "visual_archetype": "wu_martial_princess_archer", "face_lock_required": true }
     },
     {
-      "id": "sun_yun", "name_zh": "孫筠", "historical_title_zh": "孫策長女",
+      "id": "sun_yun", "name_zh": "孫筠", "historical_title_zh": "孫策之女（顧邵妻）",
       "father_key": "sun_ce", "father_name_zh": "孫策", "relation_type": "daughter",
       "birth_year": 195, "home_city": "jianye", "historical_tier": "A_unnamed",
       "mode_availability": ["classic_pk", "realistic"],
       "stats": { "lea": 24, "war": 28, "int": 78, "pol": 82, "cha": 91 },
       "personality": "gentle", "talent_school": "statecraft",
       "inheritable_skills": ["composed", "encourage", "water_god"],
-      "historical_note_zh": "正史載孫策嫁女於江東士族顧邵，本名失載，本專案採原創閨名。",
+      "historical_note_zh": "正史載孫權把孫策之女嫁給江東士族顧邵，本名失載，本專案採原創閨名。",
       "art_profile": { "visual_archetype": "jiangdong_noble_daughter_elder", "face_lock_required": false }
     },
     {
-      "id": "sun_lan", "name_zh": "孫蘭", "historical_title_zh": "孫策次女",
+      "id": "sun_lan", "name_zh": "孫蘭", "historical_title_zh": "孫策之女（陸遜妻）",
       "father_key": "sun_ce", "father_name_zh": "孫策", "relation_type": "daughter",
       "birth_year": 197, "home_city": "jianye", "historical_tier": "A_unnamed",
       "mode_availability": ["classic_pk", "realistic"],
       "stats": { "lea": 22, "war": 30, "int": 80, "pol": 80, "cha": 90 },
       "personality": "scholarly", "talent_school": "military_tactics",
       "inheritable_skills": ["fire_plot", "water_god", "formation_master"],
-      "historical_note_zh": "正史載孫策嫁女於陸遜（另有女嫁朱紀），本名失載，本專案採原創閨名。",
+      "historical_note_zh": "正史載孫權把孫策之女嫁給陸遜（另有女嫁朱紀），本名失載，本專案採原創閨名。",
       "art_profile": { "visual_archetype": "jiangdong_noble_daughter_younger", "face_lock_required": false }
     },
     {
@@ -163,7 +163,7 @@
       "stats": { "lea": 62, "war": 76, "int": 64, "pol": 58, "cha": 88 },
       "personality": "fierce", "talent_school": "military_tactics",
       "inheritable_skills": ["horse_archer", "swift_attack", "fervor", "peerless"],
-      "historical_note_zh": "正史載呂布截回送往袁術之女並於下邳背女突圍，本名失載，本專案採原創名（禁用現代遊戲二創名）。",
+      "historical_note_zh": "正史載呂布截回送往袁術之女；下邳被圍時又把女兒綁在馬上送出，受阻退回（裴注引《英雄記》；「負於背上」是演義寫法），本名失載，本專案採原創名（禁用現代遊戲二創名）。",
       "art_profile": { "visual_archetype": "brave_general_daughter_crimson", "face_lock_required": true }
     },
     {
@@ -174,29 +174,29 @@
       "stats": { "lea": 14, "war": 20, "int": 72, "pol": 76, "cha": 89 },
       "personality": "aloof", "talent_school": "statecraft",
       "inheritable_skills": ["composed", "encourage", "rally_calm"],
-      "historical_note_zh": "正史《吳書》載袁術敗亡後，其女入孫權宮為夫人，本名失載。",
+      "historical_note_zh": "《三國志．袁術傳》與裴注引《吳錄》載袁術敗亡後，其女入孫權宮為夫人，本名失載。",
       "art_profile": { "visual_archetype": "fallen_aristocrat_lady", "face_lock_required": false }
     },
     {
-      "id": "liu_wan", "name_zh": "劉宛", "historical_title_zh": "劉表長女",
-      "father_key": "liu_biao", "father_name_zh": "劉表", "relation_type": "daughter",
-      "birth_year": 182, "home_city": "xiangyang", "historical_tier": "A_unnamed",
+      "id": "liu_wan", "name_zh": "劉宛", "historical_title_zh": "荊州郡主（宗女）",
+      "father_key": "liu_biao", "father_name_zh": "劉表", "relation_type": "clan_noblewoman",
+      "birth_year": 182, "home_city": "xiangyang", "historical_tier": "B",
       "mode_availability": ["classic_pk", "realistic"],
       "stats": { "lea": 16, "war": 18, "int": 79, "pol": 82, "cha": 88 },
       "personality": "scholarly", "talent_school": "statecraft",
       "inheritable_skills": ["composed", "counter_plot", "encourage"],
-      "historical_note_zh": "正史載劉表嫁女於荊州士族蒯祺，本名失載。",
+      "historical_note_zh": "本專案自創的荊州宗女；史書沒有劉表與蒯祺聯姻的記載。",
       "art_profile": { "visual_archetype": "jingzhou_scholarly_lady", "face_lock_required": false }
     },
     {
-      "id": "liu_zhi_princess", "name_zh": "劉芷", "historical_title_zh": "劉表次女",
+      "id": "liu_zhi_princess", "name_zh": "劉芷", "historical_title_zh": "劉表之女（王凱妻）",
       "father_key": "liu_biao", "father_name_zh": "劉表", "relation_type": "daughter",
       "birth_year": 185, "home_city": "xiangyang", "historical_tier": "A_unnamed",
       "mode_availability": ["classic_pk", "realistic"],
       "stats": { "lea": 14, "war": 18, "int": 76, "pol": 74, "cha": 90 },
       "personality": "gentle", "talent_school": "arts_music",
       "inheritable_skills": ["inspire", "encourage", "rally_calm"],
-      "historical_note_zh": "正史載劉表嫁女於王粲之兄王凱，本名失載。",
+      "historical_note_zh": "正史載劉表嫁女於王粲族兄王凱，本名失載。",
       "art_profile": { "visual_archetype": "jingzhou_poetic_lady", "face_lock_required": false }
     },
     {
@@ -207,7 +207,7 @@
       "stats": { "lea": 30, "war": 22, "int": 80, "pol": 76, "cha": 87 },
       "personality": "gentle", "talent_school": "medicine",
       "inheritable_skills": ["heal", "rally_calm", "extinguish", "composed"],
-      "historical_note_zh": "《典略》載張魯欲以女妻馬超，遭部屬勸阻而止，本名失載。",
+      "historical_note_zh": "《典略》載張魯欲以女妻馬超，有人勸阻而止，本名失載。",
       "art_profile": { "visual_archetype": "taoist_noble_maiden_hanzhong", "face_lock_required": false }
     },
     {
@@ -240,7 +240,7 @@
       "stats": { "lea": 64, "war": 78, "int": 60, "pol": 58, "cha": 86 },
       "personality": "lively", "talent_school": "frontier",
       "inheritable_skills": ["rattan_armor", "ambush", "swift_attack"],
-      "historical_note_zh": "源自清代京劇《龍鳳巾》（公有領域），設定為孟獲之女，僅於 classic_pk 啟用。",
+      "historical_note_zh": "源自京劇《龍鳳巾》（年代與著作權待查），設定為孟獲之女，僅於 classic_pk 啟用。",
       "art_profile": { "visual_archetype": "southern_jungle_warrior_princess", "face_lock_required": false }
     }
   ]

@@ -514,8 +514,8 @@
      ]
     },
     "cha": {
-     "low": 82,
-     "high": 89,
+     "low": 87,
+     "high": 94,
      "evidence": "正史",
      "reason_zh": "聲望高、眾人依附，臨死部下沒有人離開；連想討好孫峻的人也承認這點（裴注引《吳錄》）。",
      "cites": [
@@ -531,7 +531,23 @@
        "quote": "故皆為胤盡死，無離散者",
        "layer": "正文"
       }
-     ]
+     ],
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       82,
+       89
+      ],
+      "bonus": 5,
+      "cites": [
+       {
+        "book": "sgz",
+        "vol": "064",
+        "quote": "少有節操，美容儀",
+        "layer": "正文"
+       }
+      ]
+     }
     }
    },
    "skills": [
@@ -4544,10 +4560,10 @@
    },
    "abilities": {
     "lea": {
-     "low": 10,
-     "high": 18,
+     "low": 30,
+     "high": 38,
      "evidence": "不足",
-     "default_role": "其他",
+     "default_role": "文臣",
      "reason_zh": "史料不足：只有平樂觀閱兵，從未領兵作戰；蓋勳說這樣只是耀武。",
      "cites": [
       {
@@ -4559,10 +4575,10 @@
      ]
     },
     "war": {
-     "low": 15,
-     "high": 23,
+     "low": 25,
+     "high": 33,
      "evidence": "不足",
-     "default_role": "其他",
+     "default_role": "文臣",
      "reason_zh": "史料不足：閱兵披甲騎馬，不能證明有武藝。",
      "cites": [
       {

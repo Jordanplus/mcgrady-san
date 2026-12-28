@@ -2,13 +2,13 @@
   "schema_version": 1,
   "consorts": [
     {
-      "id": "lady_gan", "name_zh": "甘夫人", "title_zh": "昭烈皇后", "birth_year": 170,
+      "id": "lady_gan", "name_zh": "甘梅", "title_zh": "昭烈皇后", "birth_year": 170,
       "home_city": "xiapi", "initial_ruler_id": "liu_bei",
       "stats": { "lea": 20, "war": 24, "int": 76, "pol": 82, "cha": 95 },
       "personality": "gentle", "talent_school": "medicine",
       "inheritable_skills": ["heal", "rally_calm", "extinguish", "composed"],
       "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
-      "historical_note_zh": "沛國人，劉備妾室、劉禪生母，以白玉美人典故著稱，追諡昭烈皇后。",
+      "historical_note_zh": "沛國人，史書稱甘夫人，「梅」出自明代方志轉引；劉備妾室、劉禪生母，以白玉美人典故著稱，追諡昭烈皇后。",
       "art_profile": { "visual_archetype": "gentle_han_empress_white_jade", "face_lock_required": true }
     },
     {
@@ -72,13 +72,13 @@
       "art_profile": { "visual_archetype": "shu_inventor_scholar_lady", "face_lock_required": true }
     },
     {
-      "id": "lady_zhen", "name_zh": "甄姬", "title_zh": "洛神佳人", "birth_year": 183,
+      "id": "lady_zhen", "name_zh": "甄宓", "title_zh": "洛神佳人", "birth_year": 183,
       "home_city": "ye", "initial_ruler_id": null,
       "stats": { "lea": 18, "war": 20, "int": 85, "pol": 82, "cha": 98 },
       "personality": "aloof", "talent_school": "statecraft",
       "inheritable_skills": ["composed", "encourage", "inspire", "rally_calm"],
       "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
-      "historical_note_zh": "中山無極人，原嫁袁熙，鄴城破後嫁曹丕，追諡文昭甄皇后。",
+      "historical_note_zh": "中山無極人，史書稱甄皇后，「宓」是後世戲曲用名；原嫁袁熙，鄴城破後嫁曹丕，追諡文昭甄皇后。",
       "art_profile": { "visual_archetype": "luoshen_imperial_consort", "face_lock_required": true }
     },
     {
@@ -97,8 +97,8 @@
       "stats": { "lea": 20, "war": 20, "int": 82, "pol": 88, "cha": 97 },
       "personality": "gentle", "talent_school": "statecraft",
       "inheritable_skills": ["composed", "rally_calm", "encourage", "heal"],
-      "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
-      "historical_note_zh": "淮陰人、遷居廬江皖縣，孫權最寵愛夫人，性寬厚不妒，生魯班、魯育。",
+      "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "《三國志》不載名，「練師」出自唐代《建康實錄》。淮陰人、遷居廬江皖縣，孫權最寵愛夫人，性寬厚不妒，生魯班、魯育。",
       "art_profile": { "visual_archetype": "wu_graceful_harmonious_empress", "face_lock_required": true }
     },
     {
@@ -107,8 +107,8 @@
       "stats": { "lea": 12, "war": 18, "int": 80, "pol": 74, "cha": 98 },
       "personality": "aloof", "talent_school": "arts_music",
       "inheritable_skills": ["discord", "confuse", "inspire"],
-      "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
-      "historical_note_zh": "《拾遺記》稱江東絕色，孫權晚年立為皇后、孫亮之母。",
+      "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "會稽句章人，《三國志》不載名，「淑」出自唐代《建康實錄》（版本用字有異）。《拾遺記》稱江東絕色，孫權晚年立為皇后、孫亮之母。",
       "art_profile": { "visual_archetype": "wu_palace_consort", "face_lock_required": false }
     },
     {
@@ -118,7 +118,7 @@
       "personality": "fierce", "talent_school": "military_tactics",
       "inheritable_skills": ["ambush", "discord", "composed", "counter_plot"],
       "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
-      "historical_note_zh": "會稽豪族徐氏之女、孫翊之妻，夫遇刺後設謀聯絡舊部親手手刃仇賊。",
+      "historical_note_zh": "孫翊之妻，出身失載；夫遇刺後設謀，由舊將孫高、傅嬰殺死仇人。",
       "art_profile": { "visual_archetype": "kuaiji_resolute_avenger_lady", "face_lock_required": false }
     },
     {
@@ -128,7 +128,7 @@
       "personality": "gentle", "talent_school": "arts_music",
       "inheritable_skills": ["encourage", "rally_calm", "inspire"],
       "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
-      "historical_note_zh": "原秦宜祿之妻，下邳城破後曹操自留納為側室，生金鄉公主、曹林、曹袞。",
+      "historical_note_zh": "原秦宜祿之妻，下邳城破後曹操自留納為側室，生曹林、曹袞（《魏末傳》說金鄉公主也是她所生，裴松之質疑）。",
       "art_profile": { "visual_archetype": "war_torn_noblewoman", "face_lock_required": false }
     },
     {
@@ -168,7 +168,7 @@
       "personality": "fierce", "talent_school": "military_tactics",
       "inheritable_skills": ["rockfall", "composed", "fervor", "formation_master"],
       "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
-      "historical_note_zh": "涼州漢陽（天水）人、趙昂之妻，曾披甲助守冀城抗衡馬超。",
+      "historical_note_zh": "籍貫失載，天水人趙昂之妻，曾戴上布製臂套、協助丈夫守冀城對抗馬超。",
       "art_profile": { "visual_archetype": "liangzhou_armored_heroine", "face_lock_required": true }
     },
     {
@@ -202,13 +202,13 @@
       "art_profile": { "visual_archetype": "jin_wise_noble_empress", "face_lock_required": true }
     },
     {
-      "id": "lady_mi", "name_zh": "糜夫人", "title_zh": "徐州名媛", "birth_year": 174,
+      "id": "lady_mi", "name_zh": "糜綠筠", "title_zh": "徐州名媛", "birth_year": 174,
       "home_city": "xuzhou", "initial_ruler_id": null,
       "stats": { "lea": 20, "war": 20, "int": 76, "pol": 84, "cha": 92 },
       "personality": "gentle", "talent_school": "statecraft",
       "inheritable_skills": ["rally_calm", "encourage", "composed"],
       "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
-      "historical_note_zh": "徐州富商糜竺之妹，嫁劉備為正室，鞏固劉備早年徐州根基。",
+      "historical_note_zh": "史書稱糜夫人，「綠筠」出自彈詞。徐州富商糜竺之妹，嫁劉備為正室，鞏固劉備早年徐州根基。",
       "art_profile": { "visual_archetype": "xuzhou_virtuous_noble_wife", "face_lock_required": false }
     },
     {
@@ -217,8 +217,8 @@
       "stats": { "lea": 22, "war": 22, "int": 78, "pol": 88, "cha": 90 },
       "personality": "gentle", "talent_school": "statecraft",
       "inheritable_skills": ["encourage", "composed", "rally_calm"],
-      "historical_tier": "A_named", "mode_availability": ["classic_pk", "realistic"],
-      "historical_note_zh": "陳留人、遷益州，吳懿之妹，劉備益州皇后，穩定東州派系。",
+      "historical_tier": "A_unnamed", "mode_availability": ["classic_pk", "realistic"],
+      "historical_note_zh": "史書只稱吳氏、穆皇后，「莧」的出處待查。陳留人、遷益州，吳懿之妹，劉備益州皇后，穩定東州派系。",
       "art_profile": { "visual_archetype": "shu_imperial_consort_dignified", "face_lock_required": false }
     },
     {

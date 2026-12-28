@@ -177,12 +177,28 @@
      "cites": []
     },
     "cha": {
-     "low": 50,
-     "high": 58,
+     "low": 55,
+     "high": 63,
      "evidence": "不足",
      "default_role": "其他",
      "reason_zh": "史料不足：沒有可評判待人感召的事蹟。",
-     "cites": []
+     "cites": [],
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       50,
+       58
+      ],
+      "bonus": 5,
+      "cites": [
+       {
+        "book": "sgz",
+        "vol": "036",
+        "quote": "公疑其有異色",
+        "layer": "裴注"
+       }
+      ]
+     }
     }
    },
    "skills": [],
@@ -631,9 +647,24 @@
      ]
     }
    ],
-   "appearance": [],
+   "appearance": [
+    {
+     "what_zh": "演義：只說她貌美，沒有細節",
+     "cites": [
+      {
+       "book": "yy",
+       "vol": "105",
+       "quote": "郭夫人美而慧",
+       "layer": "演義"
+      }
+     ],
+     "sources": [
+      "演義"
+     ]
+    }
+   ],
    "art_brief": {
-    "recorded_zh": "沒有面貌、衣飾記載。",
+    "recorded_zh": "正史沒有面貌、衣飾記載；演義只說她貌美。",
     "inferred_zh": "河西大族之女；入宮時青年，臨朝時三十歲以後；曹魏太后禮服、深色、假髻與步搖，端坐、神情克制。",
     "weapon_zh": "無",
     "age_stages": [
@@ -701,12 +732,28 @@
      ]
     },
     "cha": {
-     "low": 50,
-     "high": 58,
+     "low": 55,
+     "high": 63,
      "evidence": "不足",
      "default_role": "其他",
      "reason_zh": "史料不足：沒有可評判待人感召的事蹟。",
-     "cites": []
+     "cites": [],
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       50,
+       58
+      ],
+      "bonus": 5,
+      "cites": [
+       {
+        "book": "yy",
+        "vol": "105",
+        "quote": "郭夫人美而慧",
+        "layer": "演義"
+       }
+      ]
+     }
     }
    },
    "skills": [],
@@ -2513,9 +2560,24 @@
     }
    ],
    "personality": [],
-   "appearance": [],
+   "appearance": [
+    {
+     "what_zh": "演義：只說她貌美，沒有細節",
+     "cites": [
+      {
+       "book": "yy",
+       "vol": "077",
+       "quote": "吳懿有一妹，美而且賢",
+       "layer": "演義"
+      }
+     ],
+     "sources": [
+      "演義"
+     ]
+    }
+   ],
    "art_brief": {
-    "recorded_zh": "沒有面貌、衣飾記載。",
+    "recorded_zh": "正史沒有面貌、衣飾記載；演義只說她貌美。",
     "inferred_zh": "蜀漢皇后，入侍劉備時推想二三十歲、曾寡居；蜀錦深衣、假髻步搖，儀態沉穩。",
     "weapon_zh": "無",
     "age_stages": [
@@ -2559,12 +2621,28 @@
      "cites": []
     },
     "cha": {
-     "low": 50,
-     "high": 58,
+     "low": 55,
+     "high": 63,
      "evidence": "不足",
      "default_role": "其他",
      "reason_zh": "史料不足：沒有可評判待人感召的事蹟。",
-     "cites": []
+     "cites": [],
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       50,
+       58
+      ],
+      "bonus": 5,
+      "cites": [
+       {
+        "book": "yy",
+        "vol": "077",
+        "quote": "吳懿有一妹，美而且賢",
+        "layer": "演義"
+       }
+      ]
+     }
     }
    },
    "skills": [],
@@ -2816,10 +2894,11 @@
      ]
     },
     "pol": {
-     "low": 50,
-     "high": 58,
-     "evidence": "正史",
-     "reason_zh": "長期代管劉備內室事務；只限家事，沒有參與政事的紀錄。",
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "只有管理家務或宮內事務的記載，依 P-Q11 不算政治。",
      "cites": [
       {
        "book": "sgz",
@@ -2830,8 +2909,8 @@
      ]
     },
     "cha": {
-     "low": 64,
-     "high": 72,
+     "low": 69,
+     "high": 77,
      "evidence": "演義",
      "reason_zh": "寄居曹營與千里尋夫途中，遇事出面安定人心、與關羽商量（依演義）。",
      "cites": [
@@ -2841,7 +2920,25 @@
        "quote": "甘夫人曰：「二叔因不知你等下落",
        "layer": "演義"
       }
-     ]
+     ],
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       64,
+       72
+      ],
+      "bonus": 5,
+      "cites": [
+       {
+        "book": "folk",
+        "work": "王嘉《拾遺記》卷八",
+        "era": "東晉",
+        "url": "https://zh.wikisource.org/wiki/拾遺記/卷八",
+        "quote": "后與玉人潔白齊潤",
+        "layer": "民間傳說"
+       }
+      ]
+     }
     }
    },
    "skills": [],
@@ -3674,12 +3771,28 @@
      "cites": []
     },
     "cha": {
-     "low": 50,
-     "high": 58,
+     "low": 65,
+     "high": 73,
      "evidence": "不足",
      "default_role": "其他",
      "reason_zh": "史料不足：沒有可評判待人感召的事蹟。",
-     "cites": []
+     "cites": [],
+     "looks": {
+      "grade": "絕色",
+      "base": [
+       50,
+       58
+      ],
+      "bonus": 15,
+      "cites": [
+       {
+        "book": "sgz",
+        "vol": "054",
+        "quote": "時得橋公兩女，皆國色也",
+        "layer": "正文"
+       }
+      ]
+     }
     }
    },
    "skills": [],
@@ -4061,8 +4174,8 @@
      "cites": []
     },
     "cha": {
-     "low": 80,
-     "high": 88,
+     "low": 85,
+     "high": 93,
      "evidence": "正史",
      "reason_zh": "不妒忌、推引旁人，長久受愛重，宮中與親戚都以皇后相稱。",
      "cites": [
@@ -4072,7 +4185,23 @@
        "quote": "夫人性不妒忌，多所推近，故久見愛待",
        "layer": "正文"
       }
-     ]
+     ],
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       80,
+       88
+      ],
+      "bonus": 5,
+      "cites": [
+       {
+        "book": "sgz",
+        "vol": "050",
+        "quote": "以美麗得幸於權",
+        "layer": "正文"
+       }
+      ]
+     }
     }
    },
    "skills": [],
@@ -4305,8 +4434,8 @@
      "cites": []
     },
     "cha": {
-     "low": 26,
-     "high": 34,
+     "low": 41,
+     "high": 49,
      "evidence": "正史",
      "reason_zh": "善妒進讒，宮人合謀殺她，屬明確惡評。",
      "cites": [
@@ -4316,7 +4445,25 @@
        "quote": "諸宮人伺其昏臥，共縊殺之",
        "layer": "正文"
       }
-     ]
+     ],
+     "looks": {
+      "grade": "絕色",
+      "base": [
+       26,
+       34
+      ],
+      "bonus": 15,
+      "cites": [
+       {
+        "book": "folk",
+        "work": "王嘉《拾遺記》卷八",
+        "era": "東晉",
+        "url": "https://zh.wikisource.org/wiki/拾遺記/卷八",
+        "quote": "容態少俦，為江東絕色",
+        "layer": "民間傳說"
+       }
+      ]
+     }
     }
    },
    "skills": [],

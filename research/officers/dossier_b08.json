@@ -35,7 +35,14 @@
    "native_place": {
     "text": "沛國譙縣（從父籍）",
     "city_id": "qiao",
-    "cites": []
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "001",
+      "quote": "太祖武皇帝，沛國譙人也",
+      "layer": "正文"
+     }
+    ]
    },
    "historicity": "正史",
    "factions": [
@@ -131,34 +138,34 @@
    },
    "abilities": {
     "lea": {
-     "low": 60,
-     "high": 68,
+     "low": 30,
+     "high": 38,
      "evidence": "不足",
-     "default_role": "武將",
+     "default_role": "文臣",
      "reason_zh": "沒有帶兵作戰的紀錄。",
      "cites": []
     },
     "war": {
-     "low": 62,
-     "high": 70,
+     "low": 25,
+     "high": 33,
      "evidence": "不足",
-     "default_role": "武將",
+     "default_role": "文臣",
      "reason_zh": "沒有個人武勇的紀錄。",
      "cites": []
     },
     "int": {
-     "low": 45,
-     "high": 53,
+     "low": 62,
+     "high": 70,
      "evidence": "不足",
      "reason_zh": "讓馬救父看得出孝與決斷，不是智謀的事例，沒有其他紀錄。",
      "cites": [],
-     "default_role": "武將"
+     "default_role": "文臣"
     },
     "pol": {
-     "low": 35,
-     "high": 43,
+     "low": 58,
+     "high": 66,
      "evidence": "不足",
-     "default_role": "武將",
+     "default_role": "文臣",
      "reason_zh": "沒有治政紀錄。",
      "cites": []
     },
@@ -231,7 +238,14 @@
    "native_place": {
     "text": "沛國譙縣（從父籍）",
     "city_id": "qiao",
-    "cites": []
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "001",
+      "quote": "太祖武皇帝，沛國譙人也",
+      "layer": "正文"
+     }
+    ]
    },
    "historicity": "正史",
    "factions": [
@@ -458,7 +472,14 @@
    "native_place": {
     "text": "沛國譙縣（從父籍）",
     "city_id": "qiao",
-    "cites": []
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "001",
+      "quote": "太祖武皇帝，沛國譙人也",
+      "layer": "正文"
+     }
+    ]
    },
    "historicity": "正史",
    "factions": [
@@ -566,18 +587,18 @@
    },
    "abilities": {
     "lea": {
-     "low": 10,
-     "high": 18,
+     "low": 30,
+     "high": 38,
      "evidence": "不足",
-     "default_role": "其他",
+     "default_role": "文臣",
      "reason_zh": "沒有帶兵作戰的紀錄。",
      "cites": []
     },
     "war": {
-     "low": 15,
-     "high": 23,
+     "low": 25,
+     "high": 33,
      "evidence": "不足",
-     "default_role": "其他",
+     "default_role": "文臣",
      "reason_zh": "沒有個人武勇的紀錄。",
      "cites": []
     },
@@ -602,18 +623,12 @@
      ]
     },
     "pol": {
-     "low": 46,
-     "high": 54,
-     "evidence": "正史",
-     "reason_zh": "封國尚儉、教妃妾紡織，但藩王沒有實權治政。",
-     "cites": [
-      {
-       "book": "sgz",
-       "vol": "020",
-       "quote": "太和二年就國，尙約儉，教敕妃妾紡績織紝",
-       "layer": "正文"
-      }
-     ]
+     "low": 58,
+     "high": 66,
+     "evidence": "不足",
+     "default_role": "文臣",
+     "reason_zh": "只有管理家務的記載，依 P-Q11 不算政治。",
+     "cites": []
     },
     "cha": {
      "low": 60,
@@ -707,7 +722,14 @@
    "native_place": {
     "text": "沛國譙縣（從父籍）",
     "city_id": "qiao",
-    "cites": []
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "001",
+      "quote": "太祖武皇帝，沛國譙人也",
+      "layer": "正文"
+     }
+    ]
    },
    "historicity": "正史",
    "factions": [
@@ -936,7 +958,14 @@
    "native_place": {
     "text": "沛國譙縣（曹氏宗室）",
     "city_id": "qiao",
-    "cites": []
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "001",
+      "quote": "太祖武皇帝，沛國譙人也",
+      "layer": "正文"
+     }
+    ]
    },
    "historicity": "正史",
    "factions": [
@@ -1007,18 +1036,18 @@
    },
    "abilities": {
     "lea": {
-     "low": 10,
-     "high": 18,
+     "low": 30,
+     "high": 38,
      "evidence": "不足",
-     "default_role": "其他",
+     "default_role": "文臣",
      "reason_zh": "沒有帶兵作戰的紀錄。",
      "cites": []
     },
     "war": {
-     "low": 15,
-     "high": 23,
+     "low": 25,
+     "high": 33,
      "evidence": "不足",
-     "default_role": "其他",
+     "default_role": "文臣",
      "reason_zh": "沒有個人武勇的紀錄。",
      "cites": []
     },
@@ -1068,7 +1097,7 @@
      "low": 50,
      "high": 58,
      "evidence": "不足",
-     "default_role": "其他",
+     "default_role": "文臣",
      "reason_zh": "沒有得人心或帶人的紀錄。",
      "cites": []
     }

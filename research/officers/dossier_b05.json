@@ -4389,12 +4389,28 @@
      ]
     },
     "cha": {
-     "low": 50,
-     "high": 58,
+     "low": 55,
+     "high": 63,
      "evidence": "不足",
      "default_role": "文臣",
      "reason_zh": "史料不足，依身分取預設區間。",
-     "cites": []
+     "cites": [],
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       50,
+       58
+      ],
+      "bonus": 5,
+      "cites": [
+       {
+        "book": "hhs",
+        "vol": "062",
+        "quote": "性沉靜，美姿容",
+        "layer": "正文"
+       }
+      ]
+     }
     }
    },
    "skills": [],

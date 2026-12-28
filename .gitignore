@@ -41,3 +41,6 @@ venv/
 
 # Overnight queue files & local-only full plan
 production/overnight/
+
+# 史書原文（考據比對用，公有領域，可重抓）
+research/sources/

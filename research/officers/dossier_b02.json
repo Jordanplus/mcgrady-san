@@ -2334,26 +2334,26 @@
    },
    "abilities": {
     "lea": {
-     "low": 10,
-     "high": 18,
+     "low": 30,
+     "high": 38,
      "evidence": "不足",
-     "default_role": "其他",
+     "default_role": "文臣",
      "reason_zh": "史料沒有足以判斷統兵的記載，照預設。",
      "cites": []
     },
     "war": {
-     "low": 15,
-     "high": 23,
+     "low": 25,
+     "high": 33,
      "evidence": "不足",
-     "default_role": "其他",
+     "default_role": "文臣",
      "reason_zh": "史料沒有足以判斷個人勇武的記載，照預設。",
      "cites": []
     },
     "int": {
-     "low": 55,
-     "high": 63,
+     "low": 62,
+     "high": 70,
      "evidence": "不足",
-     "default_role": "其他",
+     "default_role": "文臣",
      "reason_zh": "史料沒有足以判斷謀略判斷的記載，照預設。",
      "cites": []
     },
@@ -2375,7 +2375,7 @@
      "low": 50,
      "high": 58,
      "evidence": "不足",
-     "default_role": "其他",
+     "default_role": "文臣",
      "reason_zh": "史料沒有足以判斷待人帶人的記載，照預設。",
      "cites": []
     }
@@ -3286,8 +3286,8 @@
      ]
     },
     "cha": {
-     "low": 64,
-     "high": 72,
+     "low": 69,
+     "high": 77,
      "evidence": "正史",
      "reason_zh": "清廉守禮，世人敬重。",
      "cites": [
@@ -3297,7 +3297,23 @@
        "quote": "簞食縕袍，不營資產，世以此重之",
        "layer": "正文"
       }
-     ]
+     ],
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       64,
+       72
+      ],
+      "bonus": 5,
+      "cites": [
+       {
+        "book": "js",
+        "vol": "033",
+        "quote": "有姿望，動必循禮",
+        "layer": "正文"
+       }
+      ]
+     }
     }
    },
    "skills": [],
@@ -4329,8 +4345,8 @@
      ]
     },
     "cha": {
-     "low": 64,
-     "high": 72,
+     "low": 79,
+     "high": 87,
      "evidence": "正史",
      "reason_zh": "以威德服人，但早年有好色薄行之譏。",
      "cites": [
@@ -4346,7 +4362,23 @@
        "quote": "宣帝聞苞好色薄行",
        "layer": "正文"
       }
-     ]
+     ],
+     "looks": {
+      "grade": "絕色",
+      "base": [
+       64,
+       72
+      ],
+      "bonus": 15,
+      "cites": [
+       {
+        "book": "js",
+        "vol": "033",
+        "quote": "石仲容，姣無雙",
+        "layer": "正文"
+       }
+      ]
+     }
     }
    },
    "skills": [

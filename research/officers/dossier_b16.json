@@ -1153,7 +1153,14 @@
    "native_place": {
     "text": "河內郡溫縣（司馬氏，本傳未另記籍貫）",
     "city_id": "luoyang",
-    "cites": []
+    "cites": [
+     {
+      "book": "js",
+      "vol": "001",
+      "quote": "河內溫縣孝敬里人，姓司馬氏",
+      "layer": "正文"
+     }
+    ]
    },
    "historicity": "正史",
    "factions": [
@@ -1602,8 +1609,8 @@
      ]
     },
     "cha": {
-     "low": 76,
-     "high": 84,
+     "low": 81,
+     "high": 89,
      "evidence": "正史",
      "reason_zh": "不揭人短，祿賜散給族人，司馬昭稱為人之領袖。",
      "cites": [
@@ -1619,7 +1626,23 @@
        "quote": "魏舒堂堂，人之領袖也",
        "layer": "正文"
       }
-     ]
+     ],
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       76,
+       84
+      ],
+      "bonus": 5,
+      "cites": [
+       {
+        "book": "js",
+        "vol": "041",
+        "quote": "姿望秀偉",
+        "layer": "正文"
+       }
+      ]
+     }
     }
    },
    "skills": [
@@ -4551,8 +4574,8 @@
      ]
     },
     "cha": {
-     "low": 84,
-     "high": 92,
+     "low": 88,
+     "high": 96,
      "evidence": "正史",
      "reason_zh": "寬厚清通、周濟貧乏，也愛取人珍玩。",
      "cites": [
@@ -4574,7 +4597,29 @@
        "quote": "便以施諸窮乏",
        "layer": "正文"
       }
-     ]
+     ],
+     "looks": {
+      "grade": "貌美",
+      "base": [
+       84,
+       92
+      ],
+      "bonus": 4,
+      "cites": [
+       {
+        "book": "js",
+        "vol": "035",
+        "quote": "容儀俊爽",
+        "layer": "正文"
+       },
+       {
+        "book": "js",
+        "vol": "035",
+        "quote": "時人謂之「玉人」",
+        "layer": "正文"
+       }
+      ]
+     }
     }
    },
    "skills": [
@@ -5356,7 +5401,14 @@
    "native_place": {
     "text": "涼州一帶（本語料稱「虜帥」「羌虜」，通說為河西鮮卑）",
     "city_id": "xiliang",
-    "cites": []
+    "cites": [
+     {
+      "book": "js",
+      "vol": "003",
+      "quote": "虜帥樹機能攻陷涼州",
+      "layer": "正文"
+     }
+    ]
    },
    "historicity": "正史",
    "factions": [

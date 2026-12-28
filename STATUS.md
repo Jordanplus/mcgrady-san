@@ -62,6 +62,11 @@
 | P-Q6 女性用名 | 只要查得到名字的線索就用名字，並標明出處；「黃月英」保留 | 同上。使用者原文：「女性在那時空背景大多沒有名字留下，因此針對女性只要有蛛絲馬跡的都用名字」 |
 | P-Q7 其餘考據的分工 | S、A 級初稿用 Opus，B 級用 Sonnet 並先試跑兩份，全部由 Opus 反向查證；傳說人物只收有古籍出處的 10 位女性。B 級試跑未過門檻（2.0 倍），改為每份各配一位 Opus 逐條查證後續做 | `.claude/skills/llm-task-dispatch/`。使用者原文：「除了黃月英，其他都照建議」；「按照建議」 |
 | P-Q3 史料不足的能力 | 依身分給較低的預設值，並標明「不足」 | 同上；定案數值時套用 |
+| P-Q8 修正名媛資料的史實錯誤 | 照勘誤表修正說明、頭銜與史實分級；不動 id、數值與機制 | `data/consorts/`、`docs/PRINCESSES_REGISTRY.md`、`docs/FAMOUS_BEAUTIES_REGISTRY.md`。P-Q8 到 P-Q12 的使用者原文：「好」（回覆「這 5 題都照建議做嗎」） |
+| P-Q9 名媛顯示名稱 | 甄姬、甘夫人、糜夫人改為甄宓、甘梅、糜綠筠；其他照舊。資料檔沒有別名欄，舊稱寫在說明裡 | 同上 |
+| P-Q10 美貌算不算魅力 | 算，男女同一標準：絕色加 15、貌美加 5，上限 96，並註明因外貌 | 考據檔的 `abilities.cha.looks`；規則在 `research/officers/README.md`。遊戲數值未動 |
+| P-Q11 評分標準統一 | 皇帝與宗室男性史料不足時一律用文臣預設；占卜特技要有本人實際占驗；只管家事不算政治 | 已改 22 位；反向查證後同規則再改 4 位（司馬徽移除占卜，孫尚香政治、曹昂與孫慮改預設）。規則同上 |
+| P-Q12 保存原文與檢查程式 | 程式進 repo；史書原文留在專案資料夾，不上傳 GitHub | `research/officers/check_dossier.py`、`research/sources/`（gitignore） |
 
 ---
 
@@ -212,4 +217,4 @@
 - **2026-12-28（1a 第一晚）**：完成 `P1-0` 橋接探針、`P1-1` 資料載入器、`P1-2` 六邊形與 A\* 尋路；`tools/check.sh` 加上 Rust 與橋接檢查並改為平行執行。
 - **2026-12-28（A5、A6、A12、A9 第 1 項）**：新增 1a 規則文件 [docs/BATTLE_RULES_1A.md](docs/BATTLE_RULES_1A.md) 與虎牢關編制檔；驗證器改為掃描整個目錄並檢查欄位名稱、範圍與跨欄位一致性，反向測試增為 85 種；`check.sh` 檢查 core 的相依樹不含 Godot。4 個獨立代理反向驗證後已修正；`P1-3a` 動工前的 R-Q2、R-Q3、R-Q4 已裁決。
 - **2026-12-28（人物考究第一批）**：從《三國志》含裴注、《後漢書》、《三國演義》整理約 1,778 人的名冊與 40 位完整考據，存於 `research/officers/`，報告見 [docs/reviews/2026-12-28_officer_batch1.html](docs/reviews/2026-12-28_officer_batch1.html)。
-- **2026-12-28（人物考究完成）**：S、A、B 級 821 位（女性 74 位）全部完成考據並經反向查證；名冊 1,935 人，其中 C 級 1,114 人只留名冊。遊戲資料未更動。總報告與待裁決 P-Q8–P-Q12 見 [docs/reviews/2026-12-28_officer_research_report.html](docs/reviews/2026-12-28_officer_research_report.html)。
+- **2026-12-28（人物考究完成）**：S、A、B 級 821 位（女性 74 位）全部完成考據並經反向查證；名冊 1,935 人，其中 C 級 1,114 人只留名冊。遊戲資料只改了名媛的名字、說明與史實分級。總報告與 P-Q8–P-Q12 裁決結果見 [docs/reviews/2026-12-28_officer_research_report.html](docs/reviews/2026-12-28_officer_research_report.html)。
