@@ -1,6 +1,6 @@
 # 寫實美術生產管線規格（ART_PIPELINE）
 
-> 串接本機 **`~/Gemini/Image-gen`** 與 **Blender 5.2.2 LTS**，在 **Apple M4 / 24 GB** 硬體與 **商用授權合規** 前提下，建立可批次擴充的東漢末年寫實厚塗美術管線。
+> 串接本機 **`~/Gemini/Image-gen`** 與 **Blender 5.2.2 LTS**，在 **Apple M4 / 24 GB** 硬體與 **商用授權合規** 前提下，建立可批次擴充的東漢末年寫實美術管線（人物畫風見 3.1「史詩電影」）。
 
 ---
 
@@ -36,10 +36,17 @@
 
 > **原則**：一律使用完整英文成圖描述（取景、人物、漢末服裝、光線、背景）；**避免比喻詞彙**（模型會把比喻畫成實物）。
 
-### 3.1 武將立繪範本（`klein-4b` / `Juggernaut XL`）
+### 3.1 人物立繪範本：「史詩電影」畫風（ADR-018，`flux3-klein`）
+
+可執行的版本在 [`tools/gen_portrait_probe.py`](../tools/gen_portrait_probe.py)（共用畫風 `STYLE`＋每人一段描述），改提示詞以腳本為準：
 ```text
-Realistic historical oil-painted portrait of a Chinese general from the late Eastern Han Dynasty (c. 200 AD), {age} years old male, {face_and_beard_description}, wearing authentic Han dynasty lamellar iron armor (zhajia) with dark bronze fastenings over a deep {faction_color} silk robe, stern dignified expression, half-body waist-up framing facing slightly right, dramatic chiaroscuro warm lantern side lighting, soft muted misty battlefield tent background, fine brushstroke texture, highly detailed skin pores and weathered metal patina, no text, no watermark, no modern elements
+Epic cinematic key art for a historical war game set in China at the end of the Eastern Han dynasty, highly detailed digital painting, vivid saturated colours, a bright rim of light around the figure, wind-blown cloth, dynamic diagonal composition, low camera angle. The figure is shown from the thighs up and fills most of the picture, the face large, sharp and clearly lit. {服裝與配件} {動作與兵器} {年齡、臉、鬍鬚、眼神} Behind him/her {該人物專屬的場景與光線}
 ```
+
+- **每人要不同**：各有主色、動作與場景，不可以六個人同一套盔甲、同一個站姿。
+- **依據**：外貌、服裝、兵器取自 `research/officers/` 的 `art_brief`；用到演義的（關羽紅臉、諸葛亮羽扇）在腳本註明。
+- **寫法**：不寫否定句（模型沒有負面提示詞）、不寫比喻、不寫人名；旗幟寫明 plain，免得長出亂碼字；特徵寫得太重會被畫成誇張版（「長耳垂」畫成垂到下巴、「紅臉」連手一起紅）。
+- **審圖**：兵器有沒有斷開或兩頭都是刃、手指、耳朵、盔甲甲片、時代穿幫（帽翅、日式甲、摺扇）。
 
 ### 3.2 寶物靜物範本
 ```text

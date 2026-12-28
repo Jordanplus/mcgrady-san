@@ -125,8 +125,5 @@ $$\text{ChildStat} = \text{clamp}\Big(\text{round}\big(0.45 \times \text{FatherS
 
 - **存放路徑**：`game/assets/consorts/{consort_id}.png`（`768×1024` PNG）
 - **授權把關**：一律經 `klein-4b`（Apache-2.0）或 `Juggernaut XL`（創作免授權）產出；嚴禁非商用權重。
-- **美術風格基調**：東漢末年典雅寫實厚塗油畫風、嚴守漢代深衣／曲裾／步搖／發髻歷史考據，端莊大氣。
-- **Prompt 範本**：
-```text
-Realistic historical oil-painted portrait of a dignified noblewoman from the late Eastern Han Dynasty (c. 200 AD), an adult Chinese woman in her twenties or older, {facial_and_hair_description}, wearing authentic Han dynasty layered silk shenyi robe in muted {color_palette} with delicate embroidered collar and gold hairpins (buyao), serene poised expression, half-body waist-up framing inside a warmly lit wooden palace chamber with paper screen lanterns and distant courtyard garden, fine brushstroke texture, natural skin pores, classical museum oil painting feel, no text, no watermark, no modern makeup
-```
+- **美術風格基調**：與武將立繪同為「史詩電影」畫風（ADR-018，見 `ART_PIPELINE.md` 3.1）、嚴守漢代深衣／曲裾／步搖／發髻歷史考據，端莊大氣。
+- **Prompt 範本**：沿用 `ART_PIPELINE.md` 3.1 的共用畫風；實例見 [`tools/gen_portrait_probe.py`](../tools/gen_portrait_probe.py) 的 `sun_shangxiang`。一律寫明成年年齡，穿完整漢代服裝。
