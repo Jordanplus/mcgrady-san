@@ -28807,9 +28807,11 @@
    ]
   },
   {
-   "name_zh": "黃氏",
+   "name_zh": "黃月英",
    "same_name": false,
-   "aliases": [],
+   "aliases": [
+    "黃氏"
+   ],
    "courtesy_zh": null,
    "gender": "F",
    "faction": "蜀漢",
@@ -28842,7 +28844,8 @@
      "quote": "其母黃氏，即黃承彥之女也"
     }
    ],
-   "rid": "r0621"
+   "rid": "r0621",
+   "name_source": "後世戲曲，目前最早查到 1960 年京劇《初出茅廬》；史書沒有留下名字"
   },
   {
    "name_zh": "諸葛尚",
@@ -72784,10 +72787,12 @@
    "rid": "r1931"
   },
   {
-   "name_zh": "關氏",
+   "name_zh": "關銀屏",
    "same_name": false,
    "aliases": [
-    "關羽之女"
+    "關氏",
+    "關羽之女",
+    "關三小姐"
    ],
    "courtesy_zh": null,
    "gender": "F",
@@ -72820,7 +72825,258 @@
      "quote": "吾虎女安肯嫁犬子乎"
     }
    ],
-   "rid": "r1932"
+   "rid": "r1932",
+   "name_source": "民間傳說，目前最早追到 1986 年《三國外傳》（二手轉述，待查更早出處）；史書沒有留下名字"
+  },
+  {
+   "name_zh": "鮑三娘",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "蜀漢",
+   "roles": [
+    "傳說人物"
+   ],
+   "tier": "B",
+   "historicity": "傳說人物",
+   "sources": [
+    {
+     "book": "folk",
+     "vol": "鮑三娘"
+    }
+   ],
+   "summary_zh": "鮑家莊莊主鮑凱的女兒，立牌聲明打贏她的人才能娶她。她和花關索",
+   "cites": [],
+   "mode_availability": [
+    "classic_pk"
+   ],
+   "rid": "r1933"
+  },
+  {
+   "name_zh": "王桃",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "蜀漢",
+   "roles": [
+    "傳說人物"
+   ],
+   "tier": "B",
+   "historicity": "傳說人物",
+   "sources": [
+    {
+     "book": "folk",
+     "vol": "王桃"
+    }
+   ],
+   "summary_zh": "王令公的女兒，和王悅一起占據蘆塘寨、統領五萬兵。花關索西行認",
+   "cites": [],
+   "mode_availability": [
+    "classic_pk"
+   ],
+   "rid": "r1934"
+  },
+  {
+   "name_zh": "王悅",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "蜀漢",
+   "roles": [
+    "傳說人物"
+   ],
+   "tier": "B",
+   "historicity": "傳說人物",
+   "sources": [
+    {
+     "book": "folk",
+     "vol": "王悅"
+    }
+   ],
+   "summary_zh": "王桃的妹妹，和姐姐同守蘆塘寨。王桃落敗後她評估難以支撐，選擇",
+   "cites": [],
+   "mode_availability": [
+    "classic_pk"
+   ],
+   "rid": "r1935"
+  },
+  {
+   "name_zh": "胡金定",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "蜀漢",
+   "roles": [
+    "傳說人物"
+   ],
+   "tier": "B",
+   "historicity": "傳說人物",
+   "sources": [
+    {
+     "book": "folk",
+     "vol": "胡金定"
+    }
+   ],
+   "summary_zh": "關羽之妻、關索之母。劉關張結義時約定互除家累，張飛到關家動手",
+   "cites": [],
+   "mode_availability": [
+    "classic_pk"
+   ],
+   "rid": "r1936"
+  },
+  {
+   "name_zh": "諸葛果",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "蜀漢",
+   "roles": [
+    "傳說人物"
+   ],
+   "tier": "B",
+   "historicity": "傳說人物",
+   "sources": [
+    {
+     "book": "folk",
+     "vol": "諸葛果"
+    }
+   ],
+   "summary_zh": "諸葛亮的女兒。相傳她在成都宅中乘雲升仙，後人立祠祭祀；唐天寶",
+   "cites": [],
+   "mode_availability": [
+    "classic_pk"
+   ],
+   "rid": "r1937"
+  },
+  {
+   "name_zh": "成公知瓊",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "曹魏",
+   "roles": [
+    "傳說人物"
+   ],
+   "tier": "B",
+   "historicity": "傳說人物",
+   "sources": [
+    {
+     "book": "folk",
+     "vol": "成公知瓊"
+    }
+   ],
+   "summary_zh": "自稱天上玉女，奉命下嫁曹魏濟北郡的小吏弦超。她贈詩、注《易》",
+   "cites": [],
+   "mode_availability": [
+    "classic_pk"
+   ],
+   "rid": "r1938"
+  },
+  {
+   "name_zh": "樊夫人",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "東吳",
+   "roles": [
+    "傳說人物"
+   ],
+   "tier": "B",
+   "historicity": "傳說人物",
+   "sources": [
+    {
+     "book": "folk",
+     "vol": "樊夫人"
+    }
+   ],
+   "summary_zh": "上虞縣令劉綱的妻子，夫妻都會道術。兩人比試時丈夫放火她就滅火",
+   "cites": [],
+   "mode_availability": [
+    "classic_pk"
+   ],
+   "rid": "r1939"
+  },
+  {
+   "name_zh": "東陵聖母",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "東吳",
+   "roles": [
+    "傳說人物"
+   ],
+   "tier": "B",
+   "historicity": "傳說人物",
+   "sources": [
+    {
+     "book": "folk",
+     "vol": "東陵聖母"
+    }
+   ],
+   "summary_zh": "廣陵海陵人，嫁給杜氏，跟劉綱學道，常外出替人治病。丈夫不信，",
+   "cites": [],
+   "mode_availability": [
+    "classic_pk"
+   ],
+   "rid": "r1940"
+  },
+  {
+   "name_zh": "薛靈芸",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "曹魏",
+   "roles": [
+    "傳說人物"
+   ],
+   "tier": "B",
+   "historicity": "傳說人物",
+   "sources": [
+    {
+     "book": "folk",
+     "vol": "薛靈芸"
+    }
+   ],
+   "summary_zh": "常山人，亭長之女，家貧，夜裡和鄰婦一起績麻。被選入曹丕宮中，",
+   "cites": [],
+   "mode_availability": [
+    "classic_pk"
+   ],
+   "rid": "r1941"
+  },
+  {
+   "name_zh": "趙夫人",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "東吳",
+   "roles": [
+    "傳說人物"
+   ],
+   "tier": "B",
+   "historicity": "傳說人物",
+   "sources": [
+    {
+     "book": "folk",
+     "vol": "趙夫人"
+    }
+   ],
+   "summary_zh": "孫權的夫人，傳為趙達之妹。孫權想要一張山川軍陣圖，她改用刺繡",
+   "cites": [],
+   "mode_availability": [
+    "classic_pk"
+   ],
+   "rid": "r1942"
   }
  ]
 }
