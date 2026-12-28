@@ -212,3 +212,4 @@
 - **2026-12-28（1a 第一晚）**：完成 `P1-0` 橋接探針、`P1-1` 資料載入器、`P1-2` 六邊形與 A\* 尋路；`tools/check.sh` 加上 Rust 與橋接檢查並改為平行執行。
 - **2026-12-28（A5、A6、A12、A9 第 1 項）**：新增 1a 規則文件 [docs/BATTLE_RULES_1A.md](docs/BATTLE_RULES_1A.md) 與虎牢關編制檔；驗證器改為掃描整個目錄並檢查欄位名稱、範圍與跨欄位一致性，反向測試增為 85 種；`check.sh` 檢查 core 的相依樹不含 Godot。4 個獨立代理反向驗證後已修正；`P1-3a` 動工前的 R-Q2、R-Q3、R-Q4 已裁決。
 - **2026-12-28（人物考究第一批）**：從《三國志》含裴注、《後漢書》、《三國演義》整理約 1,778 人的名冊與 40 位完整考據，存於 `research/officers/`，報告見 [docs/reviews/2026-12-28_officer_batch1.html](docs/reviews/2026-12-28_officer_batch1.html)。
+- **2026-12-28（人物考究完成）**：S、A、B 級 821 位（女性 74 位）全部完成考據並經反向查證；名冊 1,935 人，其中 C 級 1,114 人只留名冊。遊戲資料未更動。總報告與待裁決 P-Q8–P-Q12 見 [docs/reviews/2026-12-28_officer_research_report.html](docs/reviews/2026-12-28_officer_research_report.html)。
