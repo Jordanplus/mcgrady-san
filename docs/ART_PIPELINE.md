@@ -40,9 +40,10 @@
 
 可執行的版本在 [`tools/gen_portrait_probe.py`](../tools/gen_portrait_probe.py)（共用畫風 `STYLE`＋每人一段描述），改提示詞以腳本為準：
 ```text
-Epic cinematic key art for a historical war game set in China at the end of the Eastern Han dynasty, highly detailed digital painting, vivid saturated colours, a bright rim of light around the figure, wind-blown cloth, dynamic diagonal composition, low camera angle. The figure is shown from the thighs up and fills most of the picture, the face large, sharp and clearly lit. {服裝與配件} {動作與兵器} {年齡、臉、鬍鬚、眼神} Behind him/her {該人物專屬的場景與光線} The face is brightly and evenly lit by a large soft light from the front, like a studio beauty light: both cheeks, the forehead, the eye sockets and the neck are equally bright, clear luminous skin with gentle low-contrast shading, bright catchlights in both eyes. The face is the brightest part of the figure.
+Epic cinematic key art for a historical war game set in China at the end of the Eastern Han dynasty, highly detailed digital painting, vivid saturated colours, a bright rim of light around the figure, wind-blown cloth, dynamic diagonal composition, camera at chest height. The figure is shown from the thighs up with realistic adult anatomy, a tall body and a head in natural lifelike proportion, the face sharp and finely detailed. {表情：眉、眼、嘴、視線} {年齡、臉型、鬍鬚} {該身分的服裝與頭飾} {一個動作與兵器} Behind him/her {該人物專屬的場景與光線} The expression is restrained, dignified and lifelike, like a serious historical film: the emotion is carried by the eyes and brows. Natural realistic facial features and skin texture. Bright soft light from the front fills the whole face, both cheeks and the eye sockets are clearly lit, bright catchlights in both eyes.
 ```
 
+- **依身分分造型與臉型、依年齡定鬍鬚、表情收斂但有神**（ADR-020）：見 [PORTRAIT_ARCHETYPES.md](PORTRAIT_ARCHETYPES.md)。
 - **每人要不同**：各有主色、動作與場景，不可以六個人同一套盔甲、同一個站姿。
 - **臉部打光**：臉上陰影不可太多。逆光只用在輪廓與背景，臉另外打正面柔光，這段放在提示詞最後。
 - **兵器以演義為準**（ADR-019）：演義只寫名稱、重量或長度的，刃形採後世通行畫法。鎧甲與衣服維持漢末。

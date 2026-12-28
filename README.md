@@ -138,6 +138,7 @@ python3 tools/sync_art_from_imagegen.py --dry-run
 - 資料結構與 ER Diagram：[docs/DATA_SCHEMA.md](docs/DATA_SCHEMA.md)
 - 16:9 Retina 介面線框圖：[docs/UI_WIREFRAMES.md](docs/UI_WIREFRAMES.md)
 - 寫實美術生產管線：[docs/ART_PIPELINE.md](docs/ART_PIPELINE.md)
+- 立繪依身分分造型與表情：[docs/PORTRAIT_ARCHETYPES.md](docs/PORTRAIT_ARCHETYPES.md)
 - 動態四季交響配樂與語音管線：[docs/AUDIO_PIPELINE.md](docs/AUDIO_PIPELINE.md)
 - 擴充陣型考據提案：[docs/EXTRA_FORMATIONS_RESEARCH.md](docs/EXTRA_FORMATIONS_RESEARCH.md)
 - 內廷後宮與王朝血脈傳承：[docs/HAREM_DYNASTY_SYSTEM.md](docs/HAREM_DYNASTY_SYSTEM.md)
