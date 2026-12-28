@@ -85,13 +85,13 @@ mcgrady-san/
 │   ├── battle_maps/                 # Pointy-Top 六邊形戰場地圖（含洛陽・虎牢關 MVP）
 │   ├── battle_setups/               # 對戰編制（雙方武將、兵力、陣型與部署）
 │   └── events/                      # 歷史事件觸發器與效果定義
-├── rust/                            # Rust 核心模擬與 GDExtension 橋接（已有資料載入、尋路與橋接探針）
+├── rust/                            # Rust 核心模擬與 GDExtension 橋接（已有資料載入、尋路、移動指令與橋接）
 │   ├── mcgrady-san-core/            # 純 Rust crate（確定性模擬 / Rayon AI / serde / cargo test）
 │   │   └── src/                     # grid / battle / strategic / duel / dynasty / ai / replay / events / data
 │   └── mcgrady-san-gdext/           # godot-rust (gdext v0.5.4+) 薄型橋接層
-├── game/                            # Godot 表現層專案根目錄（目前只有 project.godot，其餘規劃中）
+├── game/                            # Godot 表現層專案根目錄（目前只有 2D 除錯棋盤，其餘規劃中）
 │   ├── project.godot                # macOS Metal Forward+ / HiDPI 設定
-│   ├── scenes/                      # Godot 視覺場景層（main_menu/world_map/battle/duel/ui）
+│   ├── scenes/                      # Godot 視覺場景層（已有 debug_board；main_menu/world_map/battle/duel/ui 規劃中）
 │   ├── shaders/                     # 四季地形混色、水體與柔和六邊形投影 Shader
 │   ├── assets/                      # portraits / consorts / events / treasures / models / textures / audio
 │   └── tests/                       # 表現層整合測試
@@ -107,19 +107,22 @@ mcgrady-san/
 
 ## 快速開始
 
-> 目前在 **Phase 1a**（規劃與資料驗證已就緒，Phase 0 只剩美術定妝測試；Rust 資料載入、六邊形尋路與 Godot 橋接探針已完成）。
+> 目前在 **Phase 1a**（Phase 0 已完成；Rust 資料載入、六邊形尋路、Godot 橋接探針與 2D 棋盤第一段「看與移動」已完成，還不能戰鬥）。
 
 ```bash
 # 1. 驗證所有 JSON 資料、外鍵參照與 47 城雙向連通圖
 python3 tools/validate_data.py
 
-# 2. 一鍵檢查：資料、反向測試、文件連結、Rust、Godot 匯入（沒裝的會標 SKIP）
+# 2. 一鍵檢查：資料、反向測試、文件連結、Rust、Godot 匯入與 2D 棋盤（沒裝的會標 SKIP）
 tools/check.sh
 
 # 3. 開啟 Godot 編輯器（macOS）
 ~/Applications/Godot.app/Contents/MacOS/Godot --editor --path game
 
-# 4. 預覽同步離線美術資產（乾跑模式）
+# 4. 執行 2D 除錯棋盤（要先跑過第 2 步，編好 Rust 動態庫）
+~/Applications/Godot.app/Contents/MacOS/Godot --path game
+
+# 5. 預覽同步離線美術資產（乾跑模式）
 python3 tools/sync_art_from_imagegen.py --dry-run
 ```
 

@@ -2,7 +2,7 @@
 
 mod path;
 
-use serde::{Deserialize, Deserializer};
+use serde::{Deserialize, Deserializer, Serialize, Serializer};
 
 pub use path::{MoveQuery, Path, Reach, find_path, reachable};
 
@@ -41,6 +41,12 @@ impl<'de> Deserialize<'de> for Cell {
     }
 }
 
+impl Serialize for Cell {
+    fn serialize<S: Serializer>(&self, s: S) -> Result<S::Ok, S::Error> {
+        [self.x, self.y].serialize(s)
+    }
+}
+
 /// Axial 座標；Cube 的第三軸 `s = -q - r`。
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub struct Hex {
@@ -74,7 +80,7 @@ impl Hex {
 }
 
 /// 6 個方向，順序與 `constants.json` 的 `battle.directions` 相同（逆時針）。
-#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Deserialize)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Deserialize, Serialize)]
 pub enum Direction {
     E,
     #[serde(rename = "NE")]

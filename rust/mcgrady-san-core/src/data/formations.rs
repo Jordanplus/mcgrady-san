@@ -1,6 +1,6 @@
 use std::collections::BTreeSet;
 
-use serde::{Deserialize, Deserializer};
+use serde::{Deserialize, Deserializer, Serialize};
 
 use super::battle_map::Terrain;
 use super::{LoadError, SchemaV1, ensure, parse};
@@ -22,7 +22,7 @@ impl TerrainType {
     pub const ALL: [Self; 4] = [Self::Plain, Self::Mountain, Self::Water, Self::Hybrid];
 }
 
-#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Deserialize)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Deserialize, Serialize)]
 #[serde(rename_all = "snake_case")]
 pub enum FormationId {
     ZhuiXing,

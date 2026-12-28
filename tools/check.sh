@@ -58,6 +58,12 @@ check_bridge() {
   if grep -q "ERROR:" <<<"$log" || ! grep -q "BRIDGE_PROBE PASS" <<<"$log"; then echo "$log"; return 1; fi
   echo "Rust 動態庫已載入，1 條通過"
 }
+# 載入場景並模擬滑鼠點擊；GDScript 的語法與執行錯誤也會在這裡出現。
+check_board() {
+  local log
+  log=$(perl -e 'alarm 60; exec @ARGV' "$godot" --headless --path game --script res://tests/debug_board_check.gd 2>&1) || { echo "$log"; echo "2D 棋盤驗證失敗或超過 60 秒"; return 1; }
+  if grep -q "ERROR:" <<<"$log" || ! grep "DEBUG_BOARD PASS" <<<"$log"; then echo "$log"; return 1; fi
+}
 check_godot_all() {
   cargo build --manifest-path "$manifest" -p mcgrady-san-gdext 2>&1 || return 1
   # 全新快取時，Godot 4.6.3 在匯入途中才發現擴充會於收尾崩潰（signal 11）；先登錄，讓它啟動時就載入。
@@ -66,6 +72,7 @@ check_godot_all() {
   fi
   check_godot >"$tmp/import" 2>&1 || { cat "$tmp/import"; return 1; }
   check_bridge || return 1
+  check_board || return 1
 }
 
 step "資料驗證" python3 tools/validate_data.py
@@ -80,9 +87,9 @@ else
   skip "Rust" "這台沒裝 cargo"
 fi
 if [ -n "$godot" ] && command -v cargo >/dev/null; then
-  step "Godot 匯入與橋接探針" check_godot_all
+  step "Godot 匯入、橋接與 2D 棋盤" check_godot_all
 else
-  skip "Godot 匯入與橋接探針" "需要 Godot 與 cargo"
+  skip "Godot 匯入、橋接與 2D 棋盤" "需要 Godot 與 cargo"
 fi
 
 passed=0; failed=0

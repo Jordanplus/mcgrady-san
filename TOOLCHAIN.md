@@ -26,11 +26,14 @@
 # 資料完整性驗證（修改 data/ 後必跑）
 python3 tools/validate_data.py
 
-# 一鍵檢查（提交前必跑；含 Godot 匯入）
+# 一鍵檢查（提交前必跑；含 Godot 匯入與 2D 棋盤）
 tools/check.sh
 
 # Godot 4.6.3 開啟編輯器
 ~/Applications/Godot.app/Contents/MacOS/Godot --editor --path game
+
+# 執行 2D 除錯棋盤（要先編好 Rust 動態庫，跑過 tools/check.sh 即可）
+~/Applications/Godot.app/Contents/MacOS/Godot --path game
 
 # 預覽美術同步（乾跑）
 python3 tools/sync_art_from_imagegen.py --dry-run

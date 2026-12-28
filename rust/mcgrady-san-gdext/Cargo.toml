@@ -10,3 +10,6 @@ crate-type = ["cdylib"]
 
 [dependencies]
 godot = { version = "=0.5.6", features = ["api-4-6"] }
+mcgrady-san-core = { path = "../mcgrady-san-core" }
+serde = "1"
+serde_json = "1"

@@ -119,6 +119,9 @@ name = "mcgrady-san-gdext"
 version = "0.1.0"
 dependencies = [
  "godot",
+ "mcgrady-san-core",
+ "serde",
+ "serde_json",
 ]
 
 [[package]]

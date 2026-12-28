@@ -6,6 +6,7 @@ config_version=5
 [application]
 
 config/name="mcgrady-san"
+run/main_scene="res://scenes/debug_board/debug_board.tscn"
 config/features=PackedStringArray("4.6", "Forward Plus")
 
 [display]

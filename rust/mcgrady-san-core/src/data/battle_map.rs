@@ -1,13 +1,13 @@
 use std::collections::BTreeMap;
 
-use serde::Deserialize;
+use serde::{Deserialize, Serialize};
 
 use super::battle_rules::Side;
 use super::constants::GridType;
 use super::{LoadError, SchemaV1, ensure, parse};
 use crate::grid::Cell;
 
-#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Deserialize)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Deserialize, Serialize)]
 #[serde(rename_all = "snake_case")]
 pub enum Terrain {
     Castle,
@@ -33,7 +33,7 @@ impl Terrain {
     ];
 }
 
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Deserialize)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Deserialize, Serialize)]
 #[serde(rename_all = "snake_case")]
 pub enum StructureKind {
     MainCastle,
@@ -42,7 +42,7 @@ pub enum StructureKind {
     Pass,
 }
 
-#[derive(Debug, Clone, Deserialize)]
+#[derive(Debug, Clone, Deserialize, Serialize)]
 #[serde(deny_unknown_fields)]
 pub struct Structure {
     #[serde(rename = "type")]
@@ -167,6 +167,11 @@ impl BattleMap {
 
     pub fn terrain(&self, c: Cell) -> Option<Terrain> {
         self.index(c).map(|i| self.terrain[i])
+    }
+
+    /// 全圖地形，由左到右、由上到下。
+    pub fn terrain_cells(&self) -> &[Terrain] {
+        &self.terrain
     }
 
     pub fn main_castle(&self) -> Cell {
