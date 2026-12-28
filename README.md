@@ -73,6 +73,7 @@ mcgrady-san/
 │   ├── UNITS_AND_ELITES.md          # 兵種系統方案 B（4 基礎兵科 + 12 地域精銳）
 │   ├── AI_ARCHITECTURE.md           # 四層次協同 AI、君主人格與無頭壓測規格
 │   └── ENHANCED_SYSTEMS.md          # 迷霧、四季戰術化、重播鏡頭、macOS 原生與終局防疲勞
+├── research/officers/               # 人物考據（名冊與逐條附原文引文的考據檔，不是遊戲資料）
 ├── data/                            # 100% 純資料驅動層（支援 PK 編輯器與 Mod）
 │   ├── schemas/                     # 15 份 JSON Schema 驗證規格
 │   ├── rules/                       # 核心規則真資料（常數/12陣型/4+12兵種/32+4特技/官爵/AI人格）
@@ -97,7 +98,7 @@ mcgrady-san/
 └── tools/
     ├── check.sh                     # 一鍵檢查（提交前必跑）
     ├── validate_data.py             # JSON Schema、外鍵、47 城連通性、戰場地圖驗證器（需 jsonschema）
-    ├── test_validate_data.py        # 驗證器的反向測試（85 種壞法都要抓到）
+    ├── test_validate_data.py        # 驗證器的反向測試（89 種壞法都要抓到）
     ├── check_links.py               # Markdown 本地連結檢查
     └── sync_art_from_imagegen.py    # 離線寫實美術資產同步工具
 ```

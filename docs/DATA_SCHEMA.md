@@ -38,7 +38,7 @@ erDiagram
 | `data/officers/*.json` | `officers.schema.json` | `id` | 武將五圍（`lea` 統帥、`war`、`int`、`pol`、`cha`）、生卒年、陣型清單、6 特技經驗解鎖樹、勇名、`art_profile` |
 | `data/treasures/*.json` | `treasures.schema.json` | `id` | 寶物分類（劍/馬/兵書/醫書/璽）、屬性/單挑/行軍加成 |
 | `data/scenarios/*.json` | `scenarios.schema.json` | `id` | 劇本年月、勢力、君主、名聲、初始城池歸屬與武將分配 |
-| `data/battle_maps/*.json` | `battle_map.schema.json` | `id` | Pointy-Top 六邊形戰場（`width × height` Odd-R 儲存、地形符號表、主城/關隘/兵糧庫、部署點） |
+| `data/battle_maps/*.json` | `battle_map.schema.json` | `id` | Pointy-Top 六邊形戰場（`width × height` Odd-R 儲存、地形符號表、主城/關隘/兵糧庫、部署點；糧庫用 `side` 記所屬方） |
 | `data/battle_setups/*.json` | `battle_setup.schema.json` | `id` | 一場對戰的初始編制：地圖、月份、天候、風向、雙方糧與每隊的武將、兵力、兵科、陣型、朝向、部署格、士氣、訓練、總大將 |
 | `data/events/*.json` | `events.schema.json` | `id` | 歷史事件觸發條件（年份/角色/城池/寶物）與狀態效果清單 |
 | `data/consorts/*.json` | `consorts.schema.json` / `princesses.schema.json` | `id` | 三國著名美女／名媛（24 位）與諸侯公主／郡主（22 位考據資料，合計 46 位），含才學傾向、特技遺傳池與 `art_profile` |

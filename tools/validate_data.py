@@ -456,8 +456,12 @@ def main() -> int:
             bad_chars = set(row) - set(bm["legend"])
             if bad_chars:
                 fail(errors, f"[battle_map] {path.name} 第 {r_idx} 行含未定義地形字元: {bad_chars}")
-        if "granary" not in {s["type"] for s in bm["structures"]}:
-            fail(errors, f"[battle_map] {path.name} 缺少必要設施: granary")
+        for side in ("attacker", "defender"):
+            if not any(s["type"] == "granary" and s.get("side") == side for s in bm["structures"]):
+                fail(errors, f"[battle_map] {path.name} {side} 沒有糧庫")
+        spots = [(s["x"], s["y"]) for s in bm["structures"]]
+        if len(set(spots)) != len(spots):
+            fail(errors, f"[battle_map] {path.name} 有設施在同一格")
         for s in bm["structures"]:
             if not (0 <= s["x"] < w and 0 <= s["y"] < h):
                 fail(errors, f"[battle_map] {path.name} 設施越界: {s}")

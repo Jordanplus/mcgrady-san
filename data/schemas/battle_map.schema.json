@@ -27,10 +27,14 @@
         "required": ["type", "x", "y", "label_zh"],
         "properties": {
           "type": { "enum": ["main_castle", "gate", "granary", "pass"] },
+          "side": { "description": "糧庫屬於哪一方；其他設施不可填", "enum": ["attacker", "defender"] },
           "x": { "type": "integer" },
           "y": { "type": "integer" },
           "label_zh": { "type": "string" }
-        }
+        },
+        "if": { "properties": { "type": { "const": "granary" } } },
+        "then": { "required": ["side"] },
+        "else": { "properties": { "side": false } }
       }
     },
     "deploy_zones": {

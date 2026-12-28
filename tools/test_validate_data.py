@@ -142,6 +142,10 @@ CASES = [
     ("弓矢最短距離大於射程", CONST, lambda d: d["battle"]["archery"].update(min_range=3), "小於 archery.min_range 3"),
     ("傷兵比例合計超過 100%", CONST, lambda d: d["battle"]["wounded"].update(base_percent=66), "傷兵比例合計 101%"),
     ("暫定鍵不存在", CONST, lambda d: d["battle"]["provisional_keys"].append("battle.fire.max_age_dayz"), "battle.fire.max_age_dayz 不存在"),
+    ("糧庫沒寫屬於哪一方", MAP, lambda d: d["structures"][4].pop("side"), "'side' is a required property"),
+    ("關口寫了所屬方", MAP, lambda d: d["structures"][3].update(side="attacker"), "structures/3: False schema does not allow 'attacker'"),
+    ("兩座糧庫同一方", MAP, lambda d: d["structures"][4].update(side="attacker"), "defender 沒有糧庫"),
+    ("兩個設施同一格", MAP, lambda d: d["structures"][4].update(x=10, y=13), "有設施在同一格"),
     ("新增沒有 schema 的資料檔", "rules/mystery.json", lambda d: d.update(x=1), "沒有對應的 schema"),
 ]
 

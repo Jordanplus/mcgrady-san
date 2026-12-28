@@ -294,6 +294,14 @@ fn broken_data_is_rejected() {
     check(map(".S...T.", ".S...T"), "第 2 行長度");
     check(map(r#""height": 16"#, r#""height": 17"#), "height");
     check(map("[17, 5]", "[20, 5]"), "超出地圖");
+    check(
+        map(r#""granary", "side": "defender""#, r#""granary""#),
+        "糧庫 (3, 10) missing field `side`",
+    );
+    check(
+        map(r#""type": "gate""#, r#""type": "gate", "side": "attacker""#),
+        "(10, 13) 不是糧庫，unknown field `side`",
+    );
     check(map(r#""main_castle""#, r#""granary""#), "main_castle");
     check(map(r#""width": 20"#, r#""width": 0"#), "width");
     // 不可先照宣告的寬度配置記憶體
@@ -302,11 +310,17 @@ fn broken_data_is_rejected() {
         "第 0 行長度",
     );
     check(
-        map(r#""type": "granary""#, r#""type": "main_castle""#),
+        map(
+            r#""type": "granary", "side": "defender""#,
+            r#""type": "main_castle""#,
+        ),
         "main_castle",
     );
     check(
-        map(r#""granary", "x": 3"#, r#""granary", "x": 20"#),
+        map(
+            r#""side": "defender", "x": 3"#,
+            r#""side": "defender", "x": 20"#,
+        ),
         "超出地圖",
     );
     check(map("[2, 8]]", "[2, 16]]"), "超出地圖");

@@ -2,6 +2,7 @@ use std::collections::BTreeMap;
 
 use serde::Deserialize;
 
+use super::battle_rules::Side;
 use super::constants::GridType;
 use super::{LoadError, SchemaV1, ensure, parse};
 use crate::grid::Cell;
@@ -46,6 +47,8 @@ pub enum StructureKind {
 pub struct Structure {
     #[serde(rename = "type")]
     pub kind: StructureKind,
+    /// 只有糧庫有，載入時檢查（R-Q2）。
+    pub side: Option<Side>,
     pub x: i32,
     pub y: i32,
     pub label_zh: String,
@@ -138,6 +141,15 @@ impl BattleMap {
             .iter()
             .filter(|s| s.kind == StructureKind::MainCastle);
         ensure(castles.count() == 1, || "main_castle 必須剛好 1 座".into())?;
+        for s in &map.structures {
+            let granary = s.kind == StructureKind::Granary;
+            ensure(s.side.is_some() || !granary, || {
+                format!("糧庫 ({}, {}) missing field `side`", s.x, s.y)
+            })?;
+            ensure(s.side.is_none() || granary, || {
+                format!("({}, {}) 不是糧庫，unknown field `side`", s.x, s.y)
+            })?;
+        }
         Ok(map)
     }
 

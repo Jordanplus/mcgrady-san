@@ -39,8 +39,8 @@
     {"type": "pass", "x": 10, "y": 7, "label_zh": "虎牢關"},
     {"type": "pass", "x": 11, "y": 7, "label_zh": "虎牢關東門"},
     {"type": "gate", "x": 10, "y": 13, "label_zh": "南哨關口"},
-    {"type": "granary", "x": 3, "y": 10, "label_zh": "守軍兵糧庫"},
-    {"type": "granary", "x": 18, "y": 10, "label_zh": "攻軍兵糧庫"}
+    {"type": "granary", "side": "defender", "x": 3, "y": 10, "label_zh": "守軍兵糧庫"},
+    {"type": "granary", "side": "attacker", "x": 18, "y": 10, "label_zh": "攻軍兵糧庫"}
   ],
   "deploy_zones": {
     "attacker": [[17, 5], [18, 6], [17, 7], [18, 8], [17, 9]],
