@@ -1,0 +1,5812 @@
+{
+ "officers": [
+  {
+   "rid": "r0560",
+   "id": "cao_ang",
+   "name_zh": "曹昂",
+   "courtesy_zh": "子脩",
+   "gender": "M",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "沒有生年；只知道弱冠（約二十歲）舉孝廉，年份不明。",
+    "cites": []
+   },
+   "death": {
+    "year": 197,
+    "basis": "記載",
+    "how": "建安二年正月宛城張繡反叛時遇害。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "001",
+      "quote": "二年春正月，公到宛",
+      "layer": "正文"
+     },
+     {
+      "book": "sgz",
+      "vol": "001",
+      "quote": "長子昂、弟子安民遇害",
+      "layer": "正文"
+     }
+    ],
+    "cause_zh": "張繡降而復叛，突襲曹營，戰死。"
+   },
+   "native_place": {
+    "text": "沛國譙縣（從父籍）",
+    "city_id": "qiao",
+    "cites": []
+   },
+   "historicity": "正史",
+   "factions": [
+    {
+     "lord": "曹操",
+     "from": null,
+     "to": 197
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "弱冠時舉孝廉。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "豐愍王昂字子脩。弱冠舉孝廉",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "生母劉夫人早逝，由丁夫人撫養；他死後丁夫人怨曹操，因此被休。曹操臨終時說，若他在地下問母親在哪裡，不知如何回答。（裴注引《魏略》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "劉早終，丁養子脩",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "子脩若問『我母所在』，我將何辭以荅",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": 197,
+     "what_zh": "隨曹操南征張繡，被張繡所害，沒有兒子；黃初二年追封。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "隨太祖南征，爲張繡所害",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "黃初二年追封，諡曰豐悼公",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 197,
+     "what_zh": "裴注引《世語》：他不能騎馬，把馬讓給曹操，曹操因此脫身，他遇害。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "001",
+       "quote": "昂不能騎，進馬於公，公故免，而昂遇害",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "原文沒有寫身高、面貌、鬚髮或衣甲。",
+    "inferred_zh": "二十歲上下的貴公子：清瘦端正、唇上淡髭，穿輕便札甲、戴幘，神情沉穩。裴注說他當時不能騎馬，可畫成徒步牽馬把韁繩交出去的姿態。",
+    "weapon_zh": "佩刀（推想）",
+    "age_stages": [
+     "youth"
+    ],
+    "avoid_zh": "不要畫成老成猛將；不要畫長柄大刀或華麗金甲。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 60,
+     "high": 68,
+     "evidence": "不足",
+     "default_role": "武將",
+     "reason_zh": "沒有帶兵作戰的紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 62,
+     "high": 70,
+     "evidence": "不足",
+     "default_role": "武將",
+     "reason_zh": "沒有個人武勇的紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 45,
+     "high": 53,
+     "evidence": "不足",
+     "reason_zh": "讓馬救父看得出孝與決斷，不是智謀的事例，沒有其他紀錄。",
+     "cites": [],
+     "default_role": "武將"
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "武將",
+     "reason_zh": "沒有治政紀錄。",
+     "cites": []
+    },
+    "cha": {
+     "low": 62,
+     "high": 70,
+     "evidence": "正史",
+     "reason_zh": "危急時捨己救父，且年紀輕輕舉孝廉；事例少，不給太高。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "豐愍王昂字子脩。弱冠舉孝廉",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "001",
+       "quote": "昂不能騎，進馬於公，公故免",
+       "layer": "裴注"
+      }
+     ]
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "yu_lin",
+     "reason_zh": "隨軍南征的步騎主力陣型。"
+    }
+   ],
+   "romance_differences": [
+    "演義第十六回寫他把坐騎讓給曹操後被亂箭射死；正史本文只說遇害，讓馬出自裴注《世語》。"
+   ],
+   "uncertain": [
+    "生年不詳。裴注《世語》說他「不能騎」而讓馬，原因（受傷或病）沒有說明。",
+    "統帥、武力、智力、政治都沒有紀錄，一律用武將預設。",
+    "死地：《武帝紀》在宛，裴注引《魏略》說「子脩亡於穰」，取正文。"
+   ],
+   "omitted_zh": {
+    "other_names": "精簡版省略：遊戲顯示用不到別稱。",
+    "personality": "精簡版省略：可由事蹟看出，不另列。"
+   }
+  },
+  {
+   "rid": "r0561",
+   "id": "cao_yu",
+   "name_zh": "曹宇",
+   "courtesy_zh": "彭祖",
+   "gender": "M",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "沒有生年；建安十六年（211）封都鄉侯，明帝少時與他同住。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "傳中記到景元年間（260 至 264）仍有增邑，景元元年十一月還上表賀冬至，卒年沒有記載。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "004",
+      "quote": "十一月，燕王上表賀冬至，稱臣",
+      "layer": "正文"
+     }
+    ]
+   },
+   "native_place": {
+    "text": "沛國譙縣（從父籍）",
+    "city_id": "qiao",
+    "cites": []
+   },
+   "historicity": "正史",
+   "factions": [
+    {
+     "lord": "曹操",
+     "from": null,
+     "to": 220
+    },
+    {
+     "lord": "曹魏",
+     "from": 220,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": 232,
+     "what_zh": "太和六年改封燕王；明帝小時候與他同住，一向寵愛他。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "太和六年，改封燕王。明帝少與宇同止，常愛異之",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 238,
+     "what_zh": "景初二年十二月（西曆已近 239 年初）明帝病重，拜他為大將軍輔政；受任四天，他堅決推辭，明帝心意也變了，免去其官。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "冬十二月，明帝疾篤，拜宇爲大將軍，屬以後事",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "受署四日，宇深固讓；帝意亦變，遂免宇官",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 238,
+     "what_zh": "劉放、孫資在明帝面前說他自知不堪大任，推薦曹爽代替他。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "014",
+       "quote": "燕王實自知不堪大任故耳",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "014",
+       "quote": "曹爽可代宇不？」放、資因贊成之",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 260,
+     "what_zh": "兒子常道鄉公曹奐繼承大統，即位為魏元帝。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "常道鄕公奐，宇之子，入繼大宗",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "原文沒有寫身高、面貌或鬚髮。",
+    "inferred_zh": "中年宗室藩王：面容溫和、身形略豐，三綹短鬚，戴遠遊冠、穿王侯朝服佩印綬，手持笏板，姿態謙退。",
+    "weapon_zh": "無兵器",
+    "age_stages": [
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要畫甲冑；不要畫成野心家的神情。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 30,
+     "high": 38,
+     "evidence": "不足",
+     "default_role": "文臣",
+     "reason_zh": "沒有帶兵作戰的紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 25,
+     "high": 33,
+     "evidence": "不足",
+     "default_role": "文臣",
+     "reason_zh": "沒有個人武勇的紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 52,
+     "high": 60,
+     "evidence": "正史",
+     "reason_zh": "受任大將軍四日即固讓，被近臣排擠而不能自保。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "受署四日，宇深固讓",
+       "layer": "正文"
+      }
+     ]
+    },
+    "pol": {
+     "low": 45,
+     "high": 53,
+     "evidence": "正史",
+     "reason_zh": "短暫受命輔政，沒有任何施政就辭讓。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "014",
+       "quote": "宇性恭良，陳誠固辭",
+       "layer": "正文"
+      }
+     ]
+    },
+    "cha": {
+     "low": 62,
+     "high": 70,
+     "evidence": "正史",
+     "reason_zh": "性情恭良，受明帝長年親愛。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "014",
+       "quote": "宇性恭良，陳誠固辭",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "明帝少與宇同止，常愛異之",
+       "layer": "正文"
+      }
+     ]
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "藩王守府自保。"
+    }
+   ],
+   "romance_differences": [
+    "演義第一百六回寫曹叡病重時召他為大將軍佐太子攝政，他「恭儉溫和」、堅辭不受，與正史大致相合，但把他誤寫成文帝之子。第一百十四回寫曹奐是他的兒子。"
+   ],
+   "uncertain": [
+    "年份：景初二年十二月換算西曆已在 239 年初；本檔與曹爽考據的事件年不同寫法時，以年號為準，這裡記 238。",
+    "《劉放傳》寫「不堪大任」是劉放、孫資的話，不當作定評。",
+    "生卒年不詳。"
+   ],
+   "omitted_zh": {
+    "other_names": "精簡版省略：遊戲顯示用不到別稱。",
+    "personality": "精簡版省略：可由事蹟看出，不另列。"
+   }
+  },
+  {
+   "rid": "r0562",
+   "id": "cao_gun",
+   "name_zh": "曹袞",
+   "courtesy_zh": null,
+   "gender": "M",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "生年不詳；只說「年十餘歲能屬文」，沒有說封侯時幾歲。",
+    "cites": []
+   },
+   "death": {
+    "year": 235,
+    "basis": "記載",
+    "how": "青龍三年秋得病，十月己酉去世（《明帝紀》）。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "020",
+      "quote": "三年秋，衮得疾病",
+      "layer": "正文"
+     },
+     {
+      "book": "sgz",
+      "vol": "020",
+      "quote": "其年薨。詔沛王林留訖葬",
+      "layer": "正文"
+     },
+     {
+      "book": "sgz",
+      "vol": "003",
+      "quote": "冬十月己酉，中山王衮薨",
+      "layer": "正文"
+     }
+    ],
+    "cause_zh": "病卒。"
+   },
+   "native_place": {
+    "text": "沛國譙縣（從父籍）",
+    "city_id": "qiao",
+    "cites": []
+   },
+   "historicity": "正史",
+   "factions": [
+    {
+     "lord": "曹操",
+     "from": null,
+     "to": 220
+    },
+    {
+     "lord": "曹魏",
+     "from": 220,
+     "to": 235
+    }
+   ],
+   "events": [
+    {
+     "year": 216,
+     "what_zh": "建安二十一年封平鄉侯；自小好學，左右怕他讀書過勞多次勸阻也停不下來。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "中山恭王衮，建安二十一年封平鄕侯",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "然性所樂，不能廢也",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 222,
+     "what_zh": "文學、防輔聯名上表稱讚他，他大為驚懼，責備文學這樣反而增加他的負擔。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "衮聞之，大驚懼，責讓文學曰",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 233,
+     "what_zh": "青龍元年因來朝時犯了京城交通禁令，被削兩縣；他更加謹慎，次年恢復。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "詔削縣二，戸七百五十",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "帝嘉其意，二年，復所削縣",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 235,
+     "what_zh": "臨終令喪事依詔書節儉辦理，並告誡世子謹慎待人、友愛兄弟。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "自殯及葬，務奉詔書",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "嗟爾小子，愼脩乃身",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "原文沒有寫身高、面貌或鬚髮。",
+    "inferred_zh": "清瘦的年輕藩王到中年：面色偏白、書卷氣，薄鬚，素色深衣、進賢冠，手持簡冊，案上堆卷。",
+    "weapon_zh": "無兵器（手持書卷）",
+    "age_stages": [
+     "youth",
+     "prime"
+    ],
+    "avoid_zh": "不要畫華麗珠寶；不要畫武裝。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有帶兵作戰的紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有個人武勇的紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 68,
+     "high": 76,
+     "evidence": "正史",
+     "reason_zh": "年十餘歲能寫文章，著作二萬餘言；陳壽傳文稱文才不及陳思王而好與之相比。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "少好學，年十餘歳能屬文",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "凡所著文章二萬餘言，才不及陳思王",
+       "layer": "正文"
+      }
+     ]
+    },
+    "pol": {
+     "low": 46,
+     "high": 54,
+     "evidence": "正史",
+     "reason_zh": "封國尚儉、教妃妾紡織，但藩王沒有實權治政。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "太和二年就國，尙約儉，教敕妃妾紡績織紝",
+       "layer": "正文"
+      }
+     ]
+    },
+    "cha": {
+     "low": 60,
+     "high": 68,
+     "evidence": "正史",
+     "reason_zh": "謹慎自守、好儉，明帝詔書說他向來敬慎；但獨好讀書，沒有得眾心的事例。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "脩身自守，常人之行耳",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "吾旣好儉，而聖朝著終誥之制",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "王素敬愼，邂逅至此",
+       "layer": "正文"
+      }
+     ]
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "藩國守禮自保。"
+    }
+   ],
+   "romance_differences": [],
+   "uncertain": [
+    "卒年：本傳只說「三年秋」得病、其年薨，《明帝紀》明寫青龍三年十月，兩者相合。",
+    "上表稱美一事發生在黃初二年封公至三年改王之間，年份取約 222。"
+   ],
+   "omitted_zh": {
+    "other_names": "精簡版省略：遊戲顯示用不到別稱。",
+    "personality": "精簡版省略：可由事蹟看出，不另列。"
+   }
+  },
+  {
+   "rid": "r0563",
+   "id": "cao_biao",
+   "name_zh": "曹彪",
+   "courtesy_zh": "朱虎",
+   "gender": "M",
+   "birth": {
+    "year": 195,
+    "basis": "推算",
+    "how": "朱建平傳說他受封楚王、五十七歲時因與王淩通謀賜死（251），虛歲回推 195。裴松之也據《朱建平傳》推知他比曹幹大二十歲；曹幹在曹操病重時五歲，相差一年內相合。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "029",
+      "quote": "曹彪封楚王，年五十七，坐與王淩通謀，賜死",
+      "layer": "正文"
+     },
+     {
+      "book": "sgz",
+      "vol": "020",
+      "quote": "知彪大幹二十歳",
+      "layer": "裴注"
+     }
+    ]
+   },
+   "death": {
+    "year": 251,
+    "basis": "記載",
+    "how": "嘉平三年王淩事敗，六月賜死。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "004",
+      "quote": "丙午，聞太尉王淩謀廢帝，立楚王彪",
+      "layer": "正文"
+     },
+     {
+      "book": "sgz",
+      "vol": "004",
+      "quote": "六月，彪賜死",
+      "layer": "正文"
+     }
+    ],
+    "cause_zh": "兗州刺史令狐愚、太尉王淩謀迎立他，事敗後朝廷賜璽書令其自盡。"
+   },
+   "native_place": {
+    "text": "沛國譙縣（從父籍）",
+    "city_id": "qiao",
+    "cites": []
+   },
+   "historicity": "正史",
+   "factions": [
+    {
+     "lord": "曹操",
+     "from": null,
+     "to": 220
+    },
+    {
+     "lord": "曹魏",
+     "from": 220,
+     "to": 251
+    }
+   ],
+   "events": [
+    {
+     "year": 216,
+     "what_zh": "建安二十一年封壽春侯；其後多次徙封，太和六年改封楚。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "楚王彪字朱虎。建安二十一年，封壽春侯",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "六年，改封楚",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 233,
+     "what_zh": "因先前來朝時犯禁，被削三縣一千五百戶，次年大赦恢復。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "爲有司所奏，詔削縣三，戸千五百",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "二年，大赦，復所削縣",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 249,
+     "what_zh": "王淩、令狐愚認為他年長有才，想迎立他於許昌，令狐愚派部將到白馬與他聯絡。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "028",
+       "quote": "楚王彪長而才，欲迎立彪都許昌",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "028",
+       "quote": "愚遣將張式至白馬，與彪相問往來",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 251,
+     "what_zh": "事情敗露，朝廷派使者賜璽書責備，他自殺；封國除為淮南郡。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "彪乃自殺。妃及諸子皆免爲庶人",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "國除爲淮南郡",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "原文沒有寫身高、面貌或鬚髮。",
+    "inferred_zh": "五十多歲的藩王：鬢髮花白、目光深沉，中長鬚，王冠朝服；身旁可畫一匹白馬（小字朱虎與童謠，出自裴注《魏略》）。",
+    "weapon_zh": "無兵器",
+    "age_stages": [
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要把老虎畫成實物；不要畫甲冑。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 30,
+     "high": 38,
+     "evidence": "不足",
+     "default_role": "文臣",
+     "reason_zh": "沒有帶兵作戰的紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 25,
+     "high": 33,
+     "evidence": "不足",
+     "default_role": "文臣",
+     "reason_zh": "沒有個人武勇的紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 58,
+     "high": 66,
+     "evidence": "正史",
+     "reason_zh": "暗中答應使者，結果事敗身死；魏略說令狐愚聽聞他有智勇，屬傳聞。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "028",
+       "quote": "彪亦陰知其意，答言「謝使君，知厚意也。」",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "028",
+       "quote": "楚王彪長而才",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "028",
+       "quote": "愚聞楚王彪有智勇",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "pol": {
+     "low": 40,
+     "high": 48,
+     "evidence": "正史",
+     "reason_zh": "藩國中參與廢立密謀而敗亡，沒有治政事例。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "構通逆謀，圖危社稷",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "彪乃自殺",
+       "layer": "正文"
+      }
+     ]
+    },
+    "cha": {
+     "low": 56,
+     "high": 64,
+     "evidence": "正史",
+     "reason_zh": "被王淩、令狐愚看作可立之主。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "028",
+       "quote": "楚王彪長而才，欲迎立彪都許昌",
+       "layer": "正文"
+      }
+     ]
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "藩王固守。"
+    }
+   ],
+   "romance_differences": [],
+   "uncertain": [
+    "參與程度：裴注《魏略》記他回話知道使者心意；正文只說王淩等謀迎立。",
+    "璽書指他「悖忒之心」是朝廷定罪文字。",
+    "朱建平傳寫「王淩通謀」，年五十七，與 251 年賜死相合。"
+   ],
+   "omitted_zh": {
+    "other_names": "精簡版省略：遊戲顯示用不到別稱。",
+    "personality": "精簡版省略：可由事蹟看出，不另列。"
+   }
+  },
+  {
+   "rid": "r0564",
+   "id": "cao_jiong",
+   "name_zh": "曹冏",
+   "courtesy_zh": null,
+   "gender": "M",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "沒有記載。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "沒有記載。",
+    "cites": []
+   },
+   "native_place": {
+    "text": "沛國譙縣（曹氏宗室）",
+    "city_id": "qiao",
+    "cites": []
+   },
+   "historicity": "正史",
+   "factions": [
+    {
+     "lord": "曹魏",
+     "from": null,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": 243,
+     "what_zh": "身為宗室（中常侍曹騰之兄叔興的後人，少帝的族祖），上書論夏、商、周、秦、漢的封建得失，主張重用宗室。（裴注引《魏氏春秋》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "《魏氏春秋》載宗室曹冏上書曰",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "冏，中常侍兄叔興之後，少帝族祖也",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "大魏之興，於今二十有四年矣",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "當時天子年幼，他想藉此論感悟曹爽，曹爽沒有採納。（裴注）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "冏冀以此論感悟曹爽，爽不能納",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "原文沒有寫身高、面貌或鬚髮。",
+    "inferred_zh": "中老年宗室文士：清癯、長眉、花白鬚，布幘或進賢冠，手捧一卷上書，神情憂切。",
+    "weapon_zh": "無兵器",
+    "age_stages": [
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要畫甲冑；不要與曹爽畫得同樣華貴。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有帶兵作戰的紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有個人武勇的紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 70,
+     "high": 78,
+     "evidence": "正史",
+     "reason_zh": "《六代論》析論前代興亡，後人評其論之詳盡。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "019",
+       "quote": "六代興亡，曹冏論之詳矣",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "臣聞古之王者，必建同姓以明親親",
+       "layer": "正文"
+      }
+     ]
+    },
+    "pol": {
+     "low": 55,
+     "high": 63,
+     "evidence": "正史",
+     "reason_zh": "政見切中曹魏宗室孤弱之弊，但只是建言，沒有實行。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "今魏尊尊之法雖明，親親之道未備",
+       "layer": "正文"
+      }
+     ]
+    },
+    "cha": {
+     "low": 50,
+     "high": 58,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有得人心或帶人的紀錄。",
+     "cites": []
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "主張宗室藩衛固守。"
+    }
+   ],
+   "romance_differences": [],
+   "uncertain": [
+    "字元首之說不在本語料中，字填 null。",
+    "生卒年不詳。",
+    "《晉書》另有軍司曹冏，是西晉時人，是否同一人無法確定，未採。",
+    "上書年份依文中「大魏之興，於今二十有四年」從 220 年起算，約 243 年，與曹爽執政時期相合。"
+   ],
+   "omitted_zh": {
+    "other_names": "精簡版省略：遊戲顯示用不到別稱。",
+    "personality": "精簡版省略：可由事蹟看出，不另列。"
+   }
+  },
+  {
+   "rid": "r0565",
+   "id": "ying_yang",
+   "name_zh": "應瑒",
+   "courtesy_zh": "德璉",
+   "gender": "M",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "生年不詳。",
+    "cites": []
+   },
+   "death": {
+    "year": 217,
+    "basis": "記載",
+    "how": "建安二十二年與徐幹、陳琳、劉楨同年去世。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "021",
+      "quote": "幹、琳、瑒、楨二十二年卒",
+      "layer": "正文"
+     }
+    ],
+    "cause_zh": "曹丕書信說遇上疾疫。"
+   },
+   "native_place": {
+    "text": "汝南郡（裴注稱汝南應瑒）",
+    "city_id": "runan",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "021",
+      "quote": "汝南應瑒字德璉",
+      "layer": "正文"
+     }
+    ]
+   },
+   "historicity": "正史",
+   "factions": [
+    {
+     "lord": "曹操",
+     "from": 208,
+     "to": 217
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "被曹操徵辟為丞相掾屬，後轉平原侯庶子，再任五官將文學。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "瑒、楨各被太祖辟，爲丞相掾屬",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "瑒轉爲平原侯庶子，後爲五官將文學",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "與王粲、徐幹、陳琳、阮瑀、劉楨受曹丕、曹植友善相待；曹丕《典論》把他列入「七子」。（《典論》見裴注）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "汝南應瑒字德璉",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "東平劉楨字公幹並見友善",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "汝南應瑒、東平劉楨，斯七子者",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "正史",
+      "裴注"
+     ]
+    },
+    {
+     "year": 217,
+     "what_zh": "疾疫中去世；曹丕寫信惋惜他有著述之意而志未成。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "德璉常斐然有述作意，其才學足以著書，美志不遂",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "原文沒有寫身高、面貌或鬚髮。",
+    "inferred_zh": "壯年文士：面容和緩、身形中等，短髭，素色儒服戴幘，手執筆簡。",
+    "weapon_zh": "無兵器（筆與簡）",
+    "age_stages": [
+     "prime"
+    ],
+    "avoid_zh": "不要畫甲冑；不要畫成老翁。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有帶兵作戰的紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有個人武勇的紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 68,
+     "high": 76,
+     "evidence": "正史",
+     "reason_zh": "才學足以著書，名列七子；曹丕《典論》評其文「和而不壯」。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "其才學足以著書，美志不遂",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "應瑒和而不壯",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有治政事例可判斷。",
+     "cites": []
+    },
+    "cha": {
+     "low": 50,
+     "high": 58,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有得人心或帶人的紀錄。",
+     "cites": []
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "文士無戰陣之才，取守勢。"
+    }
+   ],
+   "romance_differences": [],
+   "uncertain": [
+    "生年不詳。",
+    "籍貫依傳文「汝南」，屬縣南頓未見於本語料。"
+   ],
+   "omitted_zh": {
+    "other_names": "精簡版省略：遊戲顯示用不到別稱。",
+    "personality": "精簡版省略：可由事蹟看出，不另列。"
+   }
+  },
+  {
+   "rid": "r0566",
+   "id": "ying_qu",
+   "name_zh": "應璩",
+   "courtesy_zh": "休璉",
+   "gender": "M",
+   "birth": {
+    "year": 190,
+    "basis": "推算",
+    "how": "朱建平傳說他六十一歲為侍中、過一年六十三歲去世；卒於嘉平四年（252），虛歲回推 190。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "029",
+      "quote": "璩六十一為侍中",
+      "layer": "正文"
+     },
+     {
+      "book": "sgz",
+      "vol": "029",
+      "quote": "過期一年，六十三卒",
+      "layer": "正文"
+     },
+     {
+      "book": "sgz",
+      "vol": "021",
+      "quote": "嘉平四年卒",
+      "layer": "裴注"
+     }
+    ]
+   },
+   "death": {
+    "year": 252,
+    "basis": "記載",
+    "how": "嘉平四年去世，追贈衞尉。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "021",
+      "quote": "嘉平四年卒，追贈衞尉",
+      "layer": "裴注"
+     }
+    ],
+    "cause_zh": "正史未寫死因。"
+   },
+   "native_place": {
+    "text": "汝南郡（應瑒之弟）",
+    "city_id": "runan",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "021",
+      "quote": "瑒弟璩，璩子貞，咸以文章顯",
+      "layer": "正文"
+     }
+    ]
+   },
+   "historicity": "正史",
+   "factions": [
+    {
+     "lord": "曹魏",
+     "from": 220,
+     "to": 252
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "博學好寫文章，擅長書記；文帝、明帝時歷任散騎常侍。（裴注引《文章敘錄》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "博學好屬文，善爲書記",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "文、明帝世，歷官散騎常侍",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "齊王即位後任侍中、大將軍長史；曹爽專政多違法度，他作詩諷諫，世人傳誦。（裴注引《文章敘錄》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "曹爽秉政，多違法度，璩爲詩以諷焉",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "其言雖頗諧合，多切時要，世共傳之",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "朱建平曾斷言他六十二歲有災厄，他見到別人看不見的白狗後，頻頻宴遊，多活一年。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "029",
+       "quote": "君六十二位為常伯，而當有厄",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "029",
+       "quote": "欻見白狗，問之眾人，悉無見者",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 252,
+     "what_zh": "復任侍中、典著作，嘉平四年去世。（裴注引《文章敘錄》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "復爲侍中，典著作。嘉平四年卒",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "原文沒有寫身高、面貌或鬚髮。",
+    "inferred_zh": "六十歲老臣文士：清瘦、白鬚，侍中冠（武弁加貂蟬，推想服制），手持詩卷；可點綴腳邊一隻白狗。",
+    "weapon_zh": "無兵器",
+    "age_stages": [
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要畫甲冑；不要畫成道士占卜模樣。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 30,
+     "high": 38,
+     "evidence": "不足",
+     "default_role": "文臣",
+     "reason_zh": "沒有帶兵作戰的紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 25,
+     "high": 33,
+     "evidence": "不足",
+     "default_role": "文臣",
+     "reason_zh": "沒有個人武勇的紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 72,
+     "high": 80,
+     "evidence": "正史",
+     "reason_zh": "博學善文，作詩諷時政多切要害。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "博學好屬文，善爲書記",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "其言雖頗諧合，多切時要",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "pol": {
+     "low": 58,
+     "high": 66,
+     "evidence": "正史",
+     "reason_zh": "歷任侍中等近職，能以詩進諫。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "齊王即位，稍遷侍中、大將軍長史",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "曹爽秉政，多違法度，璩爲詩以諷焉",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "cha": {
+     "low": 50,
+     "high": 58,
+     "evidence": "不足",
+     "default_role": "文臣",
+     "reason_zh": "沒有得人心或帶人的紀錄。",
+     "cites": []
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "文臣無戰功，取守勢。"
+    }
+   ],
+   "romance_differences": [],
+   "uncertain": [
+    "預言故事出自《方技傳》正文，只當作史書記載的軼事。",
+    "生年為推算。"
+   ],
+   "omitted_zh": {
+    "other_names": "精簡版省略：遊戲顯示用不到別稱。",
+    "personality": "精簡版省略：可由事蹟看出，不另列。"
+   }
+  },
+  {
+   "rid": "r0567",
+   "id": "handan_chun",
+   "name_zh": "邯鄲淳",
+   "courtesy_zh": "子叔",
+   "gender": "M",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "生年不詳。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "黃初初年任博士給事中，之後沒有記載。",
+    "cites": []
+   },
+   "native_place": {
+    "text": "潁川郡",
+    "city_id": "xuchang",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "021",
+      "quote": "自潁川邯鄲淳",
+      "layer": "正文"
+     }
+    ]
+   },
+   "historicity": "正史",
+   "factions": [
+    {
+     "lord": "劉表",
+     "from": null,
+     "to": 208
+    },
+    {
+     "lord": "曹操",
+     "from": 208,
+     "to": 220
+    },
+    {
+     "lord": "曹魏",
+     "from": 220,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": 190,
+     "what_zh": "初平年間從三輔到荊州客居。（裴注引《魏略》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "初平時，從三輔客荊州",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": 208,
+     "what_zh": "荊州歸附後，曹操早聞其名，召見後很敬重他。（裴注）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "荊州內附，太祖素聞其名，召與相見，甚敬異之",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "被派到臨菑侯曹植處，曹植洗浴傅粉、跳舞誦小說後與他長談，他回去稱曹植是「天人」，曹丕因此不悅。（裴注）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "太祖遣淳詣植",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "歎植之材，謂之「天人」",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "而淳屢稱植材。由是五官將頗不恱",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": 220,
+     "what_zh": "黃初初年任博士給事中，作投壺賦上奏，文帝賜帛千匹。（裴注）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "以淳爲博士給事中。淳作投壺賦千餘言奏之",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "原文沒有寫身高、面貌或鬚髮。",
+    "inferred_zh": "白髮老學者：寬袖儒服、博士進賢冠，花白長鬚，手執筆在絹帛上寫古篆，身旁投壺一具。",
+    "weapon_zh": "無兵器（筆）",
+    "age_stages": [
+     "elder"
+    ],
+    "avoid_zh": "不要畫甲冑；不要畫成年輕書生。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有帶兵作戰的紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有個人武勇的紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 72,
+     "high": 80,
+     "evidence": "正史",
+     "reason_zh": "博學有才章，通《蒼》《雅》、蟲篆、字指；書法傳古文。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "博學有才章，又善蒼、雅、蟲、篆、許氏字指",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "魏初傳古文者，出於邯鄲淳",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有治政事例可判斷。",
+     "cites": []
+    },
+    "cha": {
+     "low": 60,
+     "high": 68,
+     "evidence": "正史",
+     "reason_zh": "曹操、曹丕、曹植都看重，爭著延攬。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "太祖素聞其名，召與相見，甚敬異之",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "會臨菑侯植亦求淳",
+       "layer": "裴注"
+      }
+     ]
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "學者無戰陣經歷，取守勢。"
+    }
+   ],
+   "romance_differences": [
+    "演義第七十一回寫他十三歲為曹娥撰碑文，是蔡邕題「黃絹幼婦」故事的一部分；本傳沒有寫。"
+   ],
+   "uncertain": [
+    "一名笁（竺），字子叔（裴注《魏略》）。",
+    "生卒年不詳。",
+    "《後漢書》曹娥傳把立碑寫在元嘉元年（151），沒有寫撰文者；若採演義「年方十三歲」，他約生於 139 年，黃初初年已八十多歲。只供參考，不據此填生年。"
+   ],
+   "omitted_zh": {
+    "other_names": "精簡版省略：遊戲顯示用不到別稱。",
+    "personality": "精簡版省略：可由事蹟看出，不另列。"
+   }
+  },
+  {
+   "rid": "r0568",
+   "id": "po_qin",
+   "name_zh": "繁欽",
+   "courtesy_zh": "休伯",
+   "gender": "M",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "生年不詳。",
+    "cites": []
+   },
+   "death": {
+    "year": 218,
+    "basis": "記載",
+    "how": "建安二十三年去世。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "021",
+      "quote": "爲丞相主簿。建安二十三年卒",
+      "layer": "裴注"
+     }
+    ],
+    "cause_zh": "正史未寫死因。"
+   },
+   "native_place": {
+    "text": "潁川郡（杜襲同郡）",
+    "city_id": "xuchang",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "023",
+      "quote": "同郡繁欽數見奇於表",
+      "layer": "正文"
+     },
+     {
+      "book": "sgz",
+      "vol": "021",
+      "quote": "少得名於汝、潁",
+      "layer": "裴注"
+     }
+    ]
+   },
+   "historicity": "正史",
+   "factions": [
+    {
+     "lord": "劉表",
+     "from": null,
+     "to": null
+    },
+    {
+     "lord": "曹操",
+     "from": null,
+     "to": 218
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "避亂荊州時多次受劉表賞識；同郡杜襲告誡他劉表不是能平亂的君主、不要一再展露才華，他接受了。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "023",
+       "quote": "同郡繁欽數見奇於表",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "023",
+       "quote": "欽慨然曰：「請敬受命。」",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "與趙儼避亂荊州時通財同計，合為一家。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "023",
+       "quote": "與杜襲、繁欽通財同計，合爲一家",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "以文才機辯知名，擅長書記詩賦，任丞相主簿。（裴注引《典略》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "以文才機辯，少得名於汝、潁",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "欽旣長於書記，又善爲詩賦",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": 218,
+     "what_zh": "建安二十三年去世；韋誕評他缺少檢點。（裴注）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "建安二十三年卒",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "休伯都無格檢",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "原文沒有寫身高、面貌或鬚髮。",
+    "inferred_zh": "中年文士：眉眼靈活、口角帶笑的機辯神情，八字鬚，衣襟略散（呼應韋誕「無格檢」的評語），手執尺牘。",
+    "weapon_zh": "無兵器（筆與尺牘）",
+    "age_stages": [
+     "prime"
+    ],
+    "avoid_zh": "不要畫甲冑；不要畫得拘謹刻板。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有帶兵作戰的紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有個人武勇的紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 68,
+     "high": 76,
+     "evidence": "正史",
+     "reason_zh": "文才機辯，書記詩賦俱佳。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "以文才機辯，少得名於汝、潁",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "又善爲詩賦",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有治政事例可判斷。",
+     "cites": []
+    },
+    "cha": {
+     "low": 46,
+     "high": 54,
+     "evidence": "正史",
+     "reason_zh": "與友人通財，但韋誕評其不修行檢。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "023",
+       "quote": "通財同計，合爲一家",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "休伯都無格檢",
+       "layer": "裴注"
+      }
+     ]
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "文士無戰陣經歷，取守勢。"
+    }
+   ],
+   "romance_differences": [],
+   "uncertain": [
+    "韋誕的評語是裴注所引個人意見。",
+    "生年不詳。"
+   ],
+   "omitted_zh": {
+    "other_names": "精簡版省略：遊戲顯示用不到別稱。",
+    "personality": "精簡版省略：可由事蹟看出，不另列。"
+   }
+  },
+  {
+   "rid": "r0569",
+   "id": "shan_tao",
+   "name_zh": "山濤",
+   "courtesy_zh": "巨源",
+   "gender": "M",
+   "birth": {
+    "year": 205,
+    "basis": "推算",
+    "how": "太康四年（283）去世，年七十九，虛歲回推 205。",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "043",
+      "quote": "太康四年薨，時年七十九",
+      "layer": "正文"
+     }
+    ]
+   },
+   "death": {
+    "year": 283,
+    "basis": "記載",
+    "how": "太康四年以老病歸家去世。",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "043",
+      "quote": "太康四年薨，時年七十九",
+      "layer": "正文"
+     }
+    ],
+    "cause_zh": "年老病卒。"
+   },
+   "native_place": {
+    "text": "河內郡懷縣",
+    "city_id": "luoyang",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "043",
+      "quote": "山濤，字巨源，河內懷人也",
+      "layer": "正文"
+     }
+    ]
+   },
+   "historicity": "正史",
+   "factions": [
+    {
+     "lord": "曹魏",
+     "from": null,
+     "to": 265
+    },
+    {
+     "lord": "西晉",
+     "from": 265,
+     "to": 283
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "與嵇康、阮籍等人在竹林交遊，為「竹林七賢」之一；嵇康臨刑時對兒子說有山濤在就不會孤單。（七賢之名見裴注引《魏氏春秋》）",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "便為竹林之交，著忘言之契",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "河內山濤、河南向秀、籍兄子咸、琅邪王戎、沛人劉伶相與友善，遊於竹林，號爲七賢",
+       "layer": "裴注"
+      },
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "巨源在，汝不孤矣",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史",
+      "裴注"
+     ]
+    },
+    {
+     "year": 247,
+     "what_zh": "曹爽與司馬懿相爭前夕察覺情勢，丟下官職離去，隱居不問世事。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "投傳而去。未二年，果有曹爽之事，遂隱身不交世務",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 261,
+     "what_zh": "任吏部郎時想舉嵇康接替自己，嵇康寫信與他絕交。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "及山濤爲選曹郎，舉康自代，康荅書拒絶",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": 264,
+     "what_zh": "鍾會作亂、司馬昭西征時，受命以行軍司馬領兵五百鎮守鄴城；司馬昭問立嗣，他答廢長立少不祥。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "以本官行軍司馬，給親兵五百人，鎮鄴",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "廢長立少，違禮不祥",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "長期主持吏部選舉十多年，所擬人物各加品評，時稱《山公啟事》。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "濤再居選職十有餘年",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "各為題目，時稱《山公啟事》",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 280,
+     "what_zh": "吳平後天下去州郡武備，他認為不可；後來果然因郡國無兵而大亂。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "以為不宜去州郡武備，其論甚精",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "原文沒有寫身高或面貌；只說飲酒八斗才醉。",
+    "inferred_zh": "六七十歲的清儉老臣：身形敦實、鬚髮皆白、神色沉靜，三公朝服配素樸舊物，可拄藜杖（曾受賜藜杖）、旁置酒器。",
+    "weapon_zh": "無兵器（藜杖）",
+    "age_stages": [
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要畫甲冑；不要畫成狂放醉態。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 60,
+     "high": 68,
+     "evidence": "不足",
+     "default_role": "統帥型文臣",
+     "reason_zh": "只有領親兵五百鎮鄴、督鄴城守事的紀錄，沒有作戰。",
+     "cites": []
+    },
+    "war": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "統帥型文臣",
+     "reason_zh": "沒有個人武勇的紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 80,
+     "high": 88,
+     "evidence": "正史",
+     "reason_zh": "見微知著，論兵「暗與之合」於孫吳，預見去武備之患。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "咸以濤不學孫、吳，而暗與之合",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "果有曹爽之事",
+       "layer": "正文"
+      }
+     ]
+    },
+    "pol": {
+     "low": 84,
+     "high": 92,
+     "evidence": "正史",
+     "reason_zh": "主持選舉並得其才、冀州任內甄拔賢才使風俗改革；但被指順帝意先後。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "前後選舉，周遍內外，而並得其才",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "風俗頗革",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "隨帝意所欲為先",
+       "layer": "正文"
+      }
+     ]
+    },
+    "cha": {
+     "low": 76,
+     "high": 84,
+     "evidence": "正史",
+     "reason_zh": "器量大、儉約散財，為朝野所望。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "少有器量，介然不群",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "祿賜俸秩，散之親故",
+       "layer": "正文"
+      }
+     ]
+    }
+   },
+   "skills": [
+    {
+     "skill_id": "composed",
+     "reason_zh": "處於鍾會、裴秀爭權之間平心自處，兩邊都不怨。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "濤平心處中，各得其所，而俱無恨焉",
+       "layer": "正文"
+      }
+     ]
+    }
+   ],
+   "formations": [
+    {
+     "formation_id": "heng_e",
+     "reason_zh": "持重守成。"
+    }
+   ],
+   "romance_differences": [
+    "演義第一百十九回寫他諫司馬昭「廢長立幼，違禮不祥」。"
+   ],
+   "uncertain": [
+    "曹爽事件前辭官的年份取 247（正始八年左右）。",
+    "受袁毅絲百斤藏於閣上，事發後原封交出。",
+    "裴注《世語》記他勸嵇康不可響應毌丘儉，裴松之考證《世語》的相關說法有誤，未列事件。"
+   ],
+   "omitted_zh": {
+    "other_names": "精簡版省略：遊戲顯示用不到別稱。",
+    "personality": "精簡版省略：可由事蹟看出，不另列。"
+   }
+  },
+  {
+   "rid": "r0570",
+   "id": "wang_rong",
+   "name_zh": "王戎",
+   "courtesy_zh": "濬沖",
+   "gender": "M",
+   "birth": {
+    "year": 234,
+    "basis": "推算",
+    "how": "永興二年（305）去世，年七十二，虛歲回推 234。",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "043",
+      "quote": "永興二年，薨於郟縣，時年七十二",
+      "layer": "正文"
+     }
+    ]
+   },
+   "death": {
+    "year": 305,
+    "basis": "記載",
+    "how": "永興二年在郟縣去世。",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "043",
+      "quote": "永興二年，薨於郟縣，時年七十二",
+      "layer": "正文"
+     }
+    ],
+    "cause_zh": "正史未寫死因。"
+   },
+   "native_place": {
+    "text": "琅邪郡臨沂縣",
+    "city_id": "xiapi",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "043",
+      "quote": "王戎，字濬沖，琅邪臨沂人也",
+      "layer": "正文"
+     }
+    ]
+   },
+   "historicity": "正史",
+   "factions": [
+    {
+     "lord": "曹魏",
+     "from": null,
+     "to": 265
+    },
+    {
+     "lord": "西晉",
+     "from": 265,
+     "to": 305
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "與嵇康、阮籍等人在竹林交遊，為「竹林七賢」之一。（七賢之名見裴注引《魏氏春秋》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "河內山濤、河南向秀、籍兄子咸、琅邪王戎、沛人劉伶相與友善，遊於竹林，號爲七賢",
+       "layer": "裴注"
+      },
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "竹林之遊亦預其末",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史",
+      "裴注"
+     ]
+    },
+    {
+     "year": 263,
+     "what_zh": "鍾會伐蜀前來告別問計，他說成功不難、保住才難；鍾會敗後被認為知言。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "非成功難，保之難也",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 280,
+     "what_zh": "以建威將軍出武昌伐吳，督軍臨江，吳將多來投降；吳平後封安豐侯，撫慰新附。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "戎督大軍臨江，吳牙門將孟泰以蘄春、邾二縣降",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "宣揚威惠",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "任吏部時創甲午制，選舉先試治民再授官；傅咸劾奏他虛耗政事，因與權貴通親得免。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "戎始為甲午制",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "戎與賈、郭通親，竟得不坐",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "任司徒時政局將壞，苟且取容；愍懷太子被廢，沒有一句匡諫。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "苟媚取容，屬湣懷太子之廢，竟無一言匡諫",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 304,
+     "what_zh": "惠帝西遷時出奔郟縣，危難中親接鋒刃仍談笑自若。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "親接鋒刃，談笑自若，未嘗有懼容",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "appearance": [
+    {
+     "what_zh": "身材矮小，舉止隨便，不修儀容。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "為人短小，任率不修威儀",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "what_zh": "眼神明亮，可直視太陽而不眩，裴楷比作岩下電光。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "戎幼而穎悟，神彩秀徹。視日不眩",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "戎眼燦燦，如岩下電",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "art_brief": {
+    "recorded_zh": "身材短小、不修威儀、目光炯炯。",
+    "inferred_zh": "矮小精明的老臣：目光極亮、衣冠略不整，三公朝服穿得隨便，手持牙籌算帳，身邊可有李子。可另畫青年竹林時期寬衣飲酒。",
+    "weapon_zh": "無兵器（牙籌）",
+    "age_stages": [
+     "youth",
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要畫高大威武；不要畫成慈祥長者。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 66,
+     "high": 74,
+     "evidence": "正史",
+     "reason_zh": "伐吳時督一路軍並得吳將投降，但前鋒由部將率領，戰事不烈。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "戎遣參軍羅尚、劉喬領前鋒",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "戎督大軍臨江",
+       "layer": "正文"
+      }
+     ]
+    },
+    "war": {
+     "low": 25,
+     "high": 33,
+     "evidence": "不足",
+     "default_role": "文臣",
+     "reason_zh": "沒有個人武勇的紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 80,
+     "high": 88,
+     "evidence": "正史",
+     "reason_zh": "以識鑒知人著稱，預見鍾會之難、王敦之亂。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "戎有人倫鑒識",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "其鑒嘗先見如此",
+       "layer": "正文"
+      }
+     ]
+    },
+    "pol": {
+     "low": 56,
+     "high": 64,
+     "evidence": "正史",
+     "reason_zh": "治績「庶績修理」，但苟且取容、與時浮沈、好聚斂。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "戎在職雖無殊能，而庶績修理",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "未嘗進寒素，退虛名，但與時浮沈",
+       "layer": "正文"
+      }
+     ]
+    },
+    "cha": {
+     "low": 52,
+     "high": 60,
+     "evidence": "正史",
+     "reason_zh": "清談受賞識，但貪吝鑽李核等事受人譏笑。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "善發談端，賞其要會",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "天下人謂之膏肓之疾",
+       "layer": "正文"
+      }
+     ]
+    }
+   },
+   "skills": [
+    {
+     "skill_id": "composed",
+     "reason_zh": "幼時猛獸吼叫眾人奔走而他不動，晚年臨鋒刃仍無懼色。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "眾皆奔走，戎獨立不動，神色自若",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "043",
+       "quote": "未嘗有懼容",
+       "layer": "正文"
+      }
+     ]
+    }
+   ],
+   "formations": [
+    {
+     "formation_id": "yan_xing",
+     "reason_zh": "一路出師、遣前鋒先行。"
+    }
+   ],
+   "romance_differences": [
+    "演義第一百二十回寫他為建威將軍出武昌；與正史相合。"
+   ],
+   "uncertain": [
+    "劉肇賄以細布，傳文說他知而未納，因此未坐罪，但清議看輕他。",
+    "西遷一事在永興元年（304）。"
+   ],
+   "omitted_zh": {
+    "other_names": "精簡版省略：遊戲顯示用不到別稱。",
+    "personality": "精簡版省略：可由事蹟看出，不另列。"
+   }
+  },
+  {
+   "rid": "r0571",
+   "id": "pan_xu",
+   "name_zh": "潘勖",
+   "courtesy_zh": "元茂",
+   "gender": "M",
+   "birth": {
+    "year": null,
+    "basis": "推算",
+    "how": "裴注引《文章志》：建安二十年（215）去世時五十餘歲，約生於 157 至 165 年。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "021",
+      "quote": "其年病卒，時年五十餘",
+      "layer": "裴注"
+     }
+    ],
+    "year_min": 156,
+    "year_max": 165
+   },
+   "death": {
+    "year": 215,
+    "basis": "記載",
+    "how": "建安二十年遷東海相，未赴任，留任尚書左丞，當年病卒。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "021",
+      "quote": "二十年，遷東海相",
+      "layer": "裴注"
+     },
+     {
+      "book": "sgz",
+      "vol": "021",
+      "quote": "其年病卒，時年五十餘",
+      "layer": "裴注"
+     }
+    ],
+    "cause_zh": "病卒。"
+   },
+   "native_place": {
+    "text": "河南尹中牟縣（裴注寫作陳留中牟）",
+    "city_id": "chenliu",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "001",
+      "quote": "勗字元茂，陳留中牟人",
+      "layer": "裴注"
+     },
+     {
+      "book": "sgz",
+      "vol": "021",
+      "quote": "尚書右丞河南潘勗",
+      "layer": "正文"
+     }
+    ]
+   },
+   "historicity": "正史",
+   "factions": [
+    {
+     "lord": "東漢",
+     "from": null,
+     "to": null
+    },
+    {
+     "lord": "曹操",
+     "from": null,
+     "to": 215
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "獻帝時任尚書郎、右丞，以通曉舊事受詔兼領本職。（裴注引《文章志》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "獻帝時爲尚書郎，遷右丞",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "才敏兼通，明習舊事",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": 213,
+     "what_zh": "撰寫冊封曹操為魏公的九錫策文。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "魏公九錫策命，勗所作也",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "001",
+       "quote": "後漢尚書左丞潘勗之辭也",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "001",
+       "quote": "天子使御史大夫郗慮持節策命公爲魏公",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史",
+      "裴注"
+     ]
+    },
+    {
+     "year": 215,
+     "what_zh": "遷東海相未赴任，留拜尚書左丞，同年病故。（裴注）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "未發，留拜尚書左丞。其年病卒",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "原文沒有寫身高、面貌或鬚髮。",
+    "inferred_zh": "五十歲上下的尚書臺官員：面容端肅、鬚色斑白，進賢冠、黑色朝服、腰佩印綬，面前展開冊文。",
+    "weapon_zh": "無兵器（筆與冊書）",
+    "age_stages": [
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要畫甲冑。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 30,
+     "high": 38,
+     "evidence": "不足",
+     "default_role": "文臣",
+     "reason_zh": "沒有帶兵作戰的紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 25,
+     "high": 33,
+     "evidence": "不足",
+     "default_role": "文臣",
+     "reason_zh": "沒有個人武勇的紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 70,
+     "high": 78,
+     "evidence": "正史",
+     "reason_zh": "代朝廷撰九錫策文，明習典故。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "魏公九錫策命，勗所作也",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "才敏兼通，明習舊事",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "pol": {
+     "low": 62,
+     "high": 70,
+     "evidence": "正史",
+     "reason_zh": "尚書臺任職，熟悉舊制，受詔兼領本職。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "以勗前在二千石曹，才敏兼通",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "cha": {
+     "low": 50,
+     "high": 58,
+     "evidence": "不足",
+     "default_role": "文臣",
+     "reason_zh": "沒有得人心或帶人的紀錄。",
+     "cites": []
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "文臣無戰陣經歷。"
+    }
+   ],
+   "romance_differences": [],
+   "uncertain": [
+    "生年以「五十餘」（五十一至五十九）推算，範圍約 157 至 165。",
+    "初名芝，後改名勗（裴注）。",
+    "籍貫：《衞覬傳》正文稱「河南潘勖」，裴注稱「陳留中牟人」；中牟在漢代屬河南尹，郡名不同，縣取中牟。"
+   ],
+   "omitted_zh": {
+    "other_names": "精簡版省略：遊戲顯示用不到別稱。",
+    "personality": "精簡版省略：可由事蹟看出，不另列。"
+   }
+  },
+  {
+   "rid": "r0572",
+   "id": "wei_dan",
+   "name_zh": "韋誕",
+   "courtesy_zh": "仲將",
+   "gender": "M",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "年七十五卒於家，但卒年沒有記載；嘉平三年（251）仍在世，生年不早於 177 年。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "以光祿大夫遜位後在家去世，年七十五；年份不明，在嘉平三年（251）之後。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "021",
+      "quote": "以光祿大夫遜位，年七十五卒於家",
+      "layer": "裴注"
+     }
+    ],
+    "cause_zh": "正史未寫死因。"
+   },
+   "native_place": {
+    "text": "京兆（裴注稱京兆韋誕）",
+    "city_id": "changan",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "021",
+      "quote": "光祿大夫京兆韋誕",
+      "layer": "正文"
+     }
+    ]
+   },
+   "historicity": "正史",
+   "factions": [
+    {
+     "lord": "東漢",
+     "from": null,
+     "to": null
+    },
+    {
+     "lord": "曹魏",
+     "from": 220,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "建安中任郡上計吏，特拜郎中，逐步升到侍中中書監。（裴注引《文章敘錄》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "建安中，爲郡上計吏，特拜郎中，稍遷侍中中書監",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": 230,
+     "what_zh": "太和年間任武都太守，因善書留補侍中，曹魏寶器上的銘題都出自他手。（裴注引衞恒《四體書勢》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "太和中，誕爲武都太守，以能書留補侍中",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "魏氏寶器銘題皆誕書云",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "朝廷下令由本州評議胡昭的品行，他反駁說推薦的人都是近臣、足以採信，胡昭年高德劭，應特別禮遇；朝廷依他的意見。（裴注引《高士傳》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "011",
+       "quote": "昭宿德耆艾，遺逸山林，誠宜加異",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "011",
+       "quote": "乃從誕議也",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": 251,
+     "what_zh": "司馬懿平定王淩後，他以侍中持節到五池勞軍。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "001",
+       "quote": "天子遣侍中韋誕持節勞軍于五池",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "原文沒有寫身高、面貌或鬚髮。",
+    "inferred_zh": "老年書法家：瘦高、手指修長，白鬚，侍中冠服，袖口微沾墨，手執大筆，身旁置銅器銘文。",
+    "weapon_zh": "無兵器（筆）",
+    "age_stages": [
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要畫甲冑；不要把白髮傳說誇張成妖異造型。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有帶兵作戰的紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有個人武勇的紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 70,
+     "high": 78,
+     "evidence": "正史",
+     "reason_zh": "有文才、善辭章，書法名重一時。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "有文才，善屬辭章",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "初，邯鄲淳、衞覬及誕並善書，有名",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "pol": {
+     "low": 52,
+     "high": 60,
+     "evidence": "正史",
+     "reason_zh": "任太守、侍中等職，為胡昭出仕提出意見被採納。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "011",
+       "quote": "乃從誕議也",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "cha": {
+     "low": 54,
+     "high": 62,
+     "evidence": "正史",
+     "reason_zh": "孔融寫信給他父親韋端，稱他「懿性貞實」、是保家之主；但只有一條評語，沒有帶人的事例。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "010",
+       "quote": "昨日仲將又來，懿性貞實",
+       "layer": "裴注"
+      }
+     ]
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "文臣無戰陣經歷。"
+    }
+   ],
+   "romance_differences": [],
+   "uncertain": [
+    "太和中任武都太守的年份取約 230。",
+    "生卒年：年七十五有記載，但年份不詳；嘉平三年（251）仍任侍中，所以生年不早於 177 年。"
+   ],
+   "omitted_zh": {
+    "other_names": "精簡版省略：遊戲顯示用不到別稱。",
+    "personality": "精簡版省略：可由事蹟看出，不另列。"
+   }
+  },
+  {
+   "rid": "r0573",
+   "id": "miao_xi",
+   "name_zh": "繆襲",
+   "courtesy_zh": "熙伯",
+   "gender": "M",
+   "birth": {
+    "year": 186,
+    "basis": "推算",
+    "how": "裴注引《文章志》：正始六年（245）六十歲去世，虛歲回推 186。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "021",
+      "quote": "正始六年，年六十卒",
+      "layer": "裴注"
+     }
+    ]
+   },
+   "death": {
+    "year": 245,
+    "basis": "記載",
+    "how": "正始六年去世。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "021",
+      "quote": "正始六年，年六十卒",
+      "layer": "裴注"
+     }
+    ],
+    "cause_zh": "正史未寫死因。"
+   },
+   "native_place": {
+    "text": "東海郡（裴注稱東海繆襲）",
+    "city_id": "xiapi",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "021",
+      "quote": "劭同時東海繆襲亦有才學",
+      "layer": "正文"
+     }
+    ]
+   },
+   "historicity": "正史",
+   "factions": [
+    {
+     "lord": "曹操",
+     "from": null,
+     "to": 220
+    },
+    {
+     "lord": "曹魏",
+     "from": 220,
+     "to": 245
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "辟入御史大夫府，前後侍奉曹魏四代。（裴注）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "辟御史大夫府，歷事魏四世",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "有才學、多有著述，官至尚書、光祿勳。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "亦有才學，多所述叙，官至尚書、光祿勳",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "明帝剛即位時任散騎常侍，奉詔向稱病請退的華歆傳旨，請他出席大會。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "013",
+       "quote": "乃遣散騎常侍繆襲奉詔喻指曰",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "景初年間與蔣濟就曹魏祖先出自舜的禮制問題往復辯難。（裴注）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "014",
+       "quote": "尋濟難隆，及與尚書繆襲往反，並有理據",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "原文沒有寫身高、面貌或鬚髮。",
+    "inferred_zh": "五十多歲的禮官學者：面方、鬚整齊，進賢冠、深色朝服，手持笏與禮書。",
+    "weapon_zh": "無兵器",
+    "age_stages": [
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要畫甲冑。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有帶兵作戰的紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有個人武勇的紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 68,
+     "high": 76,
+     "evidence": "正史",
+     "reason_zh": "才學著述，參與禮制論辯有理據。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "亦有才學，多所述叙",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "014",
+       "quote": "往反，並有理據，文多不載",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "pol": {
+     "low": 55,
+     "high": 63,
+     "evidence": "正史",
+     "reason_zh": "以尚書參與曹魏祖先祭祀的禮制辯論，雙方「並有理據」；官至尚書、光祿勳，但沒有治績事例。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "014",
+       "quote": "尋濟難隆，及與尚書繆襲往反，並有理據",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "歷事魏四世",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "官至尚書、光祿勳",
+       "layer": "正文"
+      }
+     ]
+    },
+    "cha": {
+     "low": 50,
+     "high": 58,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有得人心或帶人的紀錄。",
+     "cites": []
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "文臣無戰陣經歷。"
+    }
+   ],
+   "romance_differences": [],
+   "uncertain": [
+    "傳文是「熈伯」，即熙伯。",
+    "奉詔曉喻的對象是華歆（《華歆傳》）。"
+   ],
+   "omitted_zh": {
+    "other_names": "精簡版省略：遊戲顯示用不到別稱。",
+    "personality": "精簡版省略：可由事蹟看出，不另列。"
+   }
+  },
+  {
+   "rid": "r0574",
+   "id": "ying_shao",
+   "name_zh": "應劭",
+   "courtesy_zh": "仲遠",
+   "gender": "M",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "生年不詳。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "投奔袁紹後，曹操平定冀州（204）時他已經去世。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "001",
+      "quote": "劭懼，棄官赴袁紹。後太祖定冀州，劭時已死",
+      "layer": "裴注"
+     }
+    ],
+    "year_max": 204
+   },
+   "native_place": {
+    "text": "汝南郡",
+    "city_id": "runan",
+    "cites": [
+     {
+      "book": "hhs",
+      "vol": "035",
+      "quote": "時汝南應劭亦歸於紹",
+      "layer": "正文"
+     },
+     {
+      "book": "sgz",
+      "vol": "021",
+      "quote": "瑒祖奉，字世叔",
+      "layer": "裴注"
+     },
+     {
+      "book": "sgz",
+      "vol": "021",
+      "quote": "汝南應瑒字德璉",
+      "layer": "正文"
+     }
+    ]
+   },
+   "historicity": "正史",
+   "factions": [
+    {
+     "lord": "東漢",
+     "from": null,
+     "to": null
+    },
+    {
+     "lord": "袁紹",
+     "from": null,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "任泰山太守；舉薦一名孝廉後不到一個月又把他殺掉，邴原批評他糊塗。（裴注引《原別傳》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "011",
+       "quote": "應仲遠為泰山太守，舉一孝廉，旬月之間而殺之",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "011",
+       "quote": "仲遠之惑甚矣",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": 191,
+     "what_zh": "青州黃巾進犯泰山郡，他擊破敵軍。",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "009",
+       "quote": "太山太守應劭擊破之",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 193,
+     "what_zh": "曹操命他護送父親曹嵩到兗州，兵未到曹嵩已被陶謙派兵殺害；他畏罪棄官投奔袁紹。（裴注引《世語》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "001",
+       "quote": "太祖令泰山太守應劭送家詣兖州，劭兵未至",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "001",
+       "quote": "劭懼，棄官赴袁紹",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "投奔袁紹後，自稱「故太山太守」想拜鄭玄為師；鄭玄笑答孔門弟子不稱官位門第，他面有慚色。",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "035",
+       "quote": "故太山太守應中遠，北面稱弟子何如",
+       "layer": "正文"
+      },
+      {
+       "book": "hhs",
+       "vol": "035",
+       "quote": "回、賜之徒不稱官閥。』劭有慚色",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "撰《風俗通》《漢官儀》等，朝廷制度儀式靠他記錄而不亡。（裴注引《續漢書》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "諸所撰述《風俗通》等",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "朝廷制度，百官儀式，所以不亡者，由劭記之",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "原文沒有寫身高、面貌或鬚髮。",
+    "inferred_zh": "中老年郡守兼學者：面容嚴整、花白鬚，進賢冠、郡守印綬，手邊堆放典章簡冊，腰佩環首刀。",
+    "weapon_zh": "環首刀（推想）",
+    "age_stages": [
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要畫成名將；不要畫大型兵器。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 58,
+     "high": 66,
+     "evidence": "正史",
+     "reason_zh": "任太守時擊破來犯的黃巾；但護送曹嵩不及。",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "009",
+       "quote": "太山太守應劭擊破之",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "001",
+       "quote": "劭兵未至",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "war": {
+     "low": 25,
+     "high": 33,
+     "evidence": "不足",
+     "default_role": "文臣",
+     "reason_zh": "沒有個人武勇的紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 74,
+     "high": 82,
+     "evidence": "正史",
+     "reason_zh": "博學多識，著述豐富。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "亦博學多識，尤好事",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "世服其博聞",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "pol": {
+     "low": 58,
+     "high": 66,
+     "evidence": "正史",
+     "reason_zh": "熟知朝章典制，但有濫殺所舉孝廉的批評。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "所以不亡者，由劭記之",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "011",
+       "quote": "仲遠之惑甚矣",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "cha": {
+     "low": 40,
+     "high": 48,
+     "evidence": "正史",
+     "reason_zh": "舉人旋即殺之；事後畏罪棄官。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "011",
+       "quote": "舉一孝廉，旬月之間而殺之",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "001",
+       "quote": "劭懼，棄官赴袁紹",
+       "layer": "裴注"
+      }
+     ]
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "heng_e",
+     "reason_zh": "守郡禦寇。"
+    }
+   ],
+   "romance_differences": [
+    "演義第十回寫曹操遣他迎曹嵩，部下軍士逃回報訊；沒有寫他投袁紹。"
+   ],
+   "uncertain": [
+    "《後漢書》應劭本傳（卷四十八）不在本語料中。",
+    "曹嵩遇害年份與護送者各說不同，世語之說歸罪陶謙；年份取 193，與本庫其他考據一致。",
+    "邴原的批評出自裴注引《原別傳》，是在與孔融的對話中。",
+    "字：裴注引華嶠《漢書》作仲遠，《後漢書》鄭玄傳作「應中遠」，取仲遠。"
+   ],
+   "omitted_zh": {
+    "other_names": "精簡版省略：遊戲顯示用不到別稱。",
+    "personality": "精簡版省略：可由事蹟看出，不另列。"
+   }
+  },
+  {
+   "rid": "r0575",
+   "id": "chen_ji",
+   "name_zh": "陳紀",
+   "courtesy_zh": "元方",
+   "gender": "M",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "年七十一卒於官，卒年沒有寫明。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "建安初年拜大鴻臚，之後卒於任上，年七十一；確切年份本語料沒有。",
+    "cites": [
+     {
+      "book": "hhs",
+      "vol": "062",
+      "quote": "建安初，袁紹為太尉，讓於紀",
+      "layer": "正文"
+     },
+     {
+      "book": "hhs",
+      "vol": "062",
+      "quote": "年七十一，卒於官",
+      "layer": "正文"
+     }
+    ],
+    "year_min": 196,
+    "cause_zh": "卒於官任。"
+   },
+   "native_place": {
+    "text": "潁川郡許縣",
+    "city_id": "xuchang",
+    "cites": [
+     {
+      "book": "hhs",
+      "vol": "062",
+      "quote": "陳寔字仲弓，穎川許人也",
+      "layer": "正文"
+     }
+    ]
+   },
+   "historicity": "正史",
+   "factions": [
+    {
+     "lord": "東漢",
+     "from": null,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "遭黨錮時發憤著書數萬言，稱《陳子》。",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "062",
+       "quote": "及遭黨錮，發憤著書數萬言，號曰陳子",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "守父喪哀毀過度，幾乎喪命；豫州刺史上表表揚，在各城畫他的像來激勵風俗。",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "062",
+       "quote": "豫州刺史嘉其至行，表上尚書，圖像百城，以厲風俗",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 190,
+     "what_zh": "董卓遷都前向他徵詢，他直言遷都是下策，主張以德政並出兵討伐。",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "062",
+       "quote": "遷移至尊，誠計之末者",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 190,
+     "what_zh": "不願居司徒之位，見禍亂將起，立即赴平原相任；後歷太僕、尚書令。",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "062",
+       "quote": "實時之郡。璽書追拜太僕，又征為尚書令",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 196,
+     "what_zh": "建安初袁紹要把太尉讓給他，他不受，拜大鴻臚。",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "062",
+       "quote": "紀不受，拜大鴻臚",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "劉備曾與他和鄭玄往來，聽他們談治亂之道。（裴注引《華陽國志》諸葛亮語）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "033",
+       "quote": "先帝亦言吾周旋陳元方、鄭康成間，每見啟告，治亂之道悉矣",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "原文沒有寫身高、面貌或鬚髮。",
+    "inferred_zh": "六七十歲名士長者：面容清瘦端嚴、長白鬚，高冠深衣，手持書卷；守喪哀毀的事蹟可表現在清癯體態上。",
+    "weapon_zh": "無兵器",
+    "age_stages": [
+     "elder"
+    ],
+    "avoid_zh": "不要畫甲冑；不要畫得富態奢華。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有帶兵作戰的紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有個人武勇的紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 68,
+     "high": 76,
+     "evidence": "正史",
+     "reason_zh": "著書立說，對董卓遷都之議看得清楚。",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "062",
+       "quote": "發憤著書數萬言，號曰陳子",
+       "layer": "正文"
+      },
+      {
+       "book": "hhs",
+       "vol": "062",
+       "quote": "若欲徙萬乘以自安，將有累卵之危",
+       "layer": "正文"
+      }
+     ]
+    },
+    "pol": {
+     "low": 68,
+     "high": 76,
+     "evidence": "正史",
+     "reason_zh": "任平原相、尚書令、大鴻臚，主張修德政懷不附；另有恢復肉刑以減少死亡的刑法主張，其子陳羣在朝廷議論時引述。",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "062",
+       "quote": "宜修德政，以懷不附",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "022",
+       "quote": "臣父纪以为汉除肉刑而增加笞",
+       "layer": "正文"
+      }
+     ]
+    },
+    "cha": {
+     "low": 78,
+     "high": 86,
+     "evidence": "正史",
+     "reason_zh": "以至德孝行為後進景仰，父子並稱三君。",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "062",
+       "quote": "亦以至德稱。兄弟孝養",
+       "layer": "正文"
+      },
+      {
+       "book": "hhs",
+       "vol": "062",
+       "quote": "父子並著高名，時號三君",
+       "layer": "正文"
+      },
+      {
+       "book": "hhs",
+       "vol": "062",
+       "quote": "圖像百城，以厲風俗",
+       "layer": "正文"
+      }
+     ]
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "名士清議，取守勢。"
+    }
+   ],
+   "romance_differences": [],
+   "uncertain": [
+    "卒年：建安四年之說不在本語料，只填下限 196。",
+    "董卓徵詢遷都一事的年份取 190。",
+    "《後漢書》寫「字符方」，是元方之誤；依《三國志》裴注作元方。",
+    "同名：袁術部將、九江太守丹楊陳紀（《孫策傳》、演義第十七回）是另一人，未混入。"
+   ],
+   "omitted_zh": {
+    "other_names": "精簡版省略：遊戲顯示用不到別稱。",
+    "personality": "精簡版省略：可由事蹟看出，不另列。"
+   }
+  },
+  {
+   "rid": "r0576",
+   "id": "chen_qian",
+   "name_zh": "陳騫",
+   "courtesy_zh": "休淵",
+   "gender": "M",
+   "birth": {
+    "year": 201,
+    "basis": "推算",
+    "how": "列傳寫年八十一；卒年依《武帝紀》太康二年（281），虛歲回推 201。",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "035",
+      "quote": "元康二年薨，年八十一",
+      "layer": "正文"
+     },
+     {
+      "book": "js",
+      "vol": "003",
+      "quote": "十一月壬寅，大司馬陳騫薨",
+      "layer": "正文"
+     }
+    ]
+   },
+   "death": {
+    "year": 281,
+    "basis": "記載",
+    "how": "《武帝紀》太康二年十一月大司馬陳騫薨；列傳作元康二年（292），兩說見不確定欄。",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "003",
+      "quote": "十一月壬寅，大司馬陳騫薨",
+      "layer": "正文"
+     }
+    ],
+    "cause_zh": "正史未寫死因。"
+   },
+   "native_place": {
+    "text": "臨淮（廣陵）東陽縣",
+    "city_id": "xiapi",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "035",
+      "quote": "陳騫，臨淮東陽人也",
+      "layer": "正文"
+     },
+     {
+      "book": "js",
+      "vol": "035",
+      "quote": "矯本廣陵劉氏，為外祖陳氏所養",
+      "layer": "正文"
+     }
+    ]
+   },
+   "historicity": "正史",
+   "factions": [
+    {
+     "lord": "曹魏",
+     "from": 220,
+     "to": 265
+    },
+    {
+     "lord": "西晉",
+     "from": 265,
+     "to": 281
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "以尚書持節代行征蜀將軍，擊破寇隴右的蜀軍。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "以尚書持節行征蜀將軍，破賊而還",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 257,
+     "what_zh": "諸葛誕反，任安東將軍與王基等四面合圍壽春；事平後都督淮北諸軍事。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "028",
+       "quote": "使基及安東將軍陳騫等四面合圍",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "壽春平，拜使持節、都督淮北諸軍事",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 265,
+     "what_zh": "晉武帝受禪後以佐命之功升車騎將軍，封高平郡公。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "以佐命之勳，進車騎將軍，封高平郡公",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 274,
+     "what_zh": "任大將軍、都督揚州期間攻破吳國枳里城；後升太尉。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "攻拔吳枳裏城，破塗中屯戍",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "003",
+       "quote": "以大將軍陳騫爲太尉",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "入朝時指出胡烈、牽弘有勇無謀、不宜守邊，後二人果然兵敗身死。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "胡烈、牽弘皆勇而無謀",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "皆被寇喪沒",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "原文沒有寫身高、面貌、鬚髮或衣甲。",
+    "inferred_zh": "六七十歲宿將重臣：沉穩厚重、鬚髮灰白，高官朝服外可襯札甲、武冠，拄几杖（詔賜几杖）。",
+    "weapon_zh": "環首刀或節鉞（推想）",
+    "age_stages": [
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要畫成衝陣猛將。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 76,
+     "high": 80,
+     "evidence": "正史",
+     "reason_zh": "歷都督淮北、豫、荊、揚諸軍，有破蜀寇、拔吳城的戰果，但多是方面坐鎮，大戰不多。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "所在有績",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "攻拔吳枳裏城，破塗中屯戍",
+       "layer": "正文"
+      }
+     ]
+    },
+    "war": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "統帥型文臣",
+     "reason_zh": "沒有個人武勇的紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 78,
+     "high": 86,
+     "evidence": "正史",
+     "reason_zh": "史稱沉厚有智謀，預判胡烈、牽弘必敗。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "騫沈厚有智謀",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "而騫智度過之",
+       "layer": "正文"
+      }
+     ]
+    },
+    "pol": {
+     "low": 66,
+     "high": 74,
+     "evidence": "正史",
+     "reason_zh": "歷郡守刺史並著稱績；但被時人譏諂與家中糾紛。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "並著稱績",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "時人以為諂",
+       "layer": "正文"
+      }
+     ]
+    },
+    "cha": {
+     "low": 62,
+     "high": 70,
+     "evidence": "正史",
+     "reason_zh": "有度量，為士庶所懷；對皇帝傲慢、對太子恭敬受人議論。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "騫少有度量，含垢匿瑕，所在有績",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "為士庶所懷",
+       "layer": "正文"
+      }
+     ]
+    }
+   },
+   "skills": [
+    {
+     "skill_id": "composed",
+     "reason_zh": "少年時被夏侯玄侮辱，神色自若。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "為夏侯玄所侮，意色自若",
+       "layer": "正文"
+      }
+     ]
+    }
+   ],
+   "formations": [
+    {
+     "formation_id": "heng_e",
+     "reason_zh": "長年坐鎮方面，以守為主。"
+    }
+   ],
+   "romance_differences": [
+    "演義第一百十一回寫他任討諸葛誕的副先鋒，第一百十二回寫他與王基領精兵在後、截擊朱異；正史只寫他與王基等四面合圍。第一百十九回只寫他任車騎將軍。"
+   ],
+   "uncertain": [
+    "卒年：列傳作元康二年（292），《武帝紀》作太康二年（281）十一月；取本紀 281，因此生年推為 201。若依列傳則生於 212。列傳說他咸寧三年（277）已「年逾致仕」（過七十），與 201 相合；但又說他年少時被夏侯玄（209 年生）欺侮，較合 212，兩說不能完全調和。",
+    "征蜀、胡烈事年份未明。",
+    "攻枳里城依《武帝紀》在泰始十年（274）。",
+    "「子女穢行」是其弟稚所指控，他因此受譏。",
+    "《晉書》列傳把批評胡烈、牽弘寫在他咸寧初任太尉、大司馬之後，但胡烈死於泰始六年（270），批評應在此前；任太尉的時間《武帝紀》作泰始十年（274）。"
+   ],
+   "omitted_zh": {
+    "other_names": "精簡版省略：遊戲顯示用不到別稱。",
+    "personality": "精簡版省略：可由事蹟看出，不另列。"
+   }
+  },
+  {
+   "rid": "r0577",
+   "id": "wang_xiang_xibo",
+   "name_zh": "王象",
+   "courtesy_zh": "羲伯",
+   "gender": "M",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "生年不詳。",
+    "cites": []
+   },
+   "death": {
+    "year": 222,
+    "basis": "推算",
+    "how": "黃初三年救楊俊不成，自恨而發病死。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "023",
+      "quote": "黃初三年，車駕至宛",
+      "layer": "正文"
+     },
+     {
+      "book": "sgz",
+      "vol": "023",
+      "quote": "象自恨不能濟俊，遂發病死",
+      "layer": "裴注"
+     }
+    ],
+    "cause_zh": "自恨未能救楊俊，發病而死。"
+   },
+   "native_place": {
+    "text": "河內郡（楊俊傳稱本郡王象）",
+    "city_id": "luoyang",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "021",
+      "quote": "散騎常侍河內王象",
+      "layer": "正文"
+     },
+     {
+      "book": "sgz",
+      "vol": "023",
+      "quote": "本郡王象，少孤特",
+      "layer": "正文"
+     },
+     {
+      "book": "sgz",
+      "vol": "023",
+      "quote": "與同郡荀緯等俱爲魏太子所禮待",
+      "layer": "裴注"
+     }
+    ]
+   },
+   "historicity": "正史",
+   "factions": [
+    {
+     "lord": "曹操",
+     "from": null,
+     "to": 220
+    },
+    {
+     "lord": "曹魏",
+     "from": 220,
+     "to": 222
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "少年孤苦為人奴僕，牧羊時偷讀書挨打；楊俊把他贖出，替他娶妻置屋。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "023",
+       "quote": "使牧羊而私讀書，因被箠楚",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "023",
+       "quote": "俊嘉其才質，即贖象著家，聘娶立屋",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "并州刺史梁習向曹操推薦他與常林、楊俊、王淩、荀緯，曹操都任為縣長。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "023",
+       "quote": "林及楊俊、王淩、王象、荀緯，太祖皆以爲縣長",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 220,
+     "what_zh": "曹魏建立後任散騎侍郎、常侍，封列侯，受詔撰《皇覽》兼領祕書監，數年成書八百餘萬字。（裴注引《魏略》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "023",
+       "quote": "受詔撰《皇覽》，使象領秘書監",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "023",
+       "quote": "通合八百餘萬字",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": 222,
+     "what_zh": "文帝收押楊俊，他叩頭流血、拉住帝衣求情不成，自恨而病死。（裴注）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "023",
+       "quote": "時象見詔文，知俊必不免。乃當帝前叩頭，流血竟面",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "023",
+       "quote": "象自恨不能濟俊，遂發病死",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "原文沒有寫身高、面貌或鬚髮。",
+    "inferred_zh": "三四十歲的儒臣：面容溫厚、略帶少年寒苦留下的清瘦，短鬚，常侍冠服，抱一大疊簡冊。",
+    "weapon_zh": "無兵器（簡冊）",
+    "age_stages": [
+     "prime"
+    ],
+    "avoid_zh": "不要畫甲冑；不要畫成白髮老儒。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有帶兵作戰的紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有個人武勇的紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 74,
+     "high": 82,
+     "evidence": "正史",
+     "reason_zh": "新進文士中才最高，主持編纂大型類書。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "023",
+       "quote": "惟象才最高",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "023",
+       "quote": "象從延康元年始撰集，數歲成",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "pol": {
+     "low": 56,
+     "high": 64,
+     "evidence": "正史",
+     "reason_zh": "領祕書監、任常侍，主事是編書。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "023",
+       "quote": "遷爲常侍，封列侯",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "cha": {
+     "low": 70,
+     "high": 78,
+     "evidence": "正史",
+     "reason_zh": "性情溫厚、文采好，京師稱為儒宗。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "023",
+       "quote": "象既性器和厚，又文采溫雅，用是京師歸美",
+       "layer": "裴注"
+      }
+     ]
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "文臣無戰陣經歷。"
+    }
+   ],
+   "romance_differences": [],
+   "uncertain": [
+    "卒年依收楊俊在黃初三年推定。",
+    "多數事蹟出自裴注引《魏略》。"
+   ],
+   "omitted_zh": {
+    "other_names": "精簡版省略：遊戲顯示用不到別稱。",
+    "personality": "精簡版省略：可由事蹟看出，不另列。"
+   }
+  },
+  {
+   "rid": "r0578",
+   "id": "pei_xiu",
+   "name_zh": "裴秀",
+   "courtesy_zh": "季彥",
+   "gender": "M",
+   "birth": {
+    "year": 224,
+    "basis": "推算",
+    "how": "泰始七年（271）去世，年四十八，虛歲回推 224。裴注引《文章敘錄》說他二十五歲遷黃門侍郎，不久曹爽被殺（249），也相合。",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "035",
+      "quote": "泰始七年薨，時年四十八",
+      "layer": "正文"
+     },
+     {
+      "book": "sgz",
+      "vol": "023",
+      "quote": "年二十五，遷黃門侍郎。爽誅，以故吏免",
+      "layer": "裴注"
+     }
+    ]
+   },
+   "death": {
+    "year": 271,
+    "basis": "記載",
+    "how": "泰始七年三月，服寒食散誤飲冷酒而死。",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "035",
+      "quote": "服寒食散，當飲熱酒而飲冷酒，泰始七年薨",
+      "layer": "正文"
+     },
+     {
+      "book": "js",
+      "vol": "003",
+      "quote": "丙戌，司空、鉅鹿公裴秀薨",
+      "layer": "正文"
+     }
+    ],
+    "cause_zh": "服寒食散後應飲熱酒卻飲冷酒。"
+   },
+   "native_place": {
+    "text": "河東郡聞喜縣",
+    "city_id": "hongnong",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "035",
+      "quote": "裴秀，字季彥，河東聞喜人也",
+      "layer": "正文"
+     }
+    ]
+   },
+   "historicity": "正史",
+   "factions": [
+    {
+     "lord": "曹魏",
+     "from": null,
+     "to": 265
+    },
+    {
+     "lord": "西晉",
+     "from": 265,
+     "to": 271
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "八歲能寫文章，毌丘儉薦給曹爽，辟為掾；曹爽被誅後因故吏身分免官。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "八歲能屬文",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "爽乃辟為掾",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "爽誅，以故吏免",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 257,
+     "what_zh": "隨司馬昭討諸葛誕，參與謀劃。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "以行台從，豫參謀略",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 264,
+     "what_zh": "咸熙初改定官制，並議行五等爵。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "而秀改官制焉。秀議五等之爵",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 264,
+     "what_zh": "以司馬炎儀表非人臣之相為由向司馬昭進言，世子之位因此確定。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "中撫軍人望既茂，天表如此，固非人臣之相也",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "由是世子乃定",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 268,
+     "what_zh": "任司空後作《禹貢地域圖》十八篇，提出分率、准望等製圖六體。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "作《禹貢地域圖》十八篇",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "製圖之體有六焉",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "003",
+       "quote": "四年春正月辛未，以尚書令裴秀爲司空",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "原文沒有寫身高、面貌或鬚髮。",
+    "inferred_zh": "四十多歲的博學重臣：面容清俊、神情專注，短鬚，司空朝服，案上攤開方格地圖，手持尺與筆。",
+    "weapon_zh": "無兵器（筆與尺）",
+    "age_stages": [
+     "youth",
+     "prime"
+    ],
+    "avoid_zh": "不要畫白髮老人（他只活四十八歲）；不要畫甲冑。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 30,
+     "high": 38,
+     "evidence": "不足",
+     "default_role": "文臣",
+     "reason_zh": "沒有帶兵作戰的紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 25,
+     "high": 33,
+     "evidence": "不足",
+     "default_role": "文臣",
+     "reason_zh": "沒有個人武勇的紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 84,
+     "high": 92,
+     "evidence": "正史",
+     "reason_zh": "博學通達，創製圖六體，參謀略。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "023",
+       "quote": "弘通博濟，八歲能屬文",
+       "layer": "裴注"
+      },
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "製圖之體有六焉",
+       "layer": "正文"
+      }
+     ]
+    },
+    "pol": {
+     "low": 82,
+     "high": 90,
+     "evidence": "正史",
+     "reason_zh": "改定官制、創制朝儀，朝廷沿用；曾被彈劾由騎都尉劉尚替他占官稻田。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "秀創制朝儀，廣陳刑政，朝廷多遵用之",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "騎都尉劉尚為尚書令裴秀占官稻田",
+       "layer": "正文"
+      }
+     ]
+    },
+    "cha": {
+     "low": 68,
+     "high": 76,
+     "evidence": "正史",
+     "reason_zh": "年少有「後進領袖」之譽，當世名公。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "後進領袖有裴秀",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "035",
+       "quote": "在位四載，為當世名公",
+       "layer": "正文"
+      }
+     ]
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "文臣無獨立領兵紀錄。"
+    }
+   ],
+   "romance_differences": [
+    "演義第一百十二、一百十九回寫他參與謀議與受禪；與正史大致相合。"
+   ],
+   "uncertain": [
+    "李憙彈劾劉尚為他占官稻田，詔書不予追究。",
+    "製圖年份取約 268（任司空在泰始四年）。",
+    "五等封爵：裴注引《文章敘錄》寫封廣川侯，《晉書》寫濟川侯，不影響本檔。"
+   ],
+   "omitted_zh": {
+    "other_names": "精簡版省略：遊戲顯示用不到別稱。",
+    "personality": "精簡版省略：可由事蹟看出，不另列。"
+   }
+  },
+  {
+   "rid": "r0579",
+   "id": "pei_hui",
+   "name_zh": "裴徽",
+   "courtesy_zh": "文季",
+   "gender": "M",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "生年不詳。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "傅嘏傳裴注說他早亡，年份不明；正始九年（248）仍任冀州刺史。《輅別傳》記他與管輅談論何晏，可能在何晏死後（249），原文沒有寫明時間。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "021",
+      "quote": "徽、甝早亡",
+      "layer": "裴注"
+     },
+     {
+      "book": "sgz",
+      "vol": "029",
+      "quote": "輅後因得休，裴使君問：「何平叔一代才名，其實何如",
+      "layer": "裴注"
+     },
+     {
+      "book": "sgz",
+      "vol": "029",
+      "quote": "正始九年舉秀才",
+      "layer": "正文"
+     }
+    ]
+   },
+   "native_place": {
+    "text": "河東郡聞喜縣（從家族籍貫）",
+    "city_id": "hongnong",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "035",
+      "quote": "裴秀，字季彥，河東聞喜人也",
+      "layer": "正文"
+     },
+     {
+      "book": "sgz",
+      "vol": "023",
+      "quote": "潛少弟徽，字文季",
+      "layer": "裴注"
+     }
+    ]
+   },
+   "historicity": "正史",
+   "factions": [
+    {
+     "lord": "曹魏",
+     "from": 220,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": 227,
+     "what_zh": "太和初年傅嘏與荀粲談論不合，他溝通兩家的意思，使兩人交好。（裴注）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "010",
+       "quote": "裴徽通彼我之懷，爲二家騎驛",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "任吏部郎時，未滿二十歲的王弼來訪，他問聖人為何不談「無」。（裴注）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "028",
+       "quote": "時裴徽為吏部郎，弼未弱冠，往造焉",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": 248,
+     "what_zh": "任冀州刺史，經趙孔曜推薦徵管輅為文學從事，初見便清談整日不倦；正始九年舉管輅為秀才。（清談與舉薦細節出自裴注引《輅別傳》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "029",
+       "quote": "徽於是辟為文學從事，引與相見，大善友之",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "029",
+       "quote": "徙部鉅鹿，遷治中別駕",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "029",
+       "quote": "正始九年舉秀才",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "029",
+       "quote": "一相見，清論終日，不覺罷倦",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "正史",
+      "裴注"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "原文沒有寫身高、面貌或鬚髮。",
+    "inferred_zh": "中年清談名士刺史：面容清朗、長眉細鬚，便服寬袖、手執麈尾，樹下設床對坐。",
+    "weapon_zh": "無兵器（麈尾）",
+    "age_stages": [
+     "prime"
+    ],
+    "avoid_zh": "不要畫甲冑；不要畫成老邁。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 30,
+     "high": 38,
+     "evidence": "不足",
+     "default_role": "文臣",
+     "reason_zh": "沒有帶兵作戰的紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 25,
+     "high": 33,
+     "evidence": "不足",
+     "default_role": "文臣",
+     "reason_zh": "沒有個人武勇的紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 74,
+     "high": 82,
+     "evidence": "正史",
+     "reason_zh": "高才遠度、善言玄理，能通兩家之意。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "023",
+       "quote": "有高才遠度，善言玄妙",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "010",
+       "quote": "裴徽通彼我之懷",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "pol": {
+     "low": 54,
+     "high": 62,
+     "evidence": "正史",
+     "reason_zh": "任吏部郎、冀州刺史，能舉拔人才。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "023",
+       "quote": "字文季，冀州刺史",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "029",
+       "quote": "徽於是辟為文學從事",
+       "layer": "正文"
+      }
+     ]
+    },
+    "cha": {
+     "low": 66,
+     "high": 74,
+     "evidence": "正史",
+     "reason_zh": "與人交好、善於接引名士。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "021",
+       "quote": "嘏自少與兾州刺史裴徽、散騎常侍荀甝善",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "029",
+       "quote": "大善友之",
+       "layer": "正文"
+      }
+     ]
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "文臣無戰陣經歷。"
+    }
+   ],
+   "romance_differences": [],
+   "uncertain": [
+    "太和初取約 227。",
+    "多數事蹟出自裴注。"
+   ],
+   "omitted_zh": {
+    "other_names": "精簡版省略：遊戲顯示用不到別稱。",
+    "personality": "精簡版省略：可由事蹟看出，不另列。"
+   }
+  },
+  {
+   "rid": "r0580",
+   "id": "wang_xiong",
+   "name_zh": "王雄",
+   "courtesy_zh": "元伯",
+   "gender": "M",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "生年不詳。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "沒有記載。",
+    "cites": []
+   },
+   "native_place": {
+    "text": "琅邪郡臨沂縣（王祥同宗，孫王戎籍貫）",
+    "city_id": "xiapi",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "024",
+      "quote": "雄字元伯，太保祥之宗也",
+      "layer": "裴注"
+     },
+     {
+      "book": "js",
+      "vol": "043",
+      "quote": "王戎，字濬沖，琅邪臨沂人也",
+      "layer": "正文"
+     }
+    ]
+   },
+   "historicity": "正史",
+   "factions": [
+    {
+     "lord": "曹魏",
+     "from": null,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "歷任三縣有政績，孟達上表薦舉他兼資文武，文帝讓他參散騎之選。（裴注引《魏名臣奏》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "024",
+       "quote": "歷試三縣，政成人和",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "024",
+       "quote": "雄有膽智技能文武之姿",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "任涿郡太守時提醒幽州刺史崔林的別駕：吳質受皇帝親重，若以邊防不修為由殺你，崔林保得住你嗎？別駕轉告，崔林不為所動。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "024",
+       "quote": "若以邊塞不脩斬卿，使君寧能護卿邪",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "任幽州刺史時，黨羽想讓他兼領烏丸校尉，詆毀校尉田豫擾亂邊境、為國生事，田豫因此被調為汝南太守。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "026",
+       "quote": "幽州刺史王雄支黨欲令雄領烏丸校尉，毀豫亂邊，爲國生事",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 232,
+     "what_zh": "以幽州刺史身分由陸路與走海路的田豫並攻遼東；田豫一路無功而還，他這一路的結果沒有寫。（裴注引《戰略》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "014",
+       "quote": "幽州刺史王雄陸道，並攻遼東",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "014",
+       "quote": "豫行竟無成而還",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "以幽州刺史兼領校尉，用恩信安撫鮮卑，軻比能多次來獻。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "030",
+       "quote": "撫以恩信。比能數款塞",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 235,
+     "what_zh": "派勇士韓龍刺殺軻比能，鮮卑部落離散，邊境稍安。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "030",
+       "quote": "雄遣勇士韓龍刺殺比能",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "030",
+       "quote": "然後種落離散，互相侵伐，強者遠遁，弱者請服",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "原文沒有寫身高、面貌或鬚髮。",
+    "inferred_zh": "中年邊郡刺史：面容精悍、短硬鬚，皮裘外罩札甲、戴武冠，手按環首刀，背景可有北地邊塞。",
+    "weapon_zh": "環首刀（推想）",
+    "age_stages": [
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要畫成衝陣猛將；不要把刺客行動畫成他親手。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 60,
+     "high": 68,
+     "evidence": "不足",
+     "default_role": "統帥型文臣",
+     "reason_zh": "只記由陸路攻遼東，兵力與結果都沒有寫。",
+     "cites": []
+    },
+    "war": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "統帥型文臣",
+     "reason_zh": "詔書說他有「膽智技能文武之姿」，但沒有個人武勇的事例。",
+     "cites": []
+    },
+    "int": {
+     "low": 68,
+     "high": 76,
+     "evidence": "正史",
+     "reason_zh": "被薦有膽智、果而有謀，並以刺客解決邊患。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "024",
+       "quote": "雄天性良固，果而有謀",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "030",
+       "quote": "雄遣勇士韓龍刺殺比能",
+       "layer": "正文"
+      }
+     ]
+    },
+    "pol": {
+     "low": 72,
+     "high": 80,
+     "evidence": "正史",
+     "reason_zh": "歷縣有治績，在幽州以恩信撫邊。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "024",
+       "quote": "清慎持法",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "030",
+       "quote": "撫以恩信",
+       "layer": "正文"
+      }
+     ]
+    },
+    "cha": {
+     "low": 58,
+     "high": 66,
+     "evidence": "正史",
+     "reason_zh": "懷柔有術，能得外族款附；但黨羽為他詆毀田豫、奪其校尉之職。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "024",
+       "quote": "奉宣威恩，懷柔有術",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "026",
+       "quote": "毀豫亂邊，爲國生事",
+       "layer": "正文"
+      }
+     ]
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "heng_e",
+     "reason_zh": "守邊安撫。"
+    }
+   ],
+   "romance_differences": [],
+   "uncertain": [
+    "攻遼東一事出自裴注引《戰略》，他這一路的兵力與勝負未詳，故統帥用預設。",
+    "孟達薦語是推薦文字，可能偏美。",
+    "籍貫依王氏同宗推定。"
+   ],
+   "omitted_zh": {
+    "other_names": "精簡版省略：遊戲顯示用不到別稱。",
+    "personality": "精簡版省略：可由事蹟看出，不另列。"
+   }
+  },
+  {
+   "rid": "r0581",
+   "id": "jiang_xu",
+   "name_zh": "姜敘",
+   "courtesy_zh": "伯弈",
+   "gender": "M",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "生年不詳。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "平定隴右後的事蹟沒有記載。",
+    "cites": []
+   },
+   "native_place": {
+    "text": "天水郡（裴注稱天水姜伯弈之母）",
+    "city_id": "tianshui",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "025",
+      "quote": "天水姜伯弈之母也",
+      "layer": "裴注"
+     }
+    ]
+   },
+   "historicity": "正史",
+   "factions": [
+    {
+     "lord": "曹操",
+     "from": null,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "任撫夷將軍，擁兵屯駐歷城。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "叙爲撫夷將軍，擁兵屯歷",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "阜外兄姜叙屯歷城",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史",
+      "裴注"
+     ]
+    },
+    {
+     "year": 214,
+     "what_zh": "楊阜說明冀城之事，他在母親敦促下聽從楊阜計畫，聯合趙昂、尹奉等結盟討馬超。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "叙母慨然，勑叙從阜計",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "結謀，定討超約",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 214,
+     "what_zh": "起兵守鹵城，馬超出兵來攻不能攻下，內應又關閉冀城城門。馬超轉襲歷城，殺了他母親和兒子。（兒子遇害出自裴注引《列女傳》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "036",
+       "quote": "阜、敘起於鹵城，超出攻之，不能下",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "叙遂進兵入鹵",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "超被罵大怒，即殺叙母及其子",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "正史",
+      "裴注"
+     ]
+    },
+    {
+     "year": 214,
+     "what_zh": "馬超從漢中回來圍祁山，他們緊急求救；夏侯淵不等曹操指示就出兵解圍。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "超奔漢中，還圍祁山。叙等急求救",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "原文沒有寫身高、面貌、鬚髮或衣甲。",
+    "inferred_zh": "三四十歲的隴右地方武將：高顴風霜臉、濃短鬚，涼州式札甲外披白色喪色戰袍（演義寫衣白袍）。",
+    "weapon_zh": "長矛（推想）",
+    "age_stages": [
+     "prime"
+    ],
+    "avoid_zh": "不要畫成老將；不要畫華麗金甲。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 62,
+     "high": 70,
+     "evidence": "正史",
+     "reason_zh": "擁兵屯歷城，起兵守鹵城，馬超親自來攻不能攻下；但後方歷城被襲，祁山之圍要靠援軍。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "036",
+       "quote": "阜、敘起於鹵城，超出攻之，不能下",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "叙等急求救",
+       "layer": "正文"
+      }
+     ]
+    },
+    "war": {
+     "low": 62,
+     "high": 70,
+     "evidence": "不足",
+     "default_role": "武將",
+     "reason_zh": "沒有個人武勇的紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 45,
+     "high": 53,
+     "evidence": "不足",
+     "default_role": "武將",
+     "reason_zh": "沒有足夠的事例判斷智力。",
+     "cites": []
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "武將",
+     "reason_zh": "沒有治政事例。",
+     "cites": []
+    },
+    "cha": {
+     "low": 52,
+     "high": 60,
+     "evidence": "正史",
+     "reason_zh": "能結合鄉人共謀，但決心由母親催促。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "外與鄉人姜隱、趙昂、尹奉、姚瓊、孔信、武都人李俊、王靈結謀",
+       "layer": "正文"
+      }
+     ]
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "yu_lin",
+     "reason_zh": "據城起兵的地方步兵。"
+    }
+   ],
+   "romance_differences": [
+    "演義第六十四回寫他是楊阜姑表兄弟、母親八十二歲，衣白袍出陣大罵馬超，並與趙昂分屯歷城、祁山。"
+   ],
+   "uncertain": [
+    "起兵年份：《楊阜傳》寫十七年九月，但與冀城陷落（建安十八年）次序不合，依《武帝紀》與本庫他檔取 214。",
+    "裴松之指出《列女傳》稱楊阜為姜敘姑子，與本傳「外兄」內外不同。",
+    "字只見裴注引《列女傳》，原文作「伯弈」；後世也寫作伯奕。"
+   ],
+   "omitted_zh": {
+    "other_names": "精簡版省略：遊戲顯示用不到別稱。",
+    "personality": "精簡版省略：可由事蹟看出，不另列。"
+   }
+  },
+  {
+   "rid": "r0583",
+   "id": "zhao_ang",
+   "name_zh": "趙昂",
+   "courtesy_zh": "偉章",
+   "gender": "M",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "生年不詳。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "沒有記載。",
+    "cites": []
+   },
+   "native_place": {
+    "text": "天水郡（裴注稱天水趙偉璋）",
+    "city_id": "tianshui",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "025",
+      "quote": "天水趙偉璋妻，王氏女也",
+      "layer": "裴注"
+     }
+    ]
+   },
+   "historicity": "正史",
+   "factions": [
+    {
+     "lord": "曹操",
+     "from": null,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "與尹奉等早年俱有名聲，曾與楊阜同任涼州從事；後任羌道令、參軍事，官至益州刺史。（裴注）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "偉章、次曾與阜俱爲涼州從事",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "建安中，昂轉參軍事，徙居冀",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "昂爲羌道令",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "故益州刺史天水趙偉璋妻",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": 213,
+     "what_zh": "馬超攻冀城，他守城並勸韋康不要求和，韋康不聽。（裴注引《列女傳》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "欲與超和。昂諫不聽",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": 213,
+     "what_zh": "城陷後馬超扣他兒子趙月作人質；靠妻子王異結交超妻，才取得信任得以免禍。（裴注）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "又劫昂，質其嫡子月於南鄭",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "昂所以得信於超，全功免禍者，異之力也",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": 214,
+     "what_zh": "與楊阜、姜敘等共謀討馬超，逐走馬超後與王異堅守祁山，被圍三十日得救；趙月被馬超殺害。（圍城經過出自裴注）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "遂共閉門逐超，超奔漢中",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "爲超所圍，三十日救兵到，乃解。超卒殺異子月",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "原文沒有寫身高、面貌或鬚髮。",
+    "inferred_zh": "四十歲上下的涼州官吏兼守將：面容沉鬱、長臉、三綹鬚，布幘皮甲，手按佩刀，神情掙扎。",
+    "weapon_zh": "環首刀（推想）",
+    "age_stages": [
+     "prime"
+    ],
+    "avoid_zh": "不要畫成猛將；不要把王異的臂套畫在他身上。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 60,
+     "high": 68,
+     "evidence": "正史",
+     "reason_zh": "與妻守祁山三十日得解圍，但只守一城一地。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "異復與昂保祁山，爲超所圍，三十日救兵到",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "war": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "統帥型文臣",
+     "reason_zh": "沒有個人武勇的紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 62,
+     "high": 70,
+     "evidence": "正史",
+     "reason_zh": "從冀城到祁山出九奇（王異參與），但起事時為兒子猶豫。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "凡自冀城之難，至于祁山，昂出九奇",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "吾謀如是，事必萬全，當柰月何",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "pol": {
+     "low": 58,
+     "high": 66,
+     "evidence": "不足",
+     "default_role": "統帥型文臣",
+     "reason_zh": "只有縣令、參軍、刺史的履歷，沒有治績事例。",
+     "cites": []
+    },
+    "cha": {
+     "low": 52,
+     "high": 60,
+     "evidence": "正史",
+     "reason_zh": "少年有名，但主要靠妻子才取信於敵。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "偉章俱發名",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "昂所以得信於超，全功免禍者，異之力也",
+       "layer": "裴注"
+      }
+     ]
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "困守祁山。"
+    }
+   ],
+   "romance_differences": [
+    "演義第六十四回寫趙月為馬超裨將，起兵後即被斬；王氏親至祁山軍中勞軍。"
+   ],
+   "uncertain": [
+    "字一作偉璋（裴注引《列女傳》）。",
+    "多數事蹟出自裴注。",
+    "任益州刺史的時間沒有寫；當時益州多半不在曹操手中，應是遙領或只轄部分地區（推測）。"
+   ],
+   "omitted_zh": {
+    "other_names": "精簡版省略：遊戲顯示用不到別稱。",
+    "personality": "精簡版省略：可由事蹟看出，不另列。"
+   }
+  },
+  {
+   "rid": "r0584",
+   "id": "zhan_qian",
+   "name_zh": "棧潛",
+   "courtesy_zh": "彥皇",
+   "gender": "M",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "生年不詳。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "任燕中尉時辭病不就，後來去世，年份不明。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "025",
+      "quote": "後爲燕中尉，辭疾不就，卒",
+      "layer": "正文"
+     }
+    ],
+    "cause_zh": "正史未寫死因。"
+   },
+   "native_place": {
+    "text": "任城國",
+    "city_id": "puyang",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "025",
+      "quote": "初，任城棧潛",
+      "layer": "正文"
+     }
+    ]
+   },
+   "historicity": "正史",
+   "factions": [
+    {
+     "lord": "曹操",
+     "from": null,
+     "to": 220
+    },
+    {
+     "lord": "曹魏",
+     "from": 220,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "曹操時代歷任縣令，曾督守鄴城；太子曹丕沉迷打獵，他上書勸諫，曹丕不悅，但此後出遊稍有節制。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "嘗督守鄴城",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "太子不恱，然自後游出差簡",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 222,
+     "what_zh": "文帝要立郭貴嬪為皇后，他上疏以妾不可為妻勸阻，文帝不聽。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "中郎棧潛上疏曰",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "文帝不從，遂立為皇后",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "明帝時大興土木、疏遠宗室，他上疏請節省民力、重用親親。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "衆役並興，戚屬疏斥，潛上疏曰",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "後任燕中尉，稱病不就。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "後爲燕中尉，辭疾不就",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "原文沒有寫身高、面貌或鬚髮。",
+    "inferred_zh": "五六十歲的直諫官員：瘦削、稜角分明、灰鬚，進賢冠素色朝服，雙手捧笏上疏。",
+    "weapon_zh": "無兵器（笏板）",
+    "age_stages": [
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要畫甲冑；不要畫成諂媚神情。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 60,
+     "high": 68,
+     "evidence": "不足",
+     "default_role": "統帥型文臣",
+     "reason_zh": "只記督守鄴城，沒有作戰。",
+     "cites": []
+    },
+    "war": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "統帥型文臣",
+     "reason_zh": "沒有個人武勇的紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 68,
+     "high": 76,
+     "evidence": "正史",
+     "reason_zh": "上疏引經據史，切中時弊。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "王公設險以固其國，都城禁衞，用戒不虞",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "臣恐民力彫盡，下不堪命也",
+       "layer": "正文"
+      }
+     ]
+    },
+    "pol": {
+     "low": 68,
+     "high": 76,
+     "evidence": "正史",
+     "reason_zh": "就游獵、立后、營造三事直諫，陳壽在《后妃傳》評中稱其立后之論足為典範。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "衆役並興，戚屬疏斥，潛上疏曰",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "追觀陳群之議，棧潛之論，適足以為百王之規典",
+       "layer": "正文"
+      }
+     ]
+    },
+    "cha": {
+     "low": 50,
+     "high": 58,
+     "evidence": "不足",
+     "default_role": "統帥型文臣",
+     "reason_zh": "沒有得人心或帶人的紀錄。",
+     "cites": []
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "heng_e",
+     "reason_zh": "曾督守鄴城。"
+    }
+   ],
+   "romance_differences": [],
+   "uncertain": [
+    "生卒年不詳。",
+    "字出自裴注引應璩《書林》。"
+   ],
+   "omitted_zh": {
+    "other_names": "精簡版省略：遊戲顯示用不到別稱。",
+    "personality": "精簡版省略：可由事蹟看出，不另列。"
+   }
+  }
+ ]
+}

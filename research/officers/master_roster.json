@@ -30310,7 +30310,9 @@
   {
    "name_zh": "傅肜",
    "same_name": false,
-   "aliases": [],
+   "aliases": [
+    "傅彤"
+   ],
    "courtesy_zh": null,
    "gender": "M",
    "faction": "蜀漢",
@@ -30327,6 +30329,18 @@
     {
      "book": "sgz",
      "vol": "058"
+    },
+    {
+     "book": "yy",
+     "vol": "084"
+    },
+    {
+     "book": "yy",
+     "vol": "081"
+    },
+    {
+     "book": "yy",
+     "vol": "085"
     }
    ],
    "summary_zh": "夷陵斷後，罵吳不降戰死；演義作傅彤",
@@ -30335,9 +30349,17 @@
      "book": "sgz",
      "vol": "045",
      "quote": "吳狗！何有漢將軍降者"
+    },
+    {
+     "book": "yy",
+     "vol": "084",
+     "quote": "傅彤叱曰：「吾乃漢將，安肯降吳狗乎"
     }
    ],
-   "rid": "r0656"
+   "rid": "r0656",
+   "merged_rids": [
+    "r0669"
+   ]
   },
   {
    "name_zh": "李密",
@@ -30805,50 +30827,6 @@
     }
    ],
    "rid": "r0668"
-  },
-  {
-   "name_zh": "傅彤",
-   "same_name": false,
-   "aliases": [],
-   "courtesy_zh": null,
-   "gender": "M",
-   "faction": "蜀漢",
-   "roles": [
-    "統兵"
-   ],
-   "tier": "B",
-   "historicity": "正史",
-   "sources": [
-    {
-     "book": "sgz",
-     "vol": "045"
-    },
-    {
-     "book": "sgz",
-     "vol": "058"
-    },
-    {
-     "book": "yy",
-     "vol": "084"
-    },
-    {
-     "book": "yy",
-     "vol": "081"
-    },
-    {
-     "book": "yy",
-     "vol": "085"
-    }
-   ],
-   "summary_zh": "夷陵斷後，罵吳不降戰死（正史作傅肜）",
-   "cites": [
-    {
-     "book": "yy",
-     "vol": "084",
-     "quote": "傅彤叱曰：「吾乃漢將，安肯降吳狗乎"
-    }
-   ],
-   "rid": "r0669"
   },
   {
    "name_zh": "祖茂",
@@ -34375,7 +34353,7 @@
     "其他"
    ],
    "tier": "B",
-   "historicity": "正史有人、事蹟多出演義",
+   "historicity": "演義虛構",
    "sources": [
     {
      "book": "yy",
