@@ -38,7 +38,7 @@
 
 ### 3.1 人物立繪範本：「史詩電影」畫風（ADR-018，`flux3-klein`）
 
-可執行的版本在 [`tools/gen_portrait_probe.py`](../tools/gen_portrait_probe.py)（共用畫風 `STYLE`＋每人一段描述），改提示詞以腳本為準：
+可執行的版本在 [`tools/gen_portrait_probe.py`](../tools/gen_portrait_probe.py)（共用畫風 `STYLE`＋每人一段描述），這支腳本是**第一輪**的描述；已定案人物的描述、取捨與做法以 [`research/portraits/batch1_specs.json`](../research/portraits/batch1_specs.json) 為準（ADR-021）：
 ```text
 Epic cinematic key art for a historical war game set in China at the end of the Eastern Han dynasty, highly detailed digital painting, vivid saturated colours, a bright rim of light around the figure, wind-blown cloth, dynamic diagonal composition, camera at chest height. The figure is shown from the thighs up with realistic adult anatomy, a tall body and a head in natural lifelike proportion, the face sharp and finely detailed. {表情：眉、眼、嘴、視線} {年齡、臉型、鬍鬚} {該身分的服裝與頭飾} {一個動作與兵器} Behind him/her {該人物專屬的場景與光線} The expression is restrained, dignified and lifelike, like a serious historical film: the emotion is carried by the eyes and brows. Natural realistic facial features and skin texture. Bright soft light from the front fills the whole face, both cheeks and the eye sockets are clearly lit, bright catchlights in both eyes.
 ```
@@ -49,6 +49,8 @@ Epic cinematic key art for a historical war game set in China at the end of the 
 - **兵器以演義為準**（ADR-019）：演義只寫名稱、重量或長度的，刃形採後世通行畫法。鎧甲與衣服維持漢末。
 - **依據**：外貌、服裝取自 `research/officers/` 的 `art_brief`；用到演義的（關羽紅臉、諸葛亮羽扇）在腳本註明。
 - **寫法**：不寫否定句（模型沒有負面提示詞）、不寫比喻、不寫人名；旗幟寫明 plain，免得長出亂碼字；特徵寫得太重會被畫成誇張版（「長耳垂」畫成垂到下巴、「紅臉」連手一起紅）。
+- **兵器用草圖法**（ADR-021）：直接叫模型畫方天畫戟、蛇矛會變成斧頭或三叉。先讓人物握素桿 → 在圖上畫出扁平的兵器頭 → 用修圖模式上色 → **只把兵器那一塊貼回原圖**，臉、身體、坐騎不動。
+- **修圖模式會悄悄改臉**：每次上色後把臉放大跟前一版並排比對，有走樣就貼回。它改不動姿勢與表情，要換姿勢就重畫；但能去鬍、減齡、換衣服。
 - **審圖**：兵器有沒有斷開或兩頭都是刃、手指、耳朵、盔甲甲片、時代穿幫（帽翅、日式甲、摺扇）。
 
 ### 3.2 寶物靜物範本

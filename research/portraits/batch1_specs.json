@@ -1,0 +1,364 @@
+{
+ "_comment": "人物立繪規格：must 是必須符合的條件與出處，prompt 是送去生圖的描述；完整提示詞＝style＋prompt＋face。",
+ "style": "Powerful painted character portrait for a historical strategy game set in China in the late Eastern Han and Three Kingdoms period, refined realistic digital painting with soft visible brushwork, rich deep colours, camera at chest height, the figure shown from the thighs up with realistic adult anatomy and a head in natural lifelike proportion, the face sharp and finely detailed. ",
+ "face": " The expression is restrained, dignified and lifelike, like a serious historical film: the emotion is carried by the eyes and brows. Han Chinese facial features typical of the Central Plains, with a gently shaped brow, almond eyes with softly folded eyelids set level with the face, and a nose bridge of moderate height; natural realistic skin texture. Bright soft light from the front fills the whole face, both cheeks and the eye sockets are clearly lit, with only gentle natural modelling along the nose, brow and jaw, and catchlights in both eyes.",
+ "characters": [
+  {
+   "id": "liu_bei",
+   "name_zh": "劉備",
+   "age": 42,
+   "aura_zh": "仁德之主：溫厚可親，但骨子裡堅毅、百折不撓",
+   "must": [
+    {
+     "req": "短鬚，上唇與下巴修整",
+     "src": "使用者 2026-12-28 選定；刻意不照《三國志》卷42「先主無須」"
+    },
+    {
+     "req": "耳朵偏大，但仍是正常人的耳朵",
+     "src": "《三國志》卷32「顧自見其耳」；演義第1回「兩耳垂肩」"
+    },
+    {
+     "req": "雙股劍",
+     "src": "演義第1回"
+    },
+    {
+     "req": "君主打扮：錦袍、小髮冠，甲只露一點",
+     "src": "造型規則"
+    },
+    {
+     "req": "手臂修長",
+     "src": "《三國志》卷32「垂手下膝」；演義第1回「雙手過膝」"
+    },
+    {
+     "req": "仁慈而莊重，不可輕浮（不歪頭、不似笑非笑、不攤手招呼）",
+     "src": "使用者要求；演義第60回「仁慈寬厚，有長者風」"
+    },
+    {
+     "req": "勻稱的橢圓臉，不方也不瘦長",
+     "src": "使用者要求"
+    },
+    {
+     "req": "耳垂飽滿、手臂修長，稍微看得出來即可",
+     "src": "使用者要求"
+    }
+   ],
+   "avoid": [
+    "武將式的兇狠",
+    "垂到肩膀的誇張耳垂",
+    "紅袍"
+   ],
+   "prompt": "He is a 46-year-old Chinese lord with a tall, upright bearing, relaxed shoulders and noticeably long, naturally proportioned arms. He has a broad, kindly face with a gently defined firm jaw, a clean-shaven upper lip, chin and jawline, a fair warm complexion with a soft natural lustre, naturally rosy lips, and fine age lines at the outer corners of his eyes and across his forehead. Both ears are clearly visible, slightly larger than average, with full, gently elongated earlobes and realistic human proportions. His warm, attentive eyes meet the viewer's gaze with quiet determination. His brows are level and relaxed, his gaze unwavering, his lips gently but firmly closed. He wears a long ivory silk brocade robe with subtle woven cloud motifs, a right-overlapping Han-style crossed collar and wide ochre-gold brocade borders, a broad belt set with jade plaques, and an ochre cloak draped over both shoulders. A narrow strip of dark lamellar armour peeks out just beneath the belt. A compact gilt-bronze Chinese hair crown fits closely around his neatly bound topknot, secured by a horizontal hairpin. A matching pair of straight Han swords in dark lacquered scabbards hangs side by side at his left hip from the belt, two identical hilts with round disc pommels close together, and his left palm rests lightly on top of the two pommels. His long right arm reaches forward and slightly down with an open upturned palm, as if raising a kneeling man to his feet. Dark lamellar armour plates show clearly at his collar and beneath the belt. The background is a soft painted gradient of golden dawn mist with faint distant banners in muted ochre.",
+   "note": "使用者 2026-12-28 選定（半身）。full_prompt 是底圖描述，已含畫風（seed 11）。底圖只有一把劍，第二把由原劍複製後放在手與第一把劍後面；兩隻耳垂拉長 1.5 倍。使用者以一張遊戲立繪說明想要的感覺：只取年紀、短鬚與端正的站姿，服裝、頭冠、配色都是自己的。",
+   "full_prompt": "Powerful painted character portrait for a historical strategy game set in China in the late Eastern Han and Three Kingdoms period, refined realistic digital painting with soft visible brushwork, rich deep colours, camera at chest height. The figure is shown from the mid-thighs up with realistic adult anatomy, a tall body, broad shoulders and a small head in natural lifelike proportion, the face sharp and finely detailed. He is a 42-year-old Chinese lord, dignified, sincere and compassionate, a man who carries the suffering of his people in his heart. His expression is calm and steadfast: his lips are closed and level, his brows are relaxed and gently level, his open dark eyes look straight at the viewer with deep warm honest kindness. His head is held upright and straight. He has a well-proportioned full oval face of medium width, with a broad smooth forehead, gently full healthy cheeks, a softly rounded firm jaw and chin, a straight nose, and smooth warm healthy skin. He has a natural full black moustache that follows the line of his mouth and a short dense neatly trimmed black beard on his chin, with clean cheeks. His hair is combed back smoothly into a topknot. His ears are slightly larger than average with full, softly rounded, gently elongated earlobes. He stands tall, square and still like a ruler receiving an oath, shoulders level and broad. His long left arm is lowered with the hand closed firmly around the scabbards of his two swords at his hip, and his long right arm is bent with the hand resting quietly at his belt. He wears a long wide-sleeved heavy outer robe of matte deep ochre silk with a subtle woven cloud pattern and wide dark brown borders, worn hanging wide open in front to show a full-length ivory-white silk inner robe with a right-overlapping Han-style crossed collar and a restrained bronze-gold brocade edging, and a broad dark leather belt with simple green jade plaques. A dignified gilt-bronze ruler's hair crown fits around his topknot, secured by a horizontal hairpin. A matching pair of straight Han swords in dark lacquered scabbards hangs side by side at his left hip. The background is a soft painted golden dawn sky with mist and faint distant plain ochre banners. Han Chinese facial features typical of the Central Plains, with almond eyes set level with the face and a nose bridge of moderate height. Bright soft light from the front fills the whole face, both cheeks and the eye sockets are clearly lit, with catchlights in both eyes."
+  },
+  {
+   "id": "guan_yu",
+   "name_zh": "關羽",
+   "age": 42,
+   "aura_zh": "忠義無雙、傲視群雄的大將；使用者對目前版本說「不錯了」",
+   "must": [
+    {
+     "req": "臉色偏紅",
+     "src": "演義第1回「面如重棗」；使用者要求"
+    },
+    {
+     "req": "鳳眼、濃眉",
+     "src": "演義第1回「丹鳳眼，臥蠶眉」"
+    },
+    {
+     "req": "極長的美髯",
+     "src": "《三國志》卷36「羽美須髯」；演義第1回"
+    },
+    {
+     "req": "青龍偃月刀",
+     "src": "演義第1回"
+    },
+    {
+     "req": "綠色戰袍、頭巾",
+     "src": "演義與傳統形象"
+    }
+   ],
+   "avoid": [
+    "臉紅到像塗漆",
+    "手也變紅"
+   ],
+   "prompt": "He is a tall, mighty 42-year-old Chinese general with broad shoulders, a powerful chest and an upright, composed bearing. His face has a natural deep reddish-brown complexion with subtle variations in skin tone, while his hands have a natural warm tan complexion. He has long narrow eyes with gently upswept outer corners, slightly lowered upper eyelids and a steady, resolute forward gaze, thick full black eyebrows with a gentle arch and tapered ends, naturally deep rosy-red closed lips, and a slightly raised chin. His expression carries quiet pride and unwavering dignity. A full black moustache joins a magnificent, exceptionally long, dense black beard, smooth and lustrous, falling straight down the centre of his chest to his waist. He wears a deep green brocade war robe over dark iron lamellar armour made of small rectangular plates laced in rows with red cord, with the lamellar shoulder guards visible, a wide red sash, and a neatly folded dark green cloth headscarf wrapped over his topknot. He holds a massive Chinese crescent-bladed polearm upright along one side of his body, both hands firmly spaced apart on the long dark lacquered wooden shaft, one at lower chest height and the other near his waist. The shaft extends down beyond the lower edge of the picture. A single enormous steel blade rises from a metal socket at shoulder height beside his head. The blade is narrow at its base and flares out into a very broad, deep belly, with a long convex cutting edge sweeping up to a pointed tip, a thick curved spine and a small projecting hook on the back of the blade. A green dragon is engraved across the broad flat face of the steel blade. The entire blade is visible beside his head, its tip just above his headscarf, with a clear gap between the blade and his face. The background is a dark painted gradient of smoky brown and muted deep red.",
+   "note": "使用者 2026-12-28 選定（全身）。full_prompt 已含畫風，不必再加 style／face。做法：先用 full_prompt 畫手持長桿的全身底圖（seed 11）→ 縮小留出上方空間、貼青龍偃月刀草圖 → 修圖模式上色 → 鬍子加長到腰帶 → 腰以下拉長到約 8 個頭高。",
+   "full_prompt": "Powerful painted full-figure character art for a historical strategy game set in China in the late Eastern Han and Three Kingdoms period, refined realistic digital painting with soft visible brushwork and rich deep colours. Camera low at knee height looking up, the figure shown from the shins up, towering and monumental, realistic adult proportions about eight heads tall, the face sharp and finely detailed. He is a 42-year-old Chinese general, exceptionally tall and mighty, with immensely broad shoulders, a deep chest and a powerful straight back. He stands like a mountain in a wide planted stance, feet far apart, hips turned slightly to one side and chest open to the viewer. His right arm is stretched out to the side, his fist gripping a very thick, long, straight dark lacquered wooden pole planted upright on the ground beside him, the pole running straight up beyond the top edge of the picture. His left hand is raised to his chest, slowly stroking down his long beard between thumb and fingers. His face has a natural deep reddish-brown complexion, long narrow phoenix eyes with upswept outer corners half lowered in cool contempt, thick arched black eyebrows, deep red closed lips and a raised chin. A magnificent, exceptionally long, dense, silky black beard falls straight from his cheeks and chin to his waist. He wears a green cloth headscarf wrapped over his topknot with a gold-embroidered brow band and long tails flying behind, a deep green brocade war robe patterned with fine gold clouds, a cuirass of dark iron lamellar plates laced with red cord with a round polished bronze mirror on the chest, large layered lamellar shoulder guards edged in gold, bronze-studded leather forearm guards, a wide red sash under a heavy gold-plaqued belt, long armoured skirts of dark lamellar, tall black boots, and a vast dark green cloak lined in deep red, billowing wide behind him in the wind. The background is a dark dramatic painted sky of smoky brown and deep red dusk with drifting dust. Strong clear light from the front fills his whole face, both eye sockets clearly lit, with bright rim light along his shoulders and cloak. Han Chinese features, the expression restrained and proud like a serious historical film."
+  },
+  {
+   "id": "zhang_fei",
+   "name_zh": "張飛",
+   "age": 27,
+   "aura_zh": "萬人敵：猛烈、豪邁、一聲喝退曹軍，但不是丑角",
+   "must": [
+    {
+     "req": "豹頭環眼、燕頷虎鬚",
+     "src": "演義第1回"
+    },
+    {
+     "req": "丈八蛇矛（刃呈波浪彎曲）",
+     "src": "演義「丈八點鋼矛」「丈八蛇矛」；波浪刃是傳統圖像，原文沒寫"
+    },
+    {
+     "req": "壯碩有力",
+     "src": "《三國志》卷36「萬人之敵」"
+    },
+    {
+     "req": "騎馬衝過長坂橋、張口怒喝",
+     "src": "使用者要求；演義第42回「手綽蛇矛，立馬橋上」"
+    },
+    {
+     "req": "丈八蛇矛往斜下方刺，矛刃彎曲如蛇、完整入鏡",
+     "src": "使用者要求"
+    },
+    {
+     "req": "臉要年輕（約27歲）",
+     "src": "使用者要求"
+    },
+    {
+     "req": "騎黑馬",
+     "src": "演義第63回「騎深烏馬」"
+    }
+   ],
+   "avoid": [
+    "滑稽、瞪大眼的卡通表情",
+    "中年肥胖"
+   ],
+   "prompt": "He is a tall, powerfully built 38-year-old Chinese warrior general with a thick muscular neck, exceptionally broad shoulders, a deep powerful chest, strong forearms and a firm, trim waist. His face is broad and strongly boned, with a wide forehead, prominent cheekbones, a powerful square jaw and a full, projecting chin. He has dark weathered skin, naturally large round eyes with relaxed eyelids beneath thick bristling black brows, a thick black moustache and a dense, coarse black beard of medium length. The stiff whiskers fan boldly outward and slightly upward from both cheeks and the sides of his jaw, giving his beard a wide, rugged silhouette. His brows draw slightly together, his lips are firmly closed, and his steady, fierce gaze meets the viewer directly with fearless confidence. He holds his head high, shoulders squared and chest lifted, his powerful torso leaning slightly forward in a poised, commanding stance. He wears heavy black iron lamellar armour of small rectangular plates laced with dark blue cord, thick shoulder guards, a black war robe beneath, a wide leather belt with a solid bronze buckle, a dark cloak, and a plain black cloth wrapped around his topknot. His right hand grips the thick dark wooden shaft of a single exceptionally long spear at chest height. His left hand grips the same shaft lower down near his hip, so the shaft slants across his body from the lower right to the upper left of the picture and extends beyond the lower edge. A steel socket at shoulder height joins the shaft to a long, narrow, double-edged steel spearhead. The entire flat blade bends smoothly from side to side along a pronounced S-shaped central ridge. Both cutting edges follow the same flowing curves of the blade and converge at a single sharp tip. The broad face of the blade is turned toward the viewer, its complete curved silhouette clearly visible against the sky beside his head, with the tip inside the upper edge of the portrait. The background is a dark painted storm sky of blue-black clouds with a faint glow of distant lightning. Subtle cool rim light outlines his shoulders and bristling beard, with muted silver highlights on the black iron plates and polished steel blade.",
+   "note": "使用者 2026-12-28 選定（騎馬全身）。full_prompt 是底圖描述，已含畫風。做法：底圖手持素木桿斜下刺（seed 11）→ 清掉桿子前段、畫上蛇形矛刃草圖 → 修圖模式上色（seed 11）→ 只取矛刃與橋板貼回。黑馬依演義第63回「使丈八矛，騎深烏馬」。",
+   "full_prompt": "Powerful painted character art of a mounted warrior general and his warhorse for a historical strategy game set in China in the late Eastern Han and Three Kingdoms period, refined realistic digital painting with soft visible brushwork and rich deep colours. Low camera near the ground looking up, slightly tilted, the whole figure in the picture, explosive movement, strong diagonal composition, realistic adult human proportions, the face sharp and finely detailed. The black horse gallops at full speed across the bridge toward the right side of the picture at a three-quarter angle to the viewer, front legs reaching forward, dust bursting under its hooves. The rider leans far forward in the saddle over the horse's neck, one shoulder thrust ahead, his torn cloak streaming out behind him to the left. He is stabbing downward at an enemy on the ground ahead: he leans out over the near side of the horse, both fists gripping a very long thick straight dark wooden pole that slants steeply down from the upper left to the lower right of the picture, his right fist raised high beside his head at the rear of the pole, his left fist lower in front of his chest, the pole passing in front of the horse's neck and shoulder on the side nearest the viewer, its long front end pointing down to the ground at the lower right of the picture in front of the horse's legs, fully visible against the pale dust. The pole is a plain round wooden shaft with a blunt end. The horse is a huge heavy black stallion with a glossy jet black coat over hard bulging muscles, a wild black mane and tail flying in the storm wind, flared nostrils and fierce eyes, correct realistic horse anatomy with four legs, wearing a plain black leather bridle and breast strap with bronze fittings and a black saddle. The man is a 27-year-old Chinese warrior general in the full vigour of youth, a giant with a thick muscular neck, enormous shoulders, a deep powerful chest and massive forearms, holding a wooden bridge alone against an army. His face is broad and strongly boned with a square jaw and smooth taut healthy bronze skin without lines or wrinkles, turned to the viewer. His brows are driven down hard, and beneath them his natural-sized round dark eyes burn with murderous fury. He is bellowing a thunderous war cry, his mouth open wide with the teeth showing, his neck taut with straining muscles. His thick coarse black hair stands up and streams backward like black flames around a half-loosened topknot tied with a torn black cloth. His very thick black eyebrows sweep sharply upward at the outer ends. A short bristling jet black beard and stiff whiskers flare outward along his jaw like a tiger's mane, leaving his cheeks clear. He wears heavy black iron lamellar armour of small rectangular plates laced with dark blue cord, large shoulder guards cast as snarling leopard heads in dark bronze, a black war robe beneath, a wide brown leather belt with a round cast bronze beast-face plaque, lamellar armoured skirts, studded black leather forearm guards, black trousers, tall black leather boots, and a vast torn black cloak whipping wide behind him. They are on the planks of an old wooden bridge over a dark river, with yellow dust, broken willow branches, storm clouds and one distant flash of lightning behind. Strong clear light from the front fills the man's whole face, both eye sockets clearly lit, with cold rim light along his hair, shoulders and cloak. Han Chinese features, a real man in a serious historical war film."
+  },
+  {
+   "id": "cao_cao",
+   "name_zh": "曹操",
+   "age": 50,
+   "aura_zh": "亂世奸雄：有梟雄的份量與野心，奸只在眼神，不是小人相",
+   "must": [
+    {
+     "req": "有奸雄的氣勢，不可尖嘴猴腮像小人",
+     "src": "使用者要求（2026-12-28，此版已選定）"
+    },
+    {
+     "req": "長鬚",
+     "src": "演義第1回「細眼長髯」"
+    },
+    {
+     "req": "華貴深色袍、佩劍",
+     "src": "造型規則"
+    }
+   ],
+   "avoid": [
+    "瘦削尖臉",
+    "冷笑、賊笑",
+    "紫披風"
+   ],
+   "prompt": "He is a majestic 50-year-old Chinese ruler and conqueror, with a broad strong square face, a wide high forehead, full firm cheeks, a heavy jaw, a strong straight nose, thick black eyebrows, and a full well-groomed black beard and moustache touched with grey. His head is held high and level, and his long deep-set eyes look straight at the viewer with immense confidence, ambition and cold calculation, brows level, lips closed and composed, the calm of a man who commands a hundred thousand soldiers. He sits upright and immovable with squared broad shoulders on a wide dark carved wooden seat, both hands resting one over the other on the gold-inlaid pommel of a long straight sword standing point down before him. He wears a heavy black brocade robe with subtle dark blue and gold patterns, broad dark red borders and wide sleeves, open at the chest over silvered lamellar armour, a black fur mantle across his shoulders, and a small black lacquered crown with a jade pin over his tightly bound topknot. The background is a dark painted gradient of midnight blue and black with a faint glow of distant orange fire at one side.",
+   "note": "使用者 2026-12-28 選定，圖不再重畫。"
+  },
+  {
+   "id": "zhuge_liang_27",
+   "name_zh": "諸葛亮（出山）",
+   "age": 27,
+   "aura_zh": "天下第一謀士，年輕而洞悉一切",
+   "must": [
+    {
+     "req": "27 歲、完全無鬚",
+     "src": "使用者要求；《三國志》卷35「亮時年二十七」"
+    },
+    {
+     "req": "天下第一謀士的氛圍",
+     "src": "使用者要求"
+    },
+    {
+     "req": "看起來洞悉一切、極聰明",
+     "src": "使用者要求"
+    },
+    {
+     "req": "帽子、衣服、裝飾要成套搭配",
+     "src": "使用者要求"
+    },
+    {
+     "req": "文人臉，不是武將臉，也不像痞子",
+     "src": "使用者要求"
+    },
+    {
+     "req": "綸巾、鶴氅、羽扇",
+     "src": "演義第38、52回"
+    },
+    {
+     "req": "面如冠玉、有神仙之概",
+     "src": "演義第38回"
+    },
+    {
+     "req": "莊重沉穩，完全不輕佻",
+     "src": "使用者要求"
+    },
+    {
+     "req": "一眼就是漢人文士，不像西域人",
+     "src": "使用者要求"
+    },
+    {
+     "req": "羽扇斜靠胸腹前、手握在腰間，與 47 歲版相同",
+     "src": "使用者要求"
+    },
+    {
+     "req": "與壯年版同一張臉、同一套衣冠與姿勢，只差年輕無鬚",
+     "src": "使用者 2026-12-28 選定"
+    }
+   ],
+   "avoid": [
+    "青藍高頭巾配白袍的特定遊戲造型",
+    "皺眉煩惱",
+    "壞笑、歪頭",
+    "任何笑意",
+    "挑眉",
+    "俊美偶像臉",
+    "包頭布、深邃五官、華麗銅燈、帳篷星空"
+   ],
+   "prompt": "He is a 27-year-old Chinese recluse scholar of genius, with a gentle long oval face, full smooth clean-shaven cheeks, a softly rounded jaw, a flat gentle brow, a modest nose and luminous fair skin like pale jade, plain and natural in looks, a wise old soul in a young man. His forehead is completely smooth, with thin soft eyebrows resting level and wide apart; his calm clear almond eyes shine with quiet brilliance and look steadily at the viewer, unhurried and all-knowing; his lips are closed, level and relaxed. His face is serene, noble and grave. All his hair is combed up inside a tall soft plain black silk gauze scholar's cap made of cloth, with fine vertical folds, a level band across the top of his forehead and two long ribbons drifting behind his shoulders. He wears a pale grey-green crossed-collar scholar's robe with a dark sash, and over it a long loose open crane cloak with very wide flowing sleeves, of light matte ivory silk faintly woven with a feather pattern, its long front edges trimmed with a narrow band of fine white crane down. A white jade pendant hangs from the sash. He stands tall and at ease in a graceful three-quarter turn beside a large hanging silk scroll map painted in ink with rows of small mountain peaks and winding rivers. His right elbow is bent naturally and his long slender fingers lightly hold the slim handle of a broad soft full fan of layered long white crane feathers before his chest, tilted toward the map. His other hand rests inside the wide sleeve at his waist. The background is the quiet dim timber interior of a thatched cottage with a few bamboo scrolls and misty bamboo outside the open door, clear daylight falling on his face.",
+   "note": "使用者 2026-12-28 選定（半身，取代同日稍早的白袍黑巾版；舊版留存為 zhuge_liang_27_v1）。full_prompt 是修圖指令，底圖為定案的 zhuge_liang_47.png（seed 11），沒有其他後製。衣冠與壯年版相同，看不出尚未出仕。綸巾配色的發行前提醒同 zhuge_liang_47。",
+   "full_prompt": "Edit this image. Show the same man at 27 years old: completely clean-shaven, with no moustache and no beard, smooth bare upper lip, chin and jaw, smooth fresh youthful skin, the same face, eyes, eyebrows, nose and lips, the same calm composed gaze. Keep everything else exactly the same: the tall folded headdress, the hair, robes, feather fan, belt, jade pendant, pose, background, framing and painted style."
+  },
+  {
+   "id": "zhuge_liang_47",
+   "name_zh": "諸葛亮（北伐）",
+   "age": 47,
+   "aura_zh": "天下第一謀士，沉穩而洞悉一切",
+   "must": [
+    {
+     "req": "有鬚的壯年樣貌：薄髭加修整的短鬚",
+     "src": "使用者 2026-12-28 選定"
+    },
+    {
+     "req": "天下第一謀士的氛圍",
+     "src": "使用者要求"
+    },
+    {
+     "req": "看起來洞悉一切、極聰明",
+     "src": "使用者要求"
+    },
+    {
+     "req": "帽子、衣服、裝飾要成套搭配",
+     "src": "使用者要求"
+    },
+    {
+     "req": "文人臉，不是武將臉，也不像痞子",
+     "src": "使用者要求"
+    },
+    {
+     "req": "綸巾、鶴氅、羽扇",
+     "src": "演義第38、52回"
+    },
+    {
+     "req": "面如冠玉、有神仙之概",
+     "src": "演義第38回"
+    },
+    {
+     "req": "莊重沉穩，完全不輕佻",
+     "src": "使用者要求"
+    },
+    {
+     "req": "一眼就是漢人文士，不像西域人",
+     "src": "使用者要求"
+    },
+    {
+     "req": "羽扇大而有裝飾，斜靠胸腹前、手握在腰間，不可像在展示",
+     "src": "使用者要求"
+    },
+    {
+     "req": "高綸巾有摺紋、配飾精緻（銀雲紋、白鶴、玉帶鉤、玉環流蘇），兩眼大小一致",
+     "src": "使用者要求"
+    }
+   ],
+   "avoid": [
+    "青藍高頭巾配白袍的特定遊戲造型",
+    "皺眉煩惱",
+    "無神",
+    "任何笑意",
+    "挑眉",
+    "俊美偶像臉",
+    "包頭布、深邃五官、華麗銅燈、帳篷星空"
+   ],
+   "prompt": "He is a 47-year-old Chinese chancellor and master strategist, the most brilliant mind of his age, with a gentle long oval face, full smooth cheeks, a softly rounded jaw, a flat gentle brow, a modest nose and luminous fair skin like pale jade, a thin black moustache, clean cheeks, and one long narrow silky black beard growing from the chin down to the middle of his chest. His forehead is completely smooth, with thin soft eyebrows resting level and wide apart; his calm clear almond eyes shine with quiet brilliance and look steadily at the viewer, unhurried and all-knowing; his lips are closed, level and relaxed. His face is serene, noble and grave. All his hair is combed up inside a tall soft black-indigo silk gauze scholar's cap made of cloth, with fine vertical folds, a level band across the top of his forehead and two long ribbons drifting behind his shoulders. He wears a moon-white crossed-collar robe with a wide black-indigo sash, and over it a long loose open crane cloak with very wide flowing sleeves, of light matte ink-indigo silk faintly woven with a feather pattern, its long front edges trimmed with a narrow band of fine white crane down. A white jade pendant hangs from the sash. He stands tall and at ease in a graceful three-quarter turn beside a great silk campaign map of ink mountains and rivers hanging on a dark timber wall. His right elbow is bent naturally and his long slender fingers lightly hold the slim handle of a broad soft full fan of layered long white crane feathers before his chest, tilted toward the map. His other hand rests inside the wide sleeve at his waist. The background is a Han dynasty timber war council hall in soft shadow with one tall plain dark banner, clear daylight falling on his face.",
+   "note": "使用者 2026-12-28 選定（半身，取代同日稍早的深藍錦袍版；舊版留存為 zhuge_liang_47_v1）。full_prompt 一次畫成（seed 33），沒有後製。描述寫 38 歲，作為有鬚的壯年版使用。使用者以一張遊戲立繪說明想要的感覺：只取清瘦、長髮披肩、短鬚、背景清爽；高綸巾改墨藍配銀雲紋與白鶴，袍子為月白配墨黑銀邊。發行前仍應再比對一次造型相似度。 注意：墨藍高綸巾配淺色袍仍與 avoid 第一條「青藍高頭巾配白袍的特定遊戲造型」相近，公開發行前建議把綸巾改成墨黑（尚未裁決）。",
+   "full_prompt": "Powerful painted character portrait for a historical strategy game set in China in the late Eastern Han and Three Kingdoms period, refined realistic digital painting with soft visible brushwork, clear luminous colours, camera at chest height. The figure is shown from the mid-thighs up with realistic adult anatomy, a tall slender body and a small head in natural lifelike proportion, the face sharp and finely detailed. He is a 38-year-old Chinese scholar strategist, the most brilliant mind of his age, elegant, composed and quietly confident. He has a slim refined long oval face with smooth fair healthy skin and a soft natural glow, straight dark eyebrows, and clear bright perceptive eyes that look at the viewer as if he already knows the outcome, his lips closed and calm. He has a neat thin black moustache and a slim tidy pointed black goatee, with clean smooth cheeks. His long straight black hair falls loose behind his shoulders and down his back. He stands upright and relaxed, his body turned slightly to one side and his face toward the viewer. His right hand, held at his waist, holds a very large broad fan of many long white crane feathers with soft grey tips, layered evenly and closely side by side into one full rounded shape, its base covered by a finely carved dark lacquer mount inlaid with silver clouds, on a short dark handle, the feathers leaning lightly against his chest, his slender fingers closed naturally around the handle, his other hand resting behind his back. On his head he wears a tall elegant scholar's headdress of deep ink-blue silk gauze, standing high above his forehead, its front made of crisp even vertical folds that rise and widen gently toward the top, with a fitted band of finely chased silver openwork cloud scrolls across the brow and a small carved white jade crane at its centre, and two long slender silk ribbons falling behind his shoulders. He wears a long flowing wide-sleeved outer robe of pale moon-white silk with wide ink-black borders embroidered with fine silver clouds, worn open over a slate-grey inner robe with a right-overlapping Han-style crossed collar in white, and a broad dark brocade belt with a finely carved white jade buckle, from which hangs an exquisite carved jade ring pendant with a long silver-grey silk tassel. The background is a simple soft painted gradient of pale morning mist, light silver-blue fading into warm ivory, empty and calm. Han Chinese facial features typical of the Central Plains, with almond eyes set level with the face and a nose bridge of moderate height. Bright soft light from the front fills the whole face, both cheeks and the eye sockets are clearly lit, with catchlights in both eyes."
+  },
+  {
+   "id": "lu_bu",
+   "name_zh": "呂布",
+   "age": 27,
+   "aura_zh": "天下第一勇將：睥睨一切的霸氣",
+   "must": [
+    {
+     "req": "天下第一勇將的氣概",
+     "src": "使用者要求"
+    },
+    {
+     "req": "身材精壯：肩寬腰窄、肌肉結實，不是粗胖",
+     "src": "使用者要求"
+    },
+    {
+     "req": "頭上兩根很長的雉尾",
+     "src": "使用者要求；演義第5回「束髮金冠簪雉尾」"
+    },
+    {
+     "req": "方天畫戟，不可畫成斧頭或三叉",
+     "src": "使用者要求；演義第3回"
+    },
+    {
+     "req": "紅錦袍、獅蠻帶",
+     "src": "演義第5回"
+    },
+    {
+     "req": "騎赤兔馬：全身火炭般赤，無半根雜毛",
+     "src": "使用者要求；演義第3回、第5回"
+    },
+    {
+     "req": "手握方天畫戟最下段，高舉過頂",
+     "src": "使用者要求"
+    },
+    {
+     "req": "臉要年輕（約27歲）、無鬍鬚",
+     "src": "使用者要求"
+    }
+   ],
+   "avoid": [
+    "桶狀身材",
+    "裸上身",
+    "雉尾超過兩根"
+   ],
+   "prompt": "He is a 35-year-old Chinese warlord, the most feared fighter under heaven, tall and hard-muscled with broad square shoulders, a thick corded neck and a narrow tight waist. His face is rugged, mature and battle-hardened, with a strong square jaw, sharp cheekbones, a heavy brow ridge, very thick black eyebrows slanting down toward the nose, a black moustache and short full black beard joined to his sideburns. He looks down at the viewer from above, chin level, eyes blazing under lowered brows with ferocious pride and total dominance, lips pressed shut, jaw clenched. His black hair is bound in a high topknot inside a small gold crown, with loose strands whipping in the hot wind. He wears a close-fitting cuirass of small dark steel lamellar plates laced with scarlet cord, large sculpted bronze beast-face shoulder guards with bared fangs, a wide leather belt with a golden lion-face buckle, a crimson silk brocade war robe woven with golden flowers with the sleeves bound at the elbows, bare powerful forearms with hard defined muscles, black leather wrist guards, and an enormous crimson cloak billowing up behind him and filling the background. His body leans forward over the viewer, one shoulder thrust ahead, ready to charge. His right hand grips a plain straight vertical red lacquered pole at the left side of the picture that rises past the top edge. His left arm hangs at his side with the fist clenched hard. Behind him black smoke and roaring deep red fire.",
+   "note": "使用者 2026-12-28 選定（騎赤兔馬全身，取代先前的半身 A；半身版留存為 lu_bu_half）。full_prompt 是底圖描述，已含畫風；底圖寫 35 歲有鬚，後續步驟才改年輕。做法：底圖（seed 11）→ 貼定案戟頭、雉尾草圖並去鬚減齡 → 只拉長胸甲段使上身約 1.8 個頭高 → 壓反光、重畫馬毛（seed 22）→ 手改握戟桿最下段（seed 11）→ 戟桿重上圓柱明暗。",
+   "full_prompt": "Powerful painted character art of a mounted warlord and his warhorse for a historical strategy game set in China in the late Eastern Han and Three Kingdoms period, refined realistic digital painting with soft visible brushwork and rich deep colours. Low camera near the ground looking up, the whole horse and rider in the picture from the rider's topknot to the horse's hooves, towering and monumental, correct realistic horse anatomy with four legs, realistic adult human proportions, both faces sharp and finely detailed. The horse gallops at full speed straight toward the viewer at a three-quarter angle, one front leg reaching forward and the other folded, dust and embers bursting under its hooves. The rider leans forward in the saddle, his left hand holding the reins, his right arm swung out to the side at the left of the picture, his fist gripping a long straight red lacquered wooden pole that slants up beyond the top edge of the picture. The horse is a huge magnificent stallion, its whole coat one pure blazing fiery red like glowing coals, glossy over hard rippling muscles and swollen veins, with a long wild dark red mane and tail streaming like flames, flared nostrils and fierce bright eyes, wearing a black leather bridle with gold fittings and red tassels, a black and gold saddle over a dark embroidered saddle cloth, and a breast strap hung with red tassels. The rider is a 35-year-old Chinese warlord, the most feared fighter under heaven, tall and hard-muscled with broad square shoulders and a narrow waist. His face is rugged, mature and battle-hardened, with a strong square jaw, a heavy brow ridge, very thick black eyebrows slanting down toward the nose, a black moustache and short full black beard joined to his sideburns, eyes blazing under lowered brows with ferocious pride and total dominance, lips pressed shut, the face turned to the viewer. His black hair is bound in a high topknot inside a small gold crown, loose strands whipping in the wind. He wears a close-fitting cuirass of small dark steel lamellar plates laced with scarlet cord, large sculpted dark bronze beast-face shoulder guards with bared fangs, a wide leather belt with a golden lion-face buckle, a crimson silk brocade war robe woven with golden flowers with the sleeves bound at the elbows, bare powerful forearms, black leather wrist guards, lamellar armoured skirts, tall black leather war boots with gold bands, and an enormous crimson cloak streaming out behind him in the wind. The background is black smoke and roaring deep red fire over a scorched battlefield with flying embers. Strong clear light from the front fills the rider's whole face, both eye sockets clearly lit, fiery rim light along the horse and the cloak. Han Chinese features, serious like an epic historical film."
+  },
+  {
+   "id": "sun_shangxiang",
+   "name_zh": "孫尚香",
+   "age": 26,
+   "aura_zh": "剛猛英氣的女中豪傑，貌美但不嬌弱",
+   "must": [
+    {
+     "req": "才捷剛猛，有諸兄之風",
+     "src": "《三國志》卷37"
+    },
+    {
+     "req": "佩環首刀（美術轉譯）",
+     "src": "《三國志》卷37「侍婢百餘人，皆親執刀侍立」：執刀的是侍婢，不是她本人"
+    },
+    {
+     "req": "成年女性、完整服裝",
+     "src": "專案規則"
+    }
+   ],
+   "avoid": [
+    "暴露或性感化",
+    "嬌弱、撒嬌表情",
+    "過度現代妝容"
+   ],
+   "prompt": "She is a 26-year-old Chinese warrior princess from a family of generals, beautiful, athletic and formidable, with an oval face, a firm jaw, strong straight dark eyebrows and a healthy natural complexion with bare skin. Her brows are lowered in fierce focus, her bright eyes blaze straight at the viewer without a trace of fear, her chin raised, her lips closed hard. She wears a wisteria-purple silk battle robe closed high at the neck with dark gold borders, a full cuirass of small dark iron lamellar plates laced with violet cord, matching iron shoulder guards tied firmly with cords, leather bracers, a sturdy leather war belt and a long violet cloak whipping behind her in the wind. Her black hair is bound in a high topknot with a gold pin, loose strands and a violet ribbon flying in the wind. Her body is turned sideways in a low ready stance, weight forward. Her right hand has half drawn a straight single-edged Han ring-pommel sabre from the scabbard held in her left hand at her hip, a hand's length of bright steel flashing between hilt and scabbard. Behind her, blurred in cool violet river mist, stands a rank of armoured women guards holding upright sabres.",
+   "note": "使用者 2026-12-28 選定（全身，弓步拔環首刀）。做法：選定的半身圖換成環首刀 → 縮小後往下畫出弓步長腿草圖 → 修圖模式上色（seed 22）→ 貼回原圖五官、清掉右上角懸空的劍。大腿外側單邊甲片未接到腰帶，已告知使用者，維持原樣。"
+  }
+ ],
+ "review": "2026-12-28 由 GPT-6.3 Astra 逐份審過第一版，這是依意見修改後的第二版；呂布與曹操的描述沿用已出圖的版本。"
+}
