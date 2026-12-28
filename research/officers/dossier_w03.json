@@ -1,0 +1,4846 @@
+{
+ "officers": [
+  {
+   "rid": "r1796",
+   "id": "yang_huiyu",
+   "name_zh": "羊徽瑜",
+   "courtesy_zh": null,
+   "other_names": [
+    "景獻羊皇后",
+    "弘訓太后"
+   ],
+   "gender": "F",
+   "name_source": "《晉書》卷31",
+   "historicity": "正史",
+   "birth": {
+    "year": 214,
+    "basis": "推算",
+    "how": "咸寧四年（278）崩，年六十五（虛歲），回推 214 年。",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "031",
+      "quote": "咸寧四年，太后崩，時年六十五",
+      "layer": "正文"
+     }
+    ]
+   },
+   "death": {
+    "year": 278,
+    "basis": "記載",
+    "how": "本傳作咸寧四年，〈武帝紀〉記在六月。",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "003",
+      "quote": "祔葬景獻皇后羊氏于峻平陵",
+      "layer": "正文"
+     },
+     {
+      "book": "js",
+      "vol": "031",
+      "quote": "咸寧四年，太后崩，時年六十五",
+      "layer": "正文"
+     }
+    ],
+    "cause_zh": "正史沒有寫死因"
+   },
+   "native_place": {
+    "text": "泰山郡南城縣",
+    "city_id": "xiapi",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "031",
+      "quote": "景獻羊皇后諱徽瑜，泰山南城人",
+      "layer": "正文"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "司馬師",
+     "from": null,
+     "to": 255
+    },
+    {
+     "lord": "司馬炎（晉）",
+     "from": 265,
+     "to": 278
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "司馬師的元配夏侯氏去世後，續娶的吳氏被廢棄，之後娶羊徽瑜為妻；沒有子女。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "景懷皇后崩，景帝更娶鎮北將軍濮陽吳質女，見黜，復納后，無子",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 255,
+     "what_zh": "司馬師死後，繼嗣的司馬攸侍奉她住在別第。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "038",
+       "quote": "奉景獻羊后於別第，事後以孝聞",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 266,
+     "what_zh": "晉武帝受禪後，次年正月尊她為景皇后，住弘訓宮，稱弘訓太后。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "武帝受禪，居弘訓宮，號弘訓太后",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "003",
+       "quote": "尊景皇帝夫人羊氏曰景皇后，宮曰弘訓",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 266,
+     "what_zh": "屢次向武帝提起司馬師元配夏侯徽未獲追尊，泰始二年朝廷才追加號諡。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "弘訓太后每以為言，泰始二年始加號諡",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 278,
+     "what_zh": "去世，合葬峻平陵。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "003",
+       "quote": "祔葬景獻皇后羊氏于峻平陵",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "正史沒有寫身高、面貌。",
+    "inferred_zh": "西晉太后，出身泰山羊氏士族、蔡邕外孫女。中年以後形象為主：端肅清瘦、神情沉靜；深色曲裾或大袖禮服，高髻簪珥，手持書卷。壯年可作士族主婦裝束。",
+    "weapon_zh": "無",
+    "age_stages": [
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要鳳冠霞帔等明清樣式，不要兵器甲冑，不要濃豔妝扮。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "int": {
+     "low": 66,
+     "high": 74,
+     "evidence": "正史",
+     "reason_zh": "本傳稱聰敏有才行，沒有具體事例。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "后聰敏有才行。景懷皇后崩",
+       "layer": "正文"
+      }
+     ]
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "cha": {
+     "low": 50,
+     "high": 58,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    }
+   },
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "不是將領，若上陣只宜守勢。"
+    }
+   ],
+   "uncertain": [
+    "嫁給司馬師的年份史無明文，只知在夏侯氏死（234）與吳氏被廢之後。",
+    "籍貫泰山依規定取下邳。",
+    "司馬攸奉她居別第的年份依景帝崩年（255）推定。"
+   ],
+   "skills": [],
+   "omitted_zh": [
+    "精簡版省略 personality：性格可由事蹟與能力理由看出，另列會重複。",
+    "精簡版省略 romance_differences：《三國演義》沒有寫她的事，無從比較。"
+   ]
+  },
+  {
+   "rid": "r1798",
+   "id": "yang_yan",
+   "name_zh": "楊艷",
+   "courtesy_zh": "瓊芝",
+   "other_names": [
+    "武元楊皇后",
+    "元楊皇后"
+   ],
+   "gender": "F",
+   "name_source": "《晉書》卷31",
+   "historicity": "正史",
+   "birth": {
+    "year": 238,
+    "basis": "推算",
+    "how": "泰始十年（274）崩，年三十七（虛歲），回推 238 年。",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "031",
+      "quote": "崩於明光殿，絕于帝膝，時年三十七",
+      "layer": "正文"
+     }
+    ]
+   },
+   "death": {
+    "year": 274,
+    "basis": "記載",
+    "how": "本傳與〈武帝紀〉都作泰始十年。",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "003",
+      "quote": "秋七月丙寅，皇后楊氏崩",
+      "layer": "正文"
+     },
+     {
+      "book": "js",
+      "vol": "031",
+      "quote": "泰始十年，崩於明光殿",
+      "layer": "正文"
+     }
+    ],
+    "cause_zh": "病逝（本傳稱后有疾，未寫病名）"
+   },
+   "native_place": {
+    "text": "弘農郡華陰縣",
+    "city_id": "hongnong",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "031",
+      "quote": "武元楊皇后諱艷，字瓊芝，弘農華陰人也",
+      "layer": "正文"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "司馬炎（晉）",
+     "from": null,
+     "to": 274
+    }
+   ],
+   "events": [
+    {
+     "year": 266,
+     "what_zh": "晉武帝受禪後，次年（泰始二年）正月立她為皇后。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "武帝即位，立為皇后",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "003",
+       "quote": "宮曰弘訓。丙午，立皇后楊氏",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 267,
+     "what_zh": "武帝認為太子不能承擔大統，她以「立嫡以長」力爭，保住司馬衷（年份依立太子之年標示，本傳沒有寫爭論的時間）。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "立嫡以長不以賢，豈可動乎",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "003",
+       "quote": "立皇子衷爲皇太子",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 272,
+     "what_zh": "收了賈充妻郭氏的賄賂後，極力稱讚賈氏女，促成她成為太子妃。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "賈充妻郭氏使賂后，求以女為太子妃",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "然后盛稱賈后有淑德",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "泰始八年二月辛卯，冊拜太子妃",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 273,
+     "what_zh": "主持選良家女入宮，因性妒，只取白皙高大者，端正美麗的不留。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "后性妒，惟取潔白長大，其端正美麗者並不見留",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "003",
+       "quote": "詔聘公卿以下子女以備六宮",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 274,
+     "what_zh": "病重時請武帝納堂妹楊芷，以保太子。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "叔父駿女男胤有德色，願陛下以備六宮",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "appearance": [
+    {
+     "what_zh": "姿容美麗",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "后少聰慧，善書，姿質美麗，閑於女工",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "art_brief": {
+    "recorded_zh": "本傳稱姿質美麗，善書、嫻熟女工。",
+    "inferred_zh": "西晉皇后，二十多到三十多歲。面容端麗圓潤、目光有主見；皇后禮服為深色深衣，高髻步搖，佩組綬。病重時面色蒼白、倚几而坐。",
+    "weapon_zh": "無（可持筆或繭絲）",
+    "age_stages": [
+     "youth",
+     "prime"
+    ],
+    "avoid_zh": "不要唐代齊胸襦裙與花鈿，不要鳳冠霞帔，不要兵器。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "int": {
+     "low": 58,
+     "high": 66,
+     "evidence": "正史",
+     "reason_zh": "少聰慧、善書；但力主立太子、薦賈氏，後果很壞。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "后少聰慧，善書，姿質美麗",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "然后盛稱賈后有淑德",
+       "layer": "正文"
+      }
+     ]
+    },
+    "pol": {
+     "low": 52,
+     "high": 60,
+     "evidence": "正史",
+     "reason_zh": "能左右儲位與太子妃人選，但出於私心，且受賄。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "賈充妻郭氏使賂后",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "立嫡以長不以賢，豈可動乎",
+       "layer": "正文"
+      }
+     ]
+    },
+    "cha": {
+     "low": 46,
+     "high": 54,
+     "evidence": "正史",
+     "reason_zh": "甚得寵愛，但本傳直言性妒。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "甚被寵遇，生毗陵悼王軌",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "后性妒，惟取潔白長大",
+       "layer": "正文"
+      }
+     ]
+    }
+   },
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "不是將領，若上陣只宜守勢。"
+    }
+   ],
+   "uncertain": [
+    "爭立太子與薦賈氏的年份本傳未寫；267 依〈武帝紀〉立太子之年，272 依〈惠賈皇后傳〉冊妃之年標示。",
+    "立后日期本傳只寫「武帝即位」，〈武帝紀〉記在泰始二年正月丙午，故標 266。",
+    "本傳說聰慧、善書，也寫受賂與性妒，兩面並收。"
+   ],
+   "skills": [],
+   "omitted_zh": [
+    "精簡版省略 personality：性格可由事蹟與能力理由看出，另列會重複。",
+    "精簡版省略 romance_differences：《三國演義》沒有寫她的事，無從比較。"
+   ]
+  },
+  {
+   "rid": "r1799",
+   "id": "zuo_fen",
+   "name_zh": "左芬",
+   "courtesy_zh": null,
+   "other_names": [
+    "左棻",
+    "左貴嬪"
+   ],
+   "gender": "F",
+   "name_source": "《晉書》卷31",
+   "historicity": "正史",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有生年。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "本傳沒有寫卒年。",
+    "cites": [],
+    "cause_zh": "不詳，史料沒有記載"
+   },
+   "native_place": {
+    "text": "齊國臨淄（依兄左思本傳）",
+    "city_id": "beihai",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "092",
+      "quote": "左思，字太沖，齊國臨淄人也",
+      "layer": "正文"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "司馬炎（晉）",
+     "from": null,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": 272,
+     "what_zh": "因善作文章被武帝納入宮，泰始八年拜修儀，受詔作〈離思賦〉。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "芬少好學，善綴文，名亞于思，武帝聞而納之",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "武帝聞而納之。泰始八年，拜修儀",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "後來封貴嬪，容貌平常而不受寵愛，因才德受禮遇；談論文義時辭令清雅。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "後為貴嬪，姿陋無寵，以才德見禮",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "言及文義，辭對清華",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 274,
+     "what_zh": "元楊皇后崩，獻誄文。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "及元楊皇后崩，芬獻誄曰",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 276,
+     "what_zh": "武悼楊皇后入宮，她當座受詔作頌。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "咸寧二年，納悼后，芬于座受詔作頌",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "appearance": [
+    {
+     "what_zh": "本傳稱「姿陋」，並且身體瘦弱多病",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "後為貴嬪，姿陋無寵",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "體羸多患，常居薄室",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "art_brief": {
+    "recorded_zh": "本傳：姿陋、體羸多患、常居薄室。",
+    "inferred_zh": "寒門出身的女文士。身形單薄、面色偏淡、相貌樸實而眼神清亮；素淡的深衣、簡單髮髻、少飾物；伏案持筆，旁有簡冊與紙卷、油燈。",
+    "weapon_zh": "筆與書簡（非兵器）",
+    "age_stages": [
+     "youth",
+     "prime"
+    ],
+    "avoid_zh": "不要畫成豔麗寵妃，不要刻意醜化，不要兵器甲冑。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "war": {
+     "low": 8,
+     "high": 16,
+     "evidence": "正史",
+     "reason_zh": "體弱多病。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "體羸多患，常居薄室",
+       "layer": "正文"
+      }
+     ]
+    },
+    "int": {
+     "low": 74,
+     "high": 82,
+     "evidence": "正史",
+     "reason_zh": "文才僅次於左思，應詔作賦頌，辭對清華；沒有謀略事蹟。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "善綴文，名亞于思，武帝聞而納之",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "帝重芬詞藻，每有方物異寶，必詔為賦頌",
+       "layer": "正文"
+      }
+     ]
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "cha": {
+     "low": 56,
+     "high": 64,
+     "evidence": "正史",
+     "reason_zh": "談吐令左右稱美，但不受寵。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "左右侍聽，莫不稱美",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "姿陋無寵，以才德見禮",
+       "layer": "正文"
+      }
+     ]
+    }
+   },
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "不是將領，若上陣只宜守勢。"
+    }
+   ],
+   "uncertain": [
+    "名字本傳作「芬」，後世多作「棻」，照分配表用左芬。",
+    "籍貫取自其兄左思本傳；臨淄取最近的北海。",
+    "《晉書》沒有生卒年。出土的左棻墓誌記她字蘭芝，永康元年（300）三月十八日薨，稱「貴人」，與本傳「貴嬪」不同；目前只見二手錄文，未核拓本，所以卒年欄仍留空。"
+   ],
+   "skills": [],
+   "omitted_zh": [
+    "精簡版省略 personality：性格可由事蹟與能力理由看出，另列會重複。",
+    "精簡版省略 romance_differences：《三國演義》沒有寫她的事，無從比較。"
+   ]
+  },
+  {
+   "rid": "r1802",
+   "id": "yan_xian",
+   "name_zh": "嚴憲",
+   "courtesy_zh": "憲",
+   "other_names": [
+    "杜有道妻嚴氏"
+   ],
+   "gender": "F",
+   "name_source": "《晉書》卷96",
+   "historicity": "正史",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "只知享年六十六。女兒在 244 年以前已出嫁，可知她生於漢末，但無法定出年份。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "本傳只說年六十六卒。",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "096",
+      "quote": "其知人之鑒如此。年六十六卒",
+      "layer": "正文"
+     }
+    ],
+    "cause_zh": "正史沒有寫死因"
+   },
+   "native_place": {
+    "text": "京兆郡",
+    "city_id": "changan",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "096",
+      "quote": "杜有道妻嚴氏，字憲，京兆人也",
+      "layer": "正文"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "曹魏",
+     "from": null,
+     "to": 265
+    },
+    {
+     "lord": "晉",
+     "from": 265,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "十三歲嫁杜氏，十八歲守寡，不改嫁，撫育子杜植、女杜韡。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "096",
+       "quote": "十八而嫠居。子植、女韡並孤藐",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "096",
+       "quote": "誓不改節，撫育二子，教以禮度",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "傅玄正與何晏、鄧颺不和，眾人不敢結親；她判斷何晏等必敗，仍把女兒嫁給傅玄（244 年傅咸六歲時已稱她女兒為繼母，婚事應在此前）。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "096",
+       "quote": "晏等驕移，必當自敗，司馬太傅獸睡耳",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "096",
+       "quote": "行自有在。」遂與玄為婚",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "姪兒杜預被誣陷徵還，她寫信勸他忍辱。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "096",
+       "quote": "憲與預書戒之曰：「諺云忍辱至三公",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 244,
+     "what_zh": "看出六歲的傅咸不凡，以妹妹的女兒嫁他。（年份依傅咸 294 年卒、年五十六推算）",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "096",
+       "quote": "汝千里駒也，必當遠至",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "096",
+       "quote": "玄前妻子咸年六歲，嘗隨其繼母省憲",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "047",
+       "quote": "元康四年卒官，時年五十六",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "正史沒有寫外貌。",
+    "inferred_zh": "京兆士族寡母，以識人著稱。中老年為主：神情冷靜銳利、眉目分明；素色布帛深衣、髮髻以素簪固定，手持書信。青年時期可作素衣寡居的年輕母親。",
+    "weapon_zh": "無（持書信）",
+    "age_stages": [
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要華麗珠翠，不要兵器，不要畫成占卜術士。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "int": {
+     "low": 78,
+     "high": 86,
+     "evidence": "正史",
+     "reason_zh": "預見何晏、鄧颺敗亡與司馬懿的圖謀，識傅咸、勸杜預，本傳稱其知人。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "096",
+       "quote": "晏等驕移，必當自敗",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "096",
+       "quote": "咸後亦有名於海內。其知人之鑒如此",
+       "layer": "正文"
+      }
+     ]
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "cha": {
+     "low": 66,
+     "high": 74,
+     "evidence": "正史",
+     "reason_zh": "守節教子、親族受益，子女都有名聲。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "096",
+       "quote": "京兆人也。貞淑有識量",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "096",
+       "quote": "植遂顯名于時，韡亦有淑德",
+       "layer": "正文"
+      }
+     ]
+    }
+   },
+   "skills": [
+    {
+     "skill_id": "composed",
+     "reason_zh": "舉家親友都憂懼時，她判斷清楚、照樣結親。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "096",
+       "quote": "及憲許玄，內外以為憂懼",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "096",
+       "quote": "爾知其一，不知其他",
+       "layer": "正文"
+      }
+     ]
+    }
+   ],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "不是將領，若上陣只宜守勢。"
+    }
+   ],
+   "uncertain": [
+    "生卒年無法推定。",
+    "本傳寫「字憲」，以字為名沿用分配表。",
+    "杜預任秦州刺史被徵還的年份本傳未寫。",
+    "本傳作「司馬太傅獸睡」，指司馬懿。",
+    "傅咸見她的年份是由傅咸卒年與虛歲推算；婚事稱司馬懿為「太傅」，若照字面則在 239 年以後。"
+   ],
+   "omitted_zh": [
+    "精簡版省略 personality：性格可由事蹟與能力理由看出，另列會重複。",
+    "精簡版省略 romance_differences：《三國演義》沒有寫她的事，無從比較。"
+   ]
+  },
+  {
+   "rid": "r1803",
+   "id": "zhong_yan",
+   "name_zh": "鍾琰",
+   "courtesy_zh": "琰",
+   "other_names": [
+    "王渾妻鍾氏",
+    "鍾琰之"
+   ],
+   "gender": "F",
+   "name_source": "《晉書》卷96",
+   "historicity": "正史",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有生年。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有卒年。",
+    "cites": [],
+    "cause_zh": "不詳，史料沒有記載"
+   },
+   "native_place": {
+    "text": "潁川郡",
+    "city_id": "xuchang",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "096",
+      "quote": "王渾妻鍾氏，字琰，潁川人，魏太傅繇曾孫也",
+      "layer": "正文"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "曹魏",
+     "from": null,
+     "to": 265
+    },
+    {
+     "lord": "晉",
+     "from": 265,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "幼年即能作文，長大後博覽群籍，禮儀為親族所效法。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "096",
+       "quote": "琰數歲能屬文，及長，聰慧弘雅，博覽記籍",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "嫁王渾，生王濟；曾以王渾之弟王淪打趣丈夫。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "096",
+       "quote": "禮儀法度為中表所則。既適渾，生濟",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "096",
+       "quote": "若使新婦得配參軍，生子故不翅如此",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "隔帷觀察兵家子，斷定他才高而壽短，不許婚，幾年後那人果然去世。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "096",
+       "quote": "此人才足拔萃，然地寒壽促",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "096",
+       "quote": "遂止。其人數年果亡",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "與妯娌郝氏互相敬重，不以門第欺人，時人稱為「鍾夫人之禮」。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "096",
+       "quote": "琰不以貴陵郝，時人稱「鐘夫人之禮",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "appearance": [
+    {
+     "what_zh": "儀容舉止美好",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "096",
+       "quote": "美容止，善嘯詠，禮儀法度為中表所則",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "art_brief": {
+    "recorded_zh": "本傳：美容止、善嘯詠。",
+    "inferred_zh": "潁川鍾氏才女、王渾之妻。神態明朗、帶笑意與自信；大袖衫襦與長裙、較講究的高髻與玉飾；手持書卷，或作臨風長嘯的姿態；可立於帷後觀人。",
+    "weapon_zh": "無（持書卷）",
+    "age_stages": [
+     "youth",
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要兵器，不要愁苦柔弱的閨怨形象。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "int": {
+     "low": 76,
+     "high": 84,
+     "evidence": "正史",
+     "reason_zh": "博學能文，識人壽夭，本傳稱明鑒遠識。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "096",
+       "quote": "琰明鑒遠識，皆此類也",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "096",
+       "quote": "聰慧弘雅，博覽記籍",
+       "layer": "正文"
+      }
+     ]
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "cha": {
+     "low": 68,
+     "high": 76,
+     "evidence": "正史",
+     "reason_zh": "禮法為親族典範，與妯娌和睦。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "096",
+       "quote": "禮儀法度為中表所則",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "096",
+       "quote": "與郝雅相親重，郝不以賤下琰",
+       "layer": "正文"
+      }
+     ]
+    }
+   },
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "不是將領，若上陣只宜守勢。"
+    }
+   ],
+   "uncertain": [
+    "生卒年不詳。",
+    "本傳作「字琰」、鍾繇曾孫；《世說新語·賢媛》注引《王氏譜》一處作名琰之、鍾繇之孫，另一處又說是黃門侍郎鍾琰之女，彼此不合。名字沿用分配表，世系依本傳。",
+    "相兵家子應驗出自本傳，壽夭預言不宜當作超自然能力。"
+   ],
+   "skills": [],
+   "omitted_zh": [
+    "精簡版省略 personality：性格可由事蹟與能力理由看出，另列會重複。",
+    "精簡版省略 romance_differences：《三國演義》沒有寫她的事，無從比較。"
+   ]
+  },
+  {
+   "rid": "r1806",
+   "id": "li_wan",
+   "name_zh": "李婉",
+   "courtesy_zh": "淑文",
+   "other_names": [
+    "賈充前妻李氏"
+   ],
+   "gender": "F",
+   "name_source": "《世說新語·賢媛》劉孝標注引《婦人集》（南朝梁注）",
+   "historicity": "正史",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有生年。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "本傳沒有寫卒年；只知賈后廢（300）後得與賈充合葬，可知卒於此前。",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "040",
+      "quote": "及后廢，李氏乃得合葬",
+      "layer": "正文"
+     }
+    ],
+    "cause_zh": "正史沒有寫死因"
+   },
+   "native_place": {
+    "text": "馮翊郡東縣（依祖父李義的籍貫）",
+    "city_id": "changan",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "023",
+      "quote": "嚴幹字公仲，李義字孝懿，皆馮翊東縣人也",
+      "layer": "裴注"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "曹魏",
+     "from": null,
+     "to": 254
+    },
+    {
+     "lord": "晉",
+     "from": 265,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "嫁賈充，本傳稱淑美有才行，生二女賈荃、賈濬。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "040",
+       "quote": "初，充前妻李氏淑美有才行，生二女褒、裕",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 254,
+     "what_zh": "父親李豐被殺，她受牽連流放。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "040",
+       "quote": "父豐誅，李氏坐流徙",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 265,
+     "what_zh": "晉武帝即位大赦得以返回，詔許賈充置左右夫人，但郭槐反對，賈充只另築室安置她、不相往來。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "040",
+       "quote": "武帝踐阼，李以大赦得還，帝特詔充置左右夫人",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "040",
+       "quote": "乃爲李築室於永年里而不往來",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "郭槐的女兒成為太子妃後，盛陳威儀來見，她出門相迎，郭槐不覺屈膝下拜。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "040",
+       "quote": "既入戸，李氏出迎，槐不覺腳屈，因遂再拜",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "著《女訓》流傳於世。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "040",
+       "quote": "李氏作《女訓》行於世",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "本傳只說「淑美有才行」，沒有具體外貌。",
+    "inferred_zh": "魏中書令之女，經流放歸來。壯年以後形象：清瘦、有風霜而儀態端正、氣度懾人；青灰色素雅深衣、整齊低髻；手持所著《女訓》簡冊。青年期可作曹魏高門新婦。",
+    "weapon_zh": "無（持書卷）",
+    "age_stages": [
+     "youth",
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要囚服枷鎖的獵奇畫面，不要華麗后妃裝，不要兵器。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "int": {
+     "low": 66,
+     "high": 74,
+     "evidence": "正史",
+     "reason_zh": "有才行、有才氣，著《女訓》。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "040",
+       "quote": "彼有才氣，卿往不如不往",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "040",
+       "quote": "李氏作《女訓》行於世",
+       "layer": "正文"
+      }
+     ]
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "cha": {
+     "low": 62,
+     "high": 70,
+     "evidence": "正史",
+     "reason_zh": "氣度使郭槐不覺下拜；「有才氣」是賈充對郭槐說的話。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "040",
+       "quote": "既入戸，李氏出迎，槐不覺腳屈",
+       "layer": "正文"
+      }
+     ]
+    }
+   },
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "不是將領，若上陣只宜守勢。"
+    }
+   ],
+   "uncertain": [
+    "名「婉」字「淑文」都出自《世說新語·賢媛》注引《婦人集》（「充妻李氏，名婉字淑文。豐誅，徙樂浪」），《晉書》只稱李氏；該書不在本機原文內，已開維基文庫核對。",
+    "籍貫《晉書》未寫，依祖父李義的籍貫推定。",
+    "「有才氣」是賈充勸阻郭槐時的話，可能帶有勸阻用意。",
+    "流放與大赦年份依李豐誅（254）與武帝即位（265）。",
+    "郭槐見她時下拜一事見《晉書》，但《世說新語·賢媛》劉孝標注認為郭槐強悍、不會下拜，懷疑不實；同注引諸書，對她未歸賈充的原因說法也不同。"
+   ],
+   "skills": [],
+   "omitted_zh": [
+    "精簡版省略 personality：性格可由事蹟與能力理由看出，另列會重複。",
+    "精簡版省略 romance_differences：《三國演義》沒有寫她的事，無從比較。"
+   ]
+  },
+  {
+   "rid": "r1807",
+   "id": "guo_huai_jia",
+   "name_zh": "郭槐",
+   "courtesy_zh": null,
+   "other_names": [
+    "廣城君",
+    "宜城君"
+   ],
+   "gender": "F",
+   "name_source": "《晉書》卷40",
+   "historicity": "正史",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有生年。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "推算",
+    "how": "《晉書》沒有寫年份；惠帝即位（290）後受封宜城君，卒於太子被廢（299）之前。",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "040",
+      "quote": "惠帝即位，賈后擅權",
+      "layer": "正文"
+     },
+     {
+      "book": "js",
+      "vol": "031",
+      "quote": "宜城臨終執后手，令盡意于太子",
+      "layer": "正文"
+     }
+    ],
+    "year_min": 290,
+    "year_max": 299,
+    "cause_zh": "病逝（本傳只稱病篤）"
+   },
+   "native_place": {
+    "text": "太原郡陽曲縣（依伯父郭淮籍貫）",
+    "city_id": "jinyang",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "026",
+      "quote": "郭淮字伯濟，太原陽曲人也",
+      "layer": "正文"
+     },
+     {
+      "book": "sgz",
+      "vol": "026",
+      "quote": "淮弟配，字仲南，有重名，位至城陽太守",
+      "layer": "裴注"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "曹魏",
+     "from": null,
+     "to": 265
+    },
+    {
+     "lord": "晉",
+     "from": 265,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "嫁賈充為繼室；因猜疑鞭殺兒子的乳母，兩個兒子都因思念乳母而死。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "040",
+       "quote": "充婦廣城君郭槐，性妒忌",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "040",
+       "quote": "即鞭殺之。黎民戀念，發病而死",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 265,
+     "what_zh": "賈充前妻李氏遇赦歸來，她大怒，阻止賈充迎回。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "040",
+       "quote": "我有其分。李那得與我並",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 272,
+     "what_zh": "賄賂楊皇后，使女兒賈南風成為太子妃。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "賈充妻郭氏使賂后，求以女為太子妃",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "泰始八年二月辛卯，冊拜太子妃",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "想讓外孫女韓壽之女嫁給太子，太子也願意藉此自保，但賈午與賈后都不同意。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "053",
+       "quote": "賈后母郭槐欲以韓壽女為太子妃，太子亦欲婚韓氏以自固",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "屢勸賈后善待愍懷太子，臨終又告誡遠離趙粲與賈午，賈后沒有聽從。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "每勸厲后，使加慈愛",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "趙粲及午必亂汝事，我死後，勿復聽入",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "正史沒有寫郭槐本人的外貌（賈氏「短黑」之語是指賈公女，不用於她）。",
+    "inferred_zh": "太原郭氏出身、魯公夫人。中年為主：神情嚴厲、下頷緊收、目光戒備；封君禮服深赭色，金釵步搖，排場隆重。老年作病中執手叮嚀。",
+    "weapon_zh": "無",
+    "age_stages": [
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要畫持鞭打人的場面，不要漫畫式醜化，不要兵器。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "int": {
+     "low": 56,
+     "high": 64,
+     "evidence": "正史",
+     "reason_zh": "臨終看出趙粲、賈午會壞事，勸善待太子；但平日多因猜忌誤事。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "趙粲及午必亂汝事",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "040",
+       "quote": "郭疑乳母，又殺之，兒亦思慕而死",
+       "layer": "正文"
+      }
+     ]
+    },
+    "pol": {
+     "low": 44,
+     "high": 52,
+     "evidence": "正史",
+     "reason_zh": "能以賄賂促成女兒的婚事，又不顧屬官勸諫、以外孫為賈充嗣；但想以韓壽之女配太子則被女兒否決。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "031",
+       "quote": "賈充妻郭氏使賂后，求以女為太子妃",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "040",
+       "quote": "槐輒以外孫韓謐爲黎民子",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "053",
+       "quote": "賈后母郭槐欲以韓壽女為太子妃",
+       "layer": "正文"
+      }
+     ]
+    },
+    "cha": {
+     "low": 20,
+     "high": 28,
+     "evidence": "正史",
+     "reason_zh": "性妒忌、擅殺乳母，有明確惡評。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "040",
+       "quote": "廣城君郭槐，性妒忌",
+       "layer": "正文"
+      },
+      {
+       "book": "js",
+       "vol": "040",
+       "quote": "謂充私乳母，即鞭殺之",
+       "layer": "正文"
+      }
+     ]
+    }
+   },
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "不是將領，若上陣只宜守勢。"
+    }
+   ],
+   "uncertain": [
+    "卒年《晉書》無明文，只能定範圍。1930 年洛陽出土的郭槐柩銘，據二手著錄記她字媛韶、元康六年（296）卒、年六十，與範圍相合；未核拓本，不填入卒年欄。",
+    "籍貫依伯父郭淮推定。",
+    "郭淮裴注只說「淮弟配」有女嫁賈充。",
+    "《晉書》「時人譏之」說的是賈后給父母的特禮，不是她本人的作為，不作能力依據。",
+    "《世說新語·賢媛》注引《賈氏譜》說她名玉璜，與《晉書》的名「槐」不同。"
+   ],
+   "skills": [],
+   "omitted_zh": [
+    "精簡版省略 personality：性格可由事蹟與能力理由看出，另列會重複。",
+    "精簡版省略 romance_differences：《三國演義》沒有寫她的事，無從比較。"
+   ]
+  },
+  {
+   "rid": "r1926",
+   "id": "jinxiang_gongzhu",
+   "name_zh": "金鄉公主",
+   "courtesy_zh": null,
+   "other_names": [],
+   "gender": "F",
+   "name_source": "查無本名；「金鄉」是封號，沿用史書稱呼（《三國志·曹爽傳》附何晏事裴注）",
+   "historicity": "正史",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有生年。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有卒年。",
+    "cites": [],
+    "cause_zh": "不詳，史料沒有記載"
+   },
+   "native_place": {
+    "text": "沛國譙縣（依父親曹操籍貫）",
+    "city_id": "qiao",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "001",
+      "quote": "太祖武皇帝，沛國譙人也",
+      "layer": "正文"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "曹魏",
+     "from": null,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "嫁何晏。裴注引《魏末傳》說她是何晏同母妹，裴松之認為不可信。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "晏長於宮省，又尚公主",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "晏婦金鄉公主，即晏同母妹",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "公主若與沛王同生，焉得言與晏同母",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "正史",
+      "裴注"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（裴注引《魏末傳》）她對母親沛王太妃說何晏作惡日甚，擔心難以保身。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "晏爲惡日甚，將何保身",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": 249,
+     "what_zh": "（裴注引《魏末傳》）何晏被誅，司馬懿聽說她有先見之言，又看在沛王面上，赦免了她五六歲的兒子。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "宣王亦聞晏婦有先見之言，心常嘉之；且爲沛王故，特原不殺",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "史料沒有寫外貌。",
+    "inferred_zh": "曹魏公主、何晏之妻。壯年：神色憂慮而清醒，衣著華貴但素雅（淺色曲裾、玉佩），不施濃粉，可與以敷粉著稱的何晏作對比；身旁可有幼子。",
+    "weapon_zh": "無",
+    "age_stages": [
+     "youth",
+     "prime"
+    ],
+    "avoid_zh": "不要暗示兄妹亂倫傳聞，不要兵器，不要唐式宮裝。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "int": {
+     "low": 66,
+     "high": 74,
+     "evidence": "正史",
+     "reason_zh": "預見何晏將敗（裴注引《魏末傳》，裴松之對該書評價很低）。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "公主賢，謂其母沛王太妃曰",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "宣王亦聞晏婦有先見之言",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "cha": {
+     "low": 50,
+     "high": 58,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    }
+   },
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "不是將領，若上陣只宜守勢。"
+    }
+   ],
+   "uncertain": [
+    "生母有兩說：《魏末傳》稱與何晏同母（尹氏）；裴松之據〈諸王公傳〉認為若與沛王曹林同母（杜夫人）就不可能。取裴松之之說，不採同母。",
+    "事蹟全出裴注《魏末傳》，裴松之稱其為「厎下之書」，可信度低。",
+    "父親為曹操的推定依公主身分與沛王關係。"
+   ],
+   "skills": [],
+   "omitted_zh": [
+    "精簡版省略 personality：性格可由事蹟與能力理由看出，另列會重複。",
+    "精簡版省略 romance_differences：《三國演義》沒有寫她的事，無從比較。"
+   ]
+  },
+  {
+   "rid": "r1932",
+   "id": "guan_yinping",
+   "name_zh": "關銀屏",
+   "courtesy_zh": null,
+   "other_names": [
+    "關氏",
+    "關羽之女",
+    "關三小姐"
+   ],
+   "gender": "F",
+   "name_source": "民間傳說。「銀屏」目前最早追到 1986 年《三國外傳》（二手轉述，未核原書）；清宣統二年（1910）澄江墓碑只作「關氏三姐」；史書沒有留下名字",
+   "historicity": "正史有人、事蹟多出演義",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "正史沒有生年；演義說 219 年時「尚幼」。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有卒年。",
+    "cites": [],
+    "cause_zh": "不詳，史料沒有記載"
+   },
+   "native_place": {
+    "text": "河東郡解縣（依父親關羽籍貫）",
+    "city_id": "hongnong",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "036",
+      "quote": "關羽字雲長，本字長生，河東解人也",
+      "layer": "正文"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "劉備（蜀漢）",
+     "from": null,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": 219,
+     "what_zh": "孫權派人替兒子求婚，關羽辱罵使者、不許婚。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "036",
+       "quote": "權遣使為子索羽女，羽罵辱其使，不許婚，權大怒",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 219,
+     "what_zh": "（演義）使者是諸葛瑾，關羽以「虎女安肯嫁犬子」拒絕；書中說此女「尚幼」。",
+     "cites": [
+      {
+       "book": "yy",
+       "vol": "073",
+       "quote": "吾虎女安肯嫁犬子乎",
+       "layer": "演義"
+      },
+      {
+       "book": "yy",
+       "vol": "073",
+       "quote": "其女尚幼，未許字人",
+       "layer": "演義"
+      }
+     ],
+     "sources": [
+      "演義"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（民間傳說）荊州失守後逃到成都，投靠劉備。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "澄江關三小姐傳說（老家河南家譜館網頁轉錄）",
+       "era": "近代口傳，網頁為 2021 年；同頁所錄墓碑立於清宣統二年（1910）",
+       "url": "https://www.vipjiapu.com/zpzongci/595.html",
+       "quote": "关银屏怀着为父报仇、为国雪恨的志愿逃到成都",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": 225,
+     "what_zh": "（民間傳說）諸葛亮南征時作媒，嫁李恢之子，隨李恢父子南征立功。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "澄江關三小姐傳說（老家河南家譜館網頁轉錄）",
+       "era": "近代口傳，網頁為 2021 年；同頁所錄墓碑立於清宣統二年（1910）",
+       "url": "https://www.vipjiapu.com/zpzongci/595.html",
+       "quote": "亲自作媒，把关银屏许配给李恢的儿子李蔚为妻",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "澄江關三小姐傳說（老家河南家譜館網頁轉錄）",
+       "era": "近代口傳，網頁為 2021 年；同頁所錄墓碑立於清宣統二年（1910）",
+       "url": "https://www.vipjiapu.com/zpzongci/595.html",
+       "quote": "关银屏随李恢父子南征中，立下了汗马功劳",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（民間傳說）定居俞元，教當地人紡織、耕種、讀書；死後葬於梳妝台附近，當地稱「關三小姐」。1910 年的墓碑題「關氏三姐」，與李恢之子合葬。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "澄江關三小姐傳說（老家河南家譜館網頁轉錄）",
+       "era": "近代口傳，網頁為 2021 年；同頁所錄墓碑立於清宣統二年（1910）",
+       "url": "https://www.vipjiapu.com/zpzongci/595.html",
+       "quote": "亲自教俞元人民纺织、耕种，教俞元人民读书识字",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "澄江關三小姐傳說（老家河南家譜館網頁轉錄）",
+       "era": "近代口傳，網頁為 2021 年；同頁所錄墓碑立於清宣統二年（1910）",
+       "url": "https://www.vipjiapu.com/zpzongci/595.html",
+       "quote": "寿亭侯女关氏三姐之墓",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "澄江關三小姐傳說（老家河南家譜館網頁轉錄）",
+       "era": "近代口傳，網頁為 2021 年；同頁所錄墓碑立於清宣統二年（1910）",
+       "url": "https://www.vipjiapu.com/zpzongci/595.html",
+       "quote": "把她送到她喜欢遥望的梳妆台附近安葬",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    }
+   ],
+   "appearance": [
+    {
+     "what_zh": "（民間傳說）生得美麗聰慧",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "澄江關三小姐傳說（老家河南家譜館網頁轉錄）",
+       "era": "近代口傳，網頁為 2021 年；同頁所錄墓碑立於清宣統二年（1910）",
+       "url": "https://www.vipjiapu.com/zpzongci/595.html",
+       "quote": "关银屏生得美丽聪慧，十八岁就学得一身武艺",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    }
+   ],
+   "art_brief": {
+    "recorded_zh": "正史、演義沒有寫外貌；傳說只說美麗聰慧、有武藝。",
+    "inferred_zh": "蜀漢名將之女、南中定居者。成年形象（約二十歲以上）：眉目英挺承父風但不蓄鬚不紅臉；束髮、合身皮札甲罩青綠短戰袍；定居南中後作樸素衣裙、持紡錘或簡冊。",
+    "weapon_zh": "長兵器或佩劍（推想；傳說沒有指定兵器）",
+    "age_stages": [
+     "youth",
+     "prime"
+    ],
+    "avoid_zh": "不要照搬商業遊戲的巨錘、盾牌或造型，不要童女形象，不要露膚鎧甲。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 50,
+     "high": 58,
+     "evidence": "民間傳說",
+     "reason_zh": "傳說只說隨李恢父子南征立功，沒有獨自領軍或具體戰役。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "澄江關三小姐傳說（老家河南家譜館網頁轉錄）",
+       "era": "近代口傳，網頁為 2021 年；同頁所錄墓碑立於清宣統二年（1910）",
+       "url": "https://www.vipjiapu.com/zpzongci/595.html",
+       "quote": "关银屏随李恢父子南征中，立下了汗马功劳",
+       "layer": "民間傳說"
+      }
+     ]
+    },
+    "war": {
+     "low": 62,
+     "high": 70,
+     "evidence": "民間傳說",
+     "reason_zh": "傳說說十八歲已學得一身武藝，沒有交手的戰例。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "澄江關三小姐傳說（老家河南家譜館網頁轉錄）",
+       "era": "近代口傳，網頁為 2021 年；同頁所錄墓碑立於清宣統二年（1910）",
+       "url": "https://www.vipjiapu.com/zpzongci/595.html",
+       "quote": "十八岁就学得一身武艺",
+       "layer": "民間傳說"
+      }
+     ]
+    },
+    "int": {
+     "low": 45,
+     "high": 53,
+     "evidence": "不足",
+     "default_role": "武將",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "pol": {
+     "low": 52,
+     "high": 60,
+     "evidence": "民間傳說",
+     "reason_zh": "傳說說她在俞元教民耕織識字。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "澄江關三小姐傳說（老家河南家譜館網頁轉錄）",
+       "era": "近代口傳，網頁為 2021 年；同頁所錄墓碑立於清宣統二年（1910）",
+       "url": "https://www.vipjiapu.com/zpzongci/595.html",
+       "quote": "亲自教俞元人民纺织、耕种",
+       "layer": "民間傳說"
+      }
+     ]
+    },
+    "cha": {
+     "low": 70,
+     "high": 78,
+     "evidence": "民間傳說",
+     "reason_zh": "傳說說當地人敬重懷念，世代祭掃。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "澄江關三小姐傳說（老家河南家譜館網頁轉錄）",
+       "era": "近代口傳，網頁為 2021 年；同頁所錄墓碑立於清宣統二年（1910）",
+       "url": "https://www.vipjiapu.com/zpzongci/595.html",
+       "quote": "大家都很敬重她，都称她为\"关三小姐\"",
+       "layer": "民間傳說"
+      }
+     ]
+    }
+   },
+   "formations": [
+    {
+     "formation_id": "yan_yue",
+     "reason_zh": "傳說中隨軍南征的年輕女將，取攻守兼備的正面陣。"
+    },
+    {
+     "formation_id": "chang_she",
+     "reason_zh": "南中山地行軍。"
+    }
+   ],
+   "romance_differences": [
+    "演義第七十三回寫明求婚使者是諸葛瑾，並有「虎女」之語；正史只說「權遣使」，沒有使者姓名。",
+    "南征、嫁李氏、教民等都是地方傳說，正史與演義沒有。"
+   ],
+   "uncertain": [
+    "《三國志·李恢傳》寫李恢子名遺；墓碑與傳說網頁寫李蔚（網頁也混用李遺）。",
+    "1910 年墓碑只稱關氏三姐，「銀屏」之名不能上推到清代。",
+    "南征年份依正史南征（225）標示，婚事本身沒有史料。",
+    "「關鳳」是現代作品用名，不採用。",
+    "傳說只找到近代網頁轉錄，與 1986 年《三國外傳》的故事大致相同，原書未核；同頁簡介段另混有百科與電子遊戲的說法（趙雲弟子、關鳳等），一律不採。"
+   ],
+   "skills": [],
+   "omitted_zh": [
+    "精簡版省略 personality：性格可由事蹟與能力理由看出，另列會重複。"
+   ]
+  },
+  {
+   "rid": "r1933",
+   "id": "bao_sanniang",
+   "name_zh": "鮑三娘",
+   "courtesy_zh": null,
+   "other_names": [],
+   "gender": "F",
+   "name_source": "《花關索傳》（明成化說唱詞話）；另見浙江武康、四川昭化的地方傳說；明成化十四年（1478）重刊；地方傳說見清代方志",
+   "historicity": "傳說人物",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "傳說人物，作品沒有給生年。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "作品只寫關索死後她回到鮑家莊，沒有寫她的死。",
+    "cites": [],
+    "cause_zh": "不詳，傳說沒有記載"
+   },
+   "native_place": {
+    "text": "《花關索傳》中的鮑家莊，地點不能確定",
+    "city_id": null,
+    "cites": []
+   },
+   "factions": [
+    {
+     "lord": "劉備（蜀漢）",
+     "from": null,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "（傳說）鮑家莊立大言牌招親，花關索打碎牌子，她的父兄出戰失利。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》出身傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
+       "quote": "鬥得我的，與他結成夫妻",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "《花關索傳》出身傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
+       "quote": "便把大言碑打碎，分莊亭把火來焚",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "《花關索傳》出身傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
+       "quote": "你二個哥哥也去共他挑鬥，又輸了",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）親自披掛出戰，雙刀、飛鐲、套索與關索鬥得難分，套索被旁人射斷才遭擒，於是許嫁。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》出身傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
+       "quote": "鮑氏三娘雙刀使，通紅變了面皮門",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "《花關索傳》出身傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
+       "quote": "一前射斷紅綿索，鞍轎放下鮑夫人",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）隨關索西行認父。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》認父傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%AA%8D%E7%88%B6%E5%82%B3",
+       "quote": "帶了嬌妻三娘子，母親一發也行呈",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）下西川時騎桃花馬、使日月雙刀衝陣。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》下西川傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E4%B8%8B%E8%A5%BF%E5%B7%9D%E5%82%B3",
+       "quote": "坐騎一匹桃花馬，日月雙刀手內擎",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）關羽死後，與王桃、王悅隨關索攻打東吳報仇；關索折損兄長、氣絕倒地，三人把他救醒。關索病死後，她回娘家。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》貶雲南傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%B2%B6%E9%9B%B2%E5%8D%97%E5%82%B3",
+       "quote": "王桃王悅二女將，扶助三娘包夫人",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "《花關索傳》貶雲南傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%B2%B6%E9%9B%B2%E5%8D%97%E5%82%B3",
+       "quote": "三個嬌妻來扶住，忙救花關索一人",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "《花關索傳》貶雲南傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%B2%B6%E9%9B%B2%E5%8D%97%E5%82%B3",
+       "quote": "包氏三娘歸山去，還去莊中士二親",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（地方傳說）四川昭化有鮑三娘墓。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《四川通志》（四庫全書本）卷29上",
+       "era": "清雍正至乾隆年間",
+       "url": "https://zh.wikisource.org/wiki/%E5%9B%9B%E5%B7%9D%E9%80%9A%E5%BF%97_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B729%E4%B8%8A",
+       "quote": "鮑三娘墓〈在昭化縣北十五里〉",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    }
+   ],
+   "appearance": [
+    {
+     "what_zh": "（傳說）騎桃花馬，手持日月雙刀",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》下西川傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E4%B8%8B%E8%A5%BF%E5%B7%9D%E5%82%B3",
+       "quote": "坐騎一匹桃花馬，日月雙刀手內擎",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "what_zh": "（傳說）披掛時去珠冠、戴鐵帽，換下羅裙繫鐵裙",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》出身傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
+       "quote": "除了珠冠帶鐵帽，解了羅裙系鐵裙",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "what_zh": "（傳說）容貌美麗如花",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》出身傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
+       "quote": "欲待一槍交你死，可惜如花女子身",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    }
+   ],
+   "art_brief": {
+    "recorded_zh": "《花關索傳》：騎桃花馬、使日月雙刀；披掛戴鐵帽、穿鐵裙與錦袍（詞話寫法）；形容她是「如花女子」。",
+    "inferred_zh": "莊主之女出身的女將。二十歲上下到壯年：健朗、眼神好勝；束髮鐵盔、札甲加鐵片戰裙、紅色戰袍，左掛弓、右插箭；馬上雙刀。",
+    "weapon_zh": "日月雙刀、弓箭、飛鐲、紅綿套索（傳說）",
+    "age_stages": [
+     "youth",
+     "prime"
+    ],
+    "avoid_zh": "不要露膚鎧甲，不要用現代遊戲的造型，不要畫成少女。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 58,
+     "high": 66,
+     "evidence": "民間傳說",
+     "reason_zh": "自領莊兵三千出戰，後來隨關索征戰，沒有寫她獨自指揮的勝仗。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》下西川傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E4%B8%8B%E8%A5%BF%E5%B7%9D%E5%82%B3",
+       "quote": "能使雙刀多了得，曾經貫戰幾將軍",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "《花關索傳》出身傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
+       "quote": "莊前一棒羅聲響，點起三千馬共軍",
+       "layer": "民間傳說"
+      }
+     ]
+    },
+    "war": {
+     "low": 80,
+     "high": 88,
+     "evidence": "民間傳說",
+     "reason_zh": "與花關索大戰百餘合，比刀、比箭、比套索才分勝負；但有描寫的對手只有關索，最後被擒。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》出身傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
+       "quote": "我為他戰了一百餘合",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "《花關索傳》出身傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
+       "quote": "不中少年花關索，二人爭戰及輸贏",
+       "layer": "民間傳說"
+      }
+     ]
+    },
+    "int": {
+     "low": 45,
+     "high": 53,
+     "evidence": "不足",
+     "default_role": "武將",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "武將",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "cha": {
+     "low": 58,
+     "high": 66,
+     "evidence": "民間傳說",
+     "reason_zh": "貌美剛烈，關索不忍下殺手；她落敗後守信許嫁。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》出身傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
+       "quote": "三娘聽了生嗔怒，便道哥哥作甚人",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "《花關索傳》出身傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
+       "quote": "欲待一槍交你死，可惜如花女子身",
+       "layer": "民間傳說"
+      }
+     ]
+    }
+   },
+   "skills": [
+    {
+     "skill_id": "fervor",
+     "reason_zh": "雙刀近戰勇猛。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》出身傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
+       "quote": "鮑氏三娘雙刀使，通紅變了面皮門",
+       "layer": "民間傳說"
+      }
+     ]
+    },
+    {
+     "skill_id": "horse_archer",
+     "reason_zh": "馬上比箭連射。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》出身傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
+       "quote": "左執寶花弓在手，右執連珠前五根",
+       "layer": "民間傳說"
+      }
+     ]
+    }
+   ],
+   "formations": [
+    {
+     "formation_id": "feng_shi",
+     "reason_zh": "勇於單騎衝突。"
+    },
+    {
+     "formation_id": "yan_yue",
+     "reason_zh": "正面精銳女將。"
+    }
+   ],
+   "uncertain": [
+    "「鮑家莊」在詞話裡又作「包家莊」「包三娘」，取通行的鮑三娘。",
+    "清代《石柱記箋釋》引《前溪逸志》另有浙江武康說法（嚴康妻），本批未重開原頁核對，不寫入事蹟。",
+    "昭化墓是後人附會，不能當作實有其人的證據。",
+    "演義有些版本提到關索在鮑家莊養病，但沒有鮑三娘這個人。",
+    "比箭是兩人輪流射懸在半空的金錢，她把關索射在上面的箭劈開，不是擋下迎面射來的箭，所以不給回射。"
+   ],
+   "omitted_zh": [
+    "精簡版省略 personality：性格可由事蹟與能力理由看出，另列會重複。",
+    "精簡版省略 romance_differences：《三國演義》沒有寫她的事，無從比較。"
+   ],
+   "mode_availability": [
+    "classic_pk"
+   ]
+  },
+  {
+   "rid": "r1934",
+   "id": "wang_tao_nv",
+   "name_zh": "王桃",
+   "courtesy_zh": null,
+   "other_names": [],
+   "gender": "F",
+   "name_source": "《花關索傳》（明成化說唱詞話）；湖北蘄州小營山地方傳說；明成化十四年（1478）重刊；《古今圖書集成》（清雍正四年，1726）收錄地方傳說",
+   "historicity": "傳說人物",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "傳說人物，作品沒有給生年。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "作品只寫關索死後她們回到蘆塘，沒有寫死。",
+    "cites": [],
+    "cause_zh": "不詳，傳說沒有記載"
+   },
+   "native_place": {
+    "text": "蘆塘（地方傳說指蘄州小營山一帶）",
+    "city_id": "jiangxia",
+    "cites": [
+     {
+      "book": "folk",
+      "work": "《古今圖書集成·職方典》卷1183引桂沖雲〈小營山記〉",
+      "era": "清雍正四年（1726）",
+      "url": "https://zh.wikisource.org/wiki/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E6%96%B9%E8%BC%BF%E5%BD%99%E7%B7%A8/%E8%81%B7%E6%96%B9%E5%85%B8/%E7%AC%AC1183%E5%8D%B7",
+      "quote": "小營，古蘆塘地，俗稱小靈",
+      "layer": "民間傳說"
+     },
+     {
+      "book": "folk",
+      "work": "《古今圖書集成·職方典》卷1183引桂沖雲〈小營山記〉",
+      "era": "清雍正四年（1726）",
+      "url": "https://zh.wikisource.org/wiki/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E6%96%B9%E8%BC%BF%E5%BD%99%E7%B7%A8/%E8%81%B7%E6%96%B9%E5%85%B8/%E7%AC%AC1183%E5%8D%B7",
+      "quote": "一名桃，一名悅，蘆塘人也",
+      "layer": "民間傳說"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "劉備（蜀漢）",
+     "from": null,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "（傳說）與王悅占據蘆塘寨，擋住花關索的去路。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》認父傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%AA%8D%E7%88%B6%E5%82%B3",
+       "quote": "名是王桃并王悅，二人當住路途中",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）親自出戰，與關索鬥了十來回合後落敗，率眾歸順，許嫁關索。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》認父傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%AA%8D%E7%88%B6%E5%82%B3",
+       "quote": "二人鬥了十來合，惡了花關索一人",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "《花關索傳》認父傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%AA%8D%E7%88%B6%E5%82%B3",
+       "quote": "一桃王悅二女將，獨領兒郎五萬軍",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）關羽死後，與王悅輔助鮑三娘，隨關索攻打東吳報仇；關索病死後，姊妹回蘆塘。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》貶雲南傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%B2%B6%E9%9B%B2%E5%8D%97%E5%82%B3",
+       "quote": "王桃王悅二女將，扶助三娘包夫人",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "《花關索傳》貶雲南傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%B2%B6%E9%9B%B2%E5%8D%97%E5%82%B3",
+       "quote": "王桃王悅蘆塘去",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（地方傳說）蘄州小營山有王桃、王悅與關索比武論婚的遺跡。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《古今圖書集成·職方典》卷1183引桂沖雲〈小營山記〉",
+       "era": "清雍正四年（1726）",
+       "url": "https://zh.wikisource.org/wiki/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E6%96%B9%E8%BC%BF%E5%BD%99%E7%B7%A8/%E8%81%B7%E6%96%B9%E5%85%B8/%E7%AC%AC1183%E5%8D%B7",
+       "quote": "屬王桃、王悅與關索角",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    }
+   ],
+   "appearance": [
+    {
+     "what_zh": "（傳說）披掛持刀上陣，沒有寫長相",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》認父傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%AA%8D%E7%88%B6%E5%82%B3",
+       "quote": "王桃王悅多煩惱，二人披卦作將軍",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "《花關索傳》認父傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%AA%8D%E7%88%B6%E5%82%B3",
+       "quote": "關索便把槍來使，王姚手內把刀侖",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    }
+   ],
+   "art_brief": {
+    "recorded_zh": "詞話只寫二人披掛作將軍、王桃用刀，沒有寫長相。",
+    "inferred_zh": "寨主女將、姊妹中的姊姊。成年形象：身形高挑、眉宇果決、神情強硬；高束髮加皮弁、深褐皮札甲與赭色戰袍。與王悅區別：她顯得剛猛外向。",
+    "weapon_zh": "單刀或雙刀（詞話寫「把刀」「雙刀齊架」）",
+    "age_stages": [
+     "youth",
+     "prime"
+    ],
+    "avoid_zh": "原文年紀未成年的寫法不採用，一律成年；不要和王悅畫成雙胞胎。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 56,
+     "high": 64,
+     "evidence": "民間傳說",
+     "reason_zh": "與妹妹占據一寨、自稱領兵五萬（詞話誇飾），但一戰就歸順，沒有勝績。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》認父傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%AA%8D%E7%88%B6%E5%82%B3",
+       "quote": "也是王令公女，獨占了蘆塘寨",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "《花關索傳》認父傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%AA%8D%E7%88%B6%E5%82%B3",
+       "quote": "一桃王悅二女將，獨領兒郎五萬軍",
+       "layer": "民間傳說"
+      }
+     ]
+    },
+    "war": {
+     "low": 70,
+     "high": 78,
+     "evidence": "民間傳說",
+     "reason_zh": "與花關索鬥十來合落敗。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》認父傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%AA%8D%E7%88%B6%E5%82%B3",
+       "quote": "二人鬥了十來合，惡了花關索一人",
+       "layer": "民間傳說"
+      }
+     ]
+    },
+    "int": {
+     "low": 45,
+     "high": 53,
+     "evidence": "不足",
+     "default_role": "武將",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "武將",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "cha": {
+     "low": 50,
+     "high": 58,
+     "evidence": "不足",
+     "default_role": "武將",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    }
+   },
+   "skills": [
+    {
+     "skill_id": "fervor",
+     "reason_zh": "持刀親自近戰。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》認父傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%AA%8D%E7%88%B6%E5%82%B3",
+       "quote": "關索便把槍來使，王姚手內把刀侖",
+       "layer": "民間傳說"
+      }
+     ]
+    }
+   ],
+   "formations": [
+    {
+     "formation_id": "yan_yue",
+     "reason_zh": "正面迎戰的寨主。"
+    },
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "守寨。"
+    }
+   ],
+   "uncertain": [
+    "詞話把王桃誤刻作「王姚」、刀作「侖」，引文照原樣。",
+    "兩人年紀原文未指明誰十六誰十八，依王悅稱「姐姐」推王桃較長。",
+    "五萬兵是說唱誇飾。"
+   ],
+   "omitted_zh": [
+    "精簡版省略 personality：性格可由事蹟與能力理由看出，另列會重複。",
+    "精簡版省略 romance_differences：《三國演義》沒有寫她的事，無從比較。"
+   ],
+   "mode_availability": [
+    "classic_pk"
+   ]
+  },
+  {
+   "rid": "r1935",
+   "id": "wang_yue_nv",
+   "name_zh": "王悅",
+   "courtesy_zh": null,
+   "other_names": [],
+   "gender": "F",
+   "name_source": "《花關索傳》（明成化說唱詞話）；湖北蘄州小營山地方傳說；明成化十四年（1478）重刊；《古今圖書集成》（清雍正四年，1726）收錄地方傳說",
+   "historicity": "傳說人物",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "傳說人物，作品沒有給生年。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "作品只寫關索死後她們回到蘆塘，沒有寫死。",
+    "cites": [],
+    "cause_zh": "不詳，傳說沒有記載"
+   },
+   "native_place": {
+    "text": "蘆塘（地方傳說指蘄州小營山一帶）",
+    "city_id": "jiangxia",
+    "cites": [
+     {
+      "book": "folk",
+      "work": "《古今圖書集成·職方典》卷1183引桂沖雲〈小營山記〉",
+      "era": "清雍正四年（1726）",
+      "url": "https://zh.wikisource.org/wiki/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E6%96%B9%E8%BC%BF%E5%BD%99%E7%B7%A8/%E8%81%B7%E6%96%B9%E5%85%B8/%E7%AC%AC1183%E5%8D%B7",
+      "quote": "小營，古蘆塘地，俗稱小靈",
+      "layer": "民間傳說"
+     },
+     {
+      "book": "folk",
+      "work": "《古今圖書集成·職方典》卷1183引桂沖雲〈小營山記〉",
+      "era": "清雍正四年（1726）",
+      "url": "https://zh.wikisource.org/wiki/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E6%96%B9%E8%BC%BF%E5%BD%99%E7%B7%A8/%E8%81%B7%E6%96%B9%E5%85%B8/%E7%AC%AC1183%E5%8D%B7",
+      "quote": "一名桃，一名悅，蘆塘人也",
+      "layer": "民間傳說"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "劉備（蜀漢）",
+     "from": null,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "（傳說）與王桃同守蘆塘寨，擋住花關索。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》認父傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%AA%8D%E7%88%B6%E5%82%B3",
+       "quote": "名是王桃并王悅，二人當住路途中",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）姊姊落敗後，她判斷難以支撐，跟著歸順許嫁。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》認父傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%AA%8D%E7%88%B6%E5%82%B3",
+       "quote": "女將情知難掙揣，不如聞早早依從",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）關羽死後，與王桃輔助鮑三娘，隨關索攻打東吳報仇；關索病死後，姊妹回蘆塘。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》貶雲南傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%B2%B6%E9%9B%B2%E5%8D%97%E5%82%B3",
+       "quote": "王桃王悅二女將，扶助三娘包夫人",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "《花關索傳》貶雲南傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%B2%B6%E9%9B%B2%E5%8D%97%E5%82%B3",
+       "quote": "王桃王悅蘆塘去",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（地方傳說）蘄州小營山有姊妹二人與關索比武論婚的遺跡。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《古今圖書集成·職方典》卷1183引桂沖雲〈小營山記〉",
+       "era": "清雍正四年（1726）",
+       "url": "https://zh.wikisource.org/wiki/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E6%96%B9%E8%BC%BF%E5%BD%99%E7%B7%A8/%E8%81%B7%E6%96%B9%E5%85%B8/%E7%AC%AC1183%E5%8D%B7",
+       "quote": "屬王桃、王悅與關索角",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    }
+   ],
+   "appearance": [
+    {
+     "what_zh": "（傳說）披掛作女將，沒有寫長相",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》認父傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%AA%8D%E7%88%B6%E5%82%B3",
+       "quote": "王桃王悅多煩惱，二人披卦作將軍",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    }
+   ],
+   "art_brief": {
+    "recorded_zh": "詞話只寫二人披掛作將軍。",
+    "inferred_zh": "寨主女將、姊妹中的妹妹。成年形象：身量較王桃略矮、眼神沉著觀望；髮束絲帶、淺褐皮甲加青色戰袍、背弓。與王桃區別：冷靜、內斂。",
+    "weapon_zh": "刀、弓（弓為推想）",
+    "age_stages": [
+     "youth",
+     "prime"
+    ],
+    "avoid_zh": "一律成年；不要和王桃畫成雙胞胎。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 52,
+     "high": 60,
+     "evidence": "民間傳說",
+     "reason_zh": "與姊姊共領寨兵，未戰就隨姊姊歸順。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》認父傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%AA%8D%E7%88%B6%E5%82%B3",
+       "quote": "領軍出了蘆塘寨，年少兒郎馬共軍",
+       "layer": "民間傳說"
+      }
+     ]
+    },
+    "war": {
+     "low": 62,
+     "high": 70,
+     "evidence": "不足",
+     "default_role": "武將",
+     "reason_zh": "只寫披掛出陣，沒有自己交手的描寫，用史料不足的預設值。",
+     "cites": []
+    },
+    "int": {
+     "low": 60,
+     "high": 68,
+     "evidence": "民間傳說",
+     "reason_zh": "看清形勢、及早歸順。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》認父傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%AA%8D%E7%88%B6%E5%82%B3",
+       "quote": "姐姐今朝投拜了，我在軍前又怎生",
+       "layer": "民間傳說"
+      }
+     ]
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "武將",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "cha": {
+     "low": 50,
+     "high": 58,
+     "evidence": "不足",
+     "default_role": "武將",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    }
+   },
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "守寨。"
+    },
+    {
+     "formation_id": "he_yi",
+     "reason_zh": "與王桃配合。"
+    }
+   ],
+   "uncertain": [
+    "詞話中個人戲份很少，能力只能粗估；武力用預設值。",
+    "沒有足夠依據給特技。"
+   ],
+   "skills": [],
+   "omitted_zh": [
+    "精簡版省略 personality：性格可由事蹟與能力理由看出，另列會重複。",
+    "精簡版省略 romance_differences：《三國演義》沒有寫她的事，無從比較。"
+   ],
+   "mode_availability": [
+    "classic_pk"
+   ]
+  },
+  {
+   "rid": "r1936",
+   "id": "hu_jinding",
+   "name_zh": "胡金定",
+   "courtesy_zh": null,
+   "other_names": [],
+   "gender": "F",
+   "name_source": "《花關索傳》（明成化說唱詞話）；明成化十四年（1478）重刊",
+   "historicity": "傳說人物",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "傳說人物，作品沒有給生年。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "作品沒有給卒年。",
+    "cites": [],
+    "cause_zh": "不詳，傳說沒有記載"
+   },
+   "native_place": {
+    "text": "《花關索傳》中的胡家莊（娘家），確切地點不明",
+    "city_id": null,
+    "cites": []
+   },
+   "factions": [
+    {
+     "lord": "劉備（蜀漢）",
+     "from": null,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "（傳說）劉關張結義後張飛到關家殺人，她懷孕三個月逃回娘家。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》出身傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
+       "quote": "走了嫂嫂胡金定，當時兩個便回呈",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "《花關索傳》出身傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
+       "quote": "腹內懷胎三個月，後生兒女靠誰人",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）在娘家生下兒子，兒子七歲時看燈走失。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》出身傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
+       "quote": "捻指懷胎十個月，房中生下小官人",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "《花關索傳》出身傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
+       "quote": "安童梅香各自看，鬧中不見小官人",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）兒子學成回來，她憑耳後的肉樁認出。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》出身傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
+       "quote": "女兒道：「我有暗記。他小時耳後有肉莊兒看一看。」",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）與兒子、兒媳一同西行尋夫。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》出身傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
+       "quote": "孩兒要下西川去，我帶親娘認父親",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "《花關索傳》認父傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%AA%8D%E7%88%B6%E5%82%B3",
+       "quote": "帶了嬌妻三娘子，母親一發也行呈",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）途中盜馬賊姚賓冒充關羽，她親自察看後看出是假的。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》認父傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%AA%8D%E7%88%B6%E5%82%B3",
+       "quote": "莫在廳前錯認人",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "《花關索傳》認父傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%AA%8D%E7%88%B6%E5%82%B3",
+       "quote": "真個不是你爹爹",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）見到趕來的張飛，說明當年遭遇與兒子身世，請他引見關羽。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》認父傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%AA%8D%E7%88%B6%E5%82%B3",
+       "quote": "殺了我家良賤，叔叔帶了大兒關平",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "詞話沒有寫外貌。",
+    "inferred_zh": "民間傳說中的關羽之妻。壯年到老年：面容溫厚堅忍、略帶風霜；樸素的漢代農家衣裙、布巾包髮，行旅時披斗篷、挽包袱。",
+    "weapon_zh": "無",
+    "age_stages": [
+     "youth",
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要畫結義殺家眷的血腥場面，不要華麗后妃裝。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "int": {
+     "low": 58,
+     "high": 66,
+     "evidence": "民間傳說",
+     "reason_zh": "識破假冒關羽的盜馬賊，又能以暗記認出親子。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》認父傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E8%AA%8D%E7%88%B6%E5%82%B3",
+       "quote": "真個不是你爹爹",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "《花關索傳》出身傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
+       "quote": "真個是你兒子？」女兒道：「我有暗記",
+       "layer": "民間傳說"
+      }
+     ]
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "cha": {
+     "low": 60,
+     "high": 68,
+     "evidence": "民間傳說",
+     "reason_zh": "堅忍撫子、母子情深。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《花關索傳》出身傳（說唱詞話）",
+       "era": "明成化十四年（1478）重刊",
+       "url": "https://zh.wikisource.org/wiki/%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%82%B3/%E6%96%B0%E7%B7%A8%E5%85%A8%E7%9B%B8%E8%AA%AA%E5%94%B1%E8%B6%B3%E6%9C%AC%E8%8A%B1%E9%97%9C%E7%B4%A2%E5%87%BA%E8%BA%AB%E5%82%B3",
+       "quote": "子母喜得重相見，火裡蓮花水上燈",
+       "layer": "民間傳說"
+      }
+     ]
+    }
+   },
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "不是將領，若上陣只宜守勢。"
+    }
+   ],
+   "uncertain": [
+    "正史沒有關羽妻子的姓名。",
+    "不是武人，沒有適合的特技。",
+    "詞話的殺家眷情節與史實無關，遊戲文字宜淡化。"
+   ],
+   "skills": [],
+   "omitted_zh": [
+    "精簡版省略 personality：性格可由事蹟與能力理由看出，另列會重複。",
+    "精簡版省略 romance_differences：《三國演義》沒有寫她的事，無從比較。"
+   ],
+   "mode_availability": [
+    "classic_pk"
+   ]
+  },
+  {
+   "rid": "r1937",
+   "id": "zhuge_guo",
+   "name_zh": "諸葛果",
+   "courtesy_zh": null,
+   "other_names": [],
+   "gender": "F",
+   "name_source": "成都乘煙觀（朝真觀）傳說；宋魏了翁《朝真觀記》，清張澍輯《諸葛亮集》附案語；宋代已有記載；「果」這個名字見張澍引《仙鑑》",
+   "historicity": "傳說人物",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "傳說人物，作品沒有給生年。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "作品沒有給卒年。",
+    "cites": [],
+    "cause_zh": "不詳，傳說沒有記載"
+   },
+   "native_place": {
+    "text": "琅邪郡陽都縣（依父親諸葛亮籍貫）",
+    "city_id": "xiapi",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "035",
+      "quote": "諸葛亮字孔明，琅邪陽都人也",
+      "layer": "正文"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "蜀漢",
+     "from": null,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "（傳說）在家中乘雲升仙。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "魏了翁《鶴山集》卷42〈成都府朝真觀記〉",
+       "era": "南宋",
+       "url": "https://zh.wikisource.org/wiki/%E9%B6%B4%E5%B1%B1%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7042",
+       "quote": "乗煙云者謂侯之女於此乎輕舉也",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "張澍輯《諸葛亮集》引魏了翁《朝真觀記》及附案",
+       "era": "清嘉慶、道光年間（所引魏了翁為南宋）",
+       "url": "https://zh.wikisource.org/wiki/%E8%AB%B8%E8%91%9B%E4%BA%AE%E9%9B%86_(%E5%BC%B5%E6%BE%8D)/%E8%AB%B8%E8%91%9B%E7%AF%87",
+       "quote": "武侯有女，於宅中乘雲輕舉",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）成都朝真觀左列立有「乘煙葛女」的祠。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "魏了翁《鶴山集》卷42〈成都府朝真觀記〉",
+       "era": "南宋",
+       "url": "https://zh.wikisource.org/wiki/%E9%B6%B4%E5%B1%B1%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7042",
+       "quote": "聖母仙師乗煙葛女之祠",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "張澍輯《諸葛亮集》引魏了翁《朝真觀記》及附案",
+       "era": "清嘉慶、道光年間（所引魏了翁為南宋）",
+       "url": "https://zh.wikisource.org/wiki/%E8%AB%B8%E8%91%9B%E4%BA%AE%E9%9B%86_(%E5%BC%B5%E6%BE%8D)/%E8%AB%B8%E8%91%9B%E7%AF%87",
+       "quote": "觀中左列有聖母仙師乘煙葛女之祠",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）相傳是諸葛亮故宅的地方，唐天寶五年（746）改為道觀，取她升仙之意名「乘煙」；北宋重和元年（1118）改名朝真觀。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "魏了翁《鶴山集》卷42〈成都府朝真觀記〉",
+       "era": "南宋",
+       "url": "https://zh.wikisource.org/wiki/%E9%B6%B4%E5%B1%B1%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7042",
+       "quote": "自天寶五年章公始更為觀奉名乗煙",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "魏了翁《鶴山集》卷42〈成都府朝真觀記〉",
+       "era": "南宋",
+       "url": "https://zh.wikisource.org/wiki/%E9%B6%B4%E5%B1%B1%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7042",
+       "quote": "其後易乘煙為朝眞則重和元年也",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）張澍引《仙鑑》：因奉行禳斗之法、將證仙果，所以名「果」。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "張澍輯《諸葛亮集》引魏了翁《朝真觀記》及附案",
+       "era": "清嘉慶、道光年間（所引魏了翁為南宋）",
+       "url": "https://zh.wikisource.org/wiki/%E8%AB%B8%E8%91%9B%E4%BA%AE%E9%9B%86_(%E5%BC%B5%E6%BE%8D)/%E8%AB%B8%E8%91%9B%E7%AF%87",
+       "quote": "以其奉事禳斗之法，後必證仙果，故名曰果也",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "傳說沒有寫外貌，只有乘煙、乘雲的意象。",
+    "inferred_zh": "蜀漢丞相之女、奉道者。成年初期：清秀沉靜、眼望天際；素白與淡青道服、束髮木簪，手持星圖或拂塵，身後薄雲。",
+    "weapon_zh": "無（拂塵、星圖）",
+    "age_stages": [
+     "youth"
+    ],
+    "avoid_zh": "不要畫成童女，不要飄露的仙女裝，不要照搬羽扇綸巾。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "int": {
+     "low": 66,
+     "high": 74,
+     "evidence": "民間傳說",
+     "reason_zh": "傳說她習禳斗道法。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "張澍輯《諸葛亮集》引魏了翁《朝真觀記》及附案",
+       "era": "清嘉慶、道光年間（所引魏了翁為南宋）",
+       "url": "https://zh.wikisource.org/wiki/%E8%AB%B8%E8%91%9B%E4%BA%AE%E9%9B%86_(%E5%BC%B5%E6%BE%8D)/%E8%AB%B8%E8%91%9B%E7%AF%87",
+       "quote": "以其奉事禳斗之法",
+       "layer": "民間傳說"
+      }
+     ]
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "cha": {
+     "low": 50,
+     "high": 58,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    }
+   },
+   "skills": [
+    {
+     "skill_id": "divination",
+     "reason_zh": "奉行禳斗（向星斗祈禳）之法。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "張澍輯《諸葛亮集》引魏了翁《朝真觀記》及附案",
+       "era": "清嘉慶、道光年間（所引魏了翁為南宋）",
+       "url": "https://zh.wikisource.org/wiki/%E8%AB%B8%E8%91%9B%E4%BA%AE%E9%9B%86_(%E5%BC%B5%E6%BE%8D)/%E8%AB%B8%E8%91%9B%E7%AF%87",
+       "quote": "以其奉事禳斗之法",
+       "layer": "民間傳說"
+      }
+     ]
+    }
+   ],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "不是將領，若上陣只宜守勢。"
+    }
+   ],
+   "uncertain": [
+    "《仙鑑》原文未查到，「果」名只靠張澍轉引。",
+    "正史未載諸葛亮有此女。",
+    "張澍所引《朝真觀記》是節錄改寫；魏了翁原文說此事「典記所佚」，也不把成仙當成事實。"
+   ],
+   "omitted_zh": [
+    "精簡版省略 personality：性格可由事蹟與能力理由看出，另列會重複。",
+    "精簡版省略 romance_differences：《三國演義》沒有寫她的事，無從比較。"
+   ],
+   "mode_availability": [
+    "classic_pk"
+   ]
+  },
+  {
+   "rid": "r1938",
+   "id": "chenggong_zhiqiong",
+   "name_zh": "成公知瓊",
+   "courtesy_zh": "知瓊",
+   "other_names": [],
+   "gender": "F",
+   "name_source": "干寶《搜神記》卷一；東晉（四世紀）；故事設在曹魏嘉平年間（249–254）",
+   "historicity": "傳說人物",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "傳說中自稱七十歲、看似少女，是神女設定，不作生年。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "作品沒有給卒年。",
+    "cites": [],
+    "cause_zh": "不詳，傳說沒有記載"
+   },
+   "native_place": {
+    "text": "東郡",
+    "city_id": "puyang",
+    "cites": [
+     {
+      "book": "folk",
+      "work": "干寶《搜神記》卷一",
+      "era": "東晉",
+      "url": "https://zh.wikisource.org/wiki/%E6%90%9C%E7%A5%9E%E8%A8%98/%E7%AC%AC01%E5%8D%B7",
+      "quote": "天上玉女，東郡人，姓成公，字知瓊",
+      "layer": "民間傳說"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "曹魏",
+     "from": null,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "（傳說）曹魏嘉平年間，自稱天上玉女下嫁濟北郡小吏弦超。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "干寶《搜神記》卷一",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%90%9C%E7%A5%9E%E8%A8%98/%E7%AC%AC01%E5%8D%B7",
+       "quote": "以嘉平中夜獨宿，夢有神女來從之",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "干寶《搜神記》卷一",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%90%9C%E7%A5%9E%E8%A8%98/%E7%AC%AC01%E5%8D%B7",
+       "quote": "天帝哀其孤苦，遣令下嫁從夫",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）贈詩，又注《易》七卷，弦超用來占候。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "干寶《搜神記》卷一",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%90%9C%E7%A5%9E%E8%A8%98/%E7%AC%AC01%E5%8D%B7",
+       "quote": "兼注易七卷，有卦，有象，以彖為屬",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "干寶《搜神記》卷一",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%90%9C%E7%A5%9E%E8%A8%98/%E7%AC%AC01%E5%8D%B7",
+       "quote": "超皆能通其旨意，用之占候",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）事情外洩後離去，五年後在濟北魚山下重逢，一同到洛陽。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "干寶《搜神記》卷一",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%90%9C%E7%A5%9E%E8%A8%98/%E7%AC%AC01%E5%8D%B7",
+       "quote": "漏泄其事；玉女遂求去",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "干寶《搜神記》卷一",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%90%9C%E7%A5%9E%E8%A8%98/%E7%AC%AC01%E5%8D%B7",
+       "quote": "超奉郡使至洛，到濟北魚山下",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    }
+   ],
+   "appearance": [
+    {
+     "what_zh": "（傳說）乘輜軿車、八婢隨從，穿綾羅綺繡，姿容像飛仙",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "干寶《搜神記》卷一",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%90%9C%E7%A5%9E%E8%A8%98/%E7%AC%AC01%E5%8D%B7",
+       "quote": "駕輜軿車，從八婢，服綾羅綺繡之衣",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "干寶《搜神記》卷一",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%90%9C%E7%A5%9E%E8%A8%98/%E7%AC%AC01%E5%8D%B7",
+       "quote": "姿顏容體，狀若飛仙",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    }
+   ],
+   "art_brief": {
+    "recorded_zh": "《搜神記》：輜軿車、八婢、綾羅綺繡、狀若飛仙。",
+    "inferred_zh": "天女形象，一律畫成成年女子：雍容飄逸；層層綾羅繡衣、高髻金玉飾，手持《易》注簡卷；背景帷車與雲氣。",
+    "weapon_zh": "無（持簡卷）",
+    "age_stages": [
+     "youth",
+     "prime"
+    ],
+    "avoid_zh": "原文「視之如十五六」不採用；不要裸露飄帶造型。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "int": {
+     "low": 78,
+     "high": 86,
+     "evidence": "民間傳說",
+     "reason_zh": "注《易》、可占吉凶，能詩。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "干寶《搜神記》卷一",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%90%9C%E7%A5%9E%E8%A8%98/%E7%AC%AC01%E5%8D%B7",
+       "quote": "既有義理，又可以占吉凶",
+       "layer": "民間傳說"
+      }
+     ]
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "cha": {
+     "low": 50,
+     "high": 58,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    }
+   },
+   "skills": [
+    {
+     "skill_id": "divination",
+     "reason_zh": "所注《易》可占吉凶。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "干寶《搜神記》卷一",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%90%9C%E7%A5%9E%E8%A8%98/%E7%AC%AC01%E5%8D%B7",
+       "quote": "又可以占吉凶，猶揚子之太玄",
+       "layer": "民間傳說"
+      }
+     ]
+    }
+   ],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "不是將領，若上陣只宜守勢。"
+    }
+   ],
+   "uncertain": [
+    "神怪故事，非史實。",
+    "弦超故事另見《太平廣記》所引，細節不同，本條依《搜神記》。"
+   ],
+   "omitted_zh": [
+    "精簡版省略 personality：性格可由事蹟與能力理由看出，另列會重複。",
+    "精簡版省略 romance_differences：《三國演義》沒有寫她的事，無從比較。"
+   ],
+   "mode_availability": [
+    "classic_pk"
+   ]
+  },
+  {
+   "rid": "r1939",
+   "id": "fan_yunqiao",
+   "name_zh": "樊雲翹",
+   "courtesy_zh": null,
+   "other_names": [
+    "樊夫人"
+   ],
+   "gender": "F",
+   "name_source": "唐·裴鉶《傳奇·裴航》（《太平廣記》卷50）；《傳奇》原文作「雲翹夫人」",
+   "historicity": "傳說人物",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "傳說人物，作品沒有給生年。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "作品沒有給卒年。",
+    "cites": [],
+    "cause_zh": "不詳，傳說沒有記載"
+   },
+   "native_place": {
+    "text": "傳說沒有寫籍貫",
+    "city_id": null,
+    "cites": []
+   },
+   "factions": [
+    {
+     "lord": "東吳",
+     "from": null,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "（傳說）嫁上虞令劉綱，夫妻都有道術，丈夫放火她就滅火。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "葛洪《神仙傳》卷六",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E7%A5%9E%E4%BB%99%E5%82%B3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B706",
+       "quote": "樊夫人者劉綱之妻也",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "葛洪《神仙傳》卷六",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E7%A5%9E%E4%BB%99%E5%82%B3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B706",
+       "quote": "夫人禁之火即便滅",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）比試法術，丈夫每次都輸。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "葛洪《神仙傳》卷六",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E7%A5%9E%E4%BB%99%E5%82%B3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B706",
+       "quote": "綱每共試術事事不勝",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）入四明山遇虎，用繩牽虎回家。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "葛洪《神仙傳》卷六",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E7%A5%9E%E4%BB%99%E5%82%B3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B706",
+       "quote": "夫人以繩虎牽歸繫於床脚下",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）夫妻一同升天。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "葛洪《神仙傳》卷六",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E7%A5%9E%E4%BB%99%E5%82%B3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B706",
+       "quote": "冉冉如雲炁之舉同昇天而去矣",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（唐傳奇）以「雲翹夫人」之名再現，稱是劉綱之妻、玉皇的女官。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "《太平廣記》卷50引裴鉶《傳奇·裴航》",
+       "era": "唐代（北宋收錄）",
+       "url": "https://zh.wikisource.org/wiki/%E5%A4%AA%E5%B9%B3%E5%BB%A3%E8%A8%98/%E5%8D%B7%E7%AC%AC050",
+       "quote": "是小娘子之姊雲翹夫人。劉綱仙君之妻也",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "《神仙傳》沒有寫外貌。",
+    "inferred_zh": "縣令夫人兼道術者。壯年：從容含笑、有威儀；漢末士人妻的深衣外披素色道氅，手持法訣或繩索，身旁伏虎。",
+    "weapon_zh": "無（繩索）",
+    "age_stages": [
+     "prime"
+    ],
+    "avoid_zh": "不要畫成妖媚術士；虎不要擬人。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "int": {
+     "low": 76,
+     "high": 84,
+     "evidence": "民間傳說",
+     "reason_zh": "道術勝過丈夫。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "葛洪《神仙傳》卷六",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E7%A5%9E%E4%BB%99%E5%82%B3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B706",
+       "quote": "綱每共試術事事不勝",
+       "layer": "民間傳說"
+      }
+     ]
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "cha": {
+     "low": 50,
+     "high": 58,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "只有伏虎的道術故事，沒有待人的事蹟；「民受其惠」說的是劉綱。用史料不足的預設值。",
+     "cites": []
+    }
+   },
+   "skills": [
+    {
+     "skill_id": "extinguish",
+     "reason_zh": "當場禁滅丈夫放的火。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "葛洪《神仙傳》卷六",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E7%A5%9E%E4%BB%99%E5%82%B3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B706",
+       "quote": "夫人禁之火即便滅",
+       "layer": "民間傳說"
+      }
+     ]
+    },
+    {
+     "skill_id": "pray_rain",
+     "reason_zh": "作雨滅火。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "葛洪《神仙傳》卷六",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E7%A5%9E%E4%BB%99%E5%82%B3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B706",
+       "quote": "夫人作雨從西邉上火滅",
+       "layer": "民間傳說"
+      }
+     ]
+    },
+    {
+     "skill_id": "counter_plot",
+     "reason_zh": "鬥法時總能壓過對方。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "葛洪《神仙傳》卷六",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E7%A5%9E%E4%BB%99%E5%82%B3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B706",
+       "quote": "綱每共試術事事不勝",
+       "layer": "民間傳說"
+      }
+     ]
+    }
+   ],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "不是將領，若上陣只宜守勢。"
+    }
+   ],
+   "uncertain": [
+    "名「雲翹」出自唐傳奇《裴航》，《神仙傳》只稱樊夫人。",
+    "《神仙傳》沒有寫劉綱的年代，列東吳是依分配表，屬推測。",
+    "作雨一句出自《神仙傳》劉綱條。",
+    "「理為尚清淨」「民受其惠」是劉綱的政績，不算在她身上。"
+   ],
+   "omitted_zh": [
+    "精簡版省略 personality：性格可由事蹟與能力理由看出，另列會重複。",
+    "精簡版省略 romance_differences：《三國演義》沒有寫她的事，無從比較。"
+   ],
+   "mode_availability": [
+    "classic_pk"
+   ]
+  },
+  {
+   "rid": "r1940",
+   "id": "dongling_shengmu",
+   "name_zh": "東陵聖母",
+   "courtesy_zh": null,
+   "other_names": [],
+   "gender": "F",
+   "name_source": "葛洪《神仙傳》卷六（東晉）；本名不詳，沿用傳中尊號「東陵聖母」",
+   "historicity": "傳說人物",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "傳說人物，作品沒有給生年。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "作品沒有給卒年。",
+    "cites": [],
+    "cause_zh": "不詳，傳說沒有記載"
+   },
+   "native_place": {
+    "text": "廣陵郡海陵縣",
+    "city_id": "xiapi",
+    "cites": [
+     {
+      "book": "folk",
+      "work": "葛洪《神仙傳》卷六",
+      "era": "東晉",
+      "url": "https://zh.wikisource.org/wiki/%E7%A5%9E%E4%BB%99%E5%82%B3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B706",
+      "quote": "東陵聖母者廣陵海陵人也",
+      "layer": "民間傳說"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "東吳",
+     "from": null,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "（傳說）嫁杜氏，師事劉綱學道，常外出替人治病。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "葛洪《神仙傳》卷六",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E7%A5%9E%E4%BB%99%E5%82%B3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B706",
+       "quote": "適杜氏師事劉綱學道能易形變化",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "葛洪《神仙傳》卷六",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E7%A5%9E%E4%BB%99%E5%82%B3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B706",
+       "quote": "聖母或行理疾救人",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）丈夫告官說她是妖人，她下獄後從窗中飛去，留下一雙鞋。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "葛洪《神仙傳》卷六",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E7%A5%9E%E4%BB%99%E5%82%B3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B706",
+       "quote": "告官訟之云聖母姦妖不理家務",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "葛洪《神仙傳》卷六",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E7%A5%9E%E4%BB%99%E5%82%B3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B706",
+       "quote": "頃之已從獄𥦗中飛去",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）各地立廟，常有青鳥指出偷竊者，地方路不拾遺。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "葛洪《神仙傳》卷六",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E7%A5%9E%E4%BB%99%E5%82%B3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B706",
+       "quote": "逺近立廟祠之民所奉事禱祈立効",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "葛洪《神仙傳》卷六",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E7%A5%9E%E4%BB%99%E5%82%B3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B706",
+       "quote": "青鳥即集盜物人之上",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "《神仙傳》只寫能易形變化、青鳥，沒有寫長相。",
+    "inferred_zh": "民間女道醫。壯年到老年：慈和而堅定；粗布道服、斜背藥囊、手提藥葫蘆，肩旁一隻青鳥。",
+    "weapon_zh": "無（藥囊）",
+    "age_stages": [
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要畫成妖女，不要牢獄刑罰場面。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "int": {
+     "low": 66,
+     "high": 74,
+     "evidence": "民間傳說",
+     "reason_zh": "能變化脫身、尋物。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "葛洪《神仙傳》卷六",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E7%A5%9E%E4%BB%99%E5%82%B3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B706",
+       "quote": "師事劉綱學道能易形變化",
+       "layer": "民間傳說"
+      }
+     ]
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "cha": {
+     "low": 70,
+     "high": 78,
+     "evidence": "民間傳說",
+     "reason_zh": "治病救人，遠近立廟奉祀。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "葛洪《神仙傳》卷六",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E7%A5%9E%E4%BB%99%E5%82%B3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B706",
+       "quote": "聖母或行理疾救人",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "葛洪《神仙傳》卷六",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E7%A5%9E%E4%BB%99%E5%82%B3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B706",
+       "quote": "民所奉事禱祈立効",
+       "layer": "民間傳說"
+      }
+     ]
+    }
+   },
+   "skills": [
+    {
+     "skill_id": "heal",
+     "reason_zh": "行醫救人。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "葛洪《神仙傳》卷六",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E7%A5%9E%E4%BB%99%E5%82%B3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B706",
+       "quote": "聖母或行理疾救人",
+       "layer": "民間傳說"
+      }
+     ]
+    },
+    {
+     "skill_id": "illusion",
+     "reason_zh": "傳中說她能變化形貌、隱現無方。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "葛洪《神仙傳》卷六",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E7%A5%9E%E4%BB%99%E5%82%B3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B706",
+       "quote": "適杜氏師事劉綱學道能易形變化",
+       "layer": "民間傳說"
+      }
+     ]
+    }
+   ],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "不是將領，若上陣只宜守勢。"
+    }
+   ],
+   "uncertain": [
+    "原文沒有寫年代，因師事劉綱才列三國，這是推測。",
+    "廣陵依規定取下邳。",
+    "名號是尊稱，本名不詳。"
+   ],
+   "omitted_zh": [
+    "精簡版省略 personality：性格可由事蹟與能力理由看出，另列會重複。",
+    "精簡版省略 romance_differences：《三國演義》沒有寫她的事，無從比較。"
+   ],
+   "mode_availability": [
+    "classic_pk"
+   ]
+  },
+  {
+   "rid": "r1941",
+   "id": "xue_lingyun",
+   "name_zh": "薛靈芸",
+   "courtesy_zh": null,
+   "other_names": [],
+   "gender": "F",
+   "name_source": "王嘉《拾遺記》卷七；崔豹《古今注》作薛夜來；《古今注》西晉、《拾遺記》東晉；故事設在曹丕時",
+   "historicity": "傳說人物",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "《拾遺記》說入宮時年十五，但年號矛盾，不推生年。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "作品沒有給卒年。",
+    "cites": [],
+    "cause_zh": "不詳，傳說沒有記載"
+   },
+   "native_place": {
+    "text": "常山郡",
+    "city_id": "nanpi",
+    "cites": [
+     {
+      "book": "folk",
+      "work": "王嘉《拾遺記》卷七",
+      "era": "東晉",
+      "url": "https://zh.wikisource.org/wiki/%E6%8B%BE%E9%81%BA%E8%A8%98/%E5%8D%B7%E4%B8%83",
+      "quote": "姓薛名靈芸，常山人也",
+      "layer": "民間傳說"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "曹丕（魏）",
+     "from": null,
+     "to": 226
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "（傳說）出身亭長之家，貧窮，夜裡與鄰婦一起績麻。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "王嘉《拾遺記》卷七",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%8B%BE%E9%81%BA%E8%A8%98/%E5%8D%B7%E4%B8%83",
+       "quote": "父名鄴，為酇鄉亭長",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "王嘉《拾遺記》卷七",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%8B%BE%E9%81%BA%E8%A8%98/%E5%8D%B7%E4%B8%83",
+       "quote": "每聚鄰婦夜績，以麻蒿自照",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）被郡守選送給曹丕，離別時淚盛玉唾壺，凝如血。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "王嘉《拾遺記》卷七",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%8B%BE%E9%81%BA%E8%A8%98/%E5%8D%B7%E4%B8%83",
+       "quote": "習以千金宝賂聘之，既得，乃以献文帝",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "王嘉《拾遺記》卷七",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%8B%BE%E9%81%BA%E8%A8%98/%E5%8D%B7%E4%B8%83",
+       "quote": "及至京師，壺中淚凝如血",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）曹丕替她改名「夜來」，入宮受寵。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "王嘉《拾遺記》卷七",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%8B%BE%E9%81%BA%E8%A8%98/%E5%8D%B7%E4%B8%83",
+       "quote": "改靈芸之名曰「夜來」",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）不點燈也能裁縫，曹丕非她縫製的衣裳不穿，號稱「針神」。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "王嘉《拾遺記》卷七",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%8B%BE%E9%81%BA%E8%A8%98/%E5%8D%B7%E4%B8%83",
+       "quote": "不用燈燭之光，裁制立成",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "王嘉《拾遺記》卷七",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%8B%BE%E9%81%BA%E8%A8%98/%E5%8D%B7%E4%B8%83",
+       "quote": "帝則不服。宮中號為「針神」也",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（《古今注》）薛夜來是魏文帝身邊最受寵的四位宮人之一，善做衣裳。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "崔豹《古今注》",
+       "era": "西晉",
+       "url": "https://zh.wikisource.org/wiki/%E5%8F%A4%E4%BB%8A%E6%B3%A8",
+       "quote": "魏文帝宮人絕所愛者，有莫瓊樹、薛夜來",
+       "layer": "其他古籍",
+       "layer_override": "其他古籍"
+      },
+      {
+       "book": "folk",
+       "work": "崔豹《古今注》",
+       "era": "西晉",
+       "url": "https://zh.wikisource.org/wiki/%E5%8F%A4%E4%BB%8A%E6%B3%A8",
+       "quote": "夜來善為衣裳，一時冠絕",
+       "layer": "其他古籍",
+       "layer_override": "其他古籍"
+      }
+     ],
+     "sources": [
+      "其他古籍"
+     ]
+    }
+   ],
+   "appearance": [
+    {
+     "what_zh": "（傳說）容貌絕世",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "王嘉《拾遺記》卷七",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%8B%BE%E9%81%BA%E8%A8%98/%E5%8D%B7%E4%B8%83",
+       "quote": "容貌絕世，鄰中少年夜來竊窺",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    }
+   ],
+   "art_brief": {
+    "recorded_zh": "《拾遺記》稱容貌絕世。",
+    "inferred_zh": "曹魏宮人、巧手女工。一律畫成成年女子：溫婉專注；魏初宮人深衣、蟬鬢髮式，手持針線與衣料，暗室微光。",
+    "weapon_zh": "無（針線）",
+    "age_stages": [
+     "youth",
+     "prime"
+    ],
+    "avoid_zh": "原文入宮年紀不採用；不要唐式裝束，不要兵器。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "int": {
+     "low": 55,
+     "high": 63,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "只有裁縫手藝，沒有智謀事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "cha": {
+     "low": 64,
+     "high": 72,
+     "evidence": "民間傳說",
+     "reason_zh": "入宮得寵。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "王嘉《拾遺記》卷七",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%8B%BE%E9%81%BA%E8%A8%98/%E5%8D%B7%E4%B8%83",
+       "quote": "夜來」，入宮後居寵愛",
+       "layer": "民間傳說"
+      }
+     ]
+    }
+   },
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "不是將領，若上陣只宜守勢。"
+    }
+   ],
+   "uncertain": [
+    "原文「咸熙元夫」年號與曹丕在位不合，不作史實。",
+    "《古今注》只稱薛夜來、列為文帝宮人，沒有靈芸之名與針神故事。",
+    "沒有合適的特技（遊戲無織造類）。",
+    "常山依其他人物（如趙雲）的對應取南皮。"
+   ],
+   "skills": [],
+   "omitted_zh": [
+    "精簡版省略 personality：性格可由事蹟與能力理由看出，另列會重複。",
+    "精簡版省略 romance_differences：《三國演義》沒有寫她的事，無從比較。"
+   ],
+   "mode_availability": [
+    "classic_pk"
+   ]
+  },
+  {
+   "rid": "r1942",
+   "id": "zhao_furen_wu",
+   "name_zh": "趙夫人",
+   "courtesy_zh": null,
+   "other_names": [],
+   "gender": "F",
+   "name_source": "王嘉《拾遺記》卷八（東晉）；本名不詳，沿用「趙夫人」",
+   "historicity": "傳說人物",
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "傳說人物，作品沒有給生年。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "《拾遺記》說吳亡後不知所在。",
+    "cites": [],
+    "cause_zh": "不詳"
+   },
+   "native_place": {
+    "text": "河南（依傳說中兄長趙達的籍貫）",
+    "city_id": "luoyang",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "063",
+      "quote": "趙達，河南人也。少從漢侍中單甫受學",
+      "layer": "正文"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "孫權（吳）",
+     "from": null,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "（傳說）趙達之妹，能用彩絲織出雲霞龍蛇的錦，宮中稱「機絕」。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "王嘉《拾遺記》卷八",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%8B%BE%E9%81%BA%E8%A8%98/%E5%8D%B7%E5%85%AB",
+       "quote": "吳主趙夫人，丞相達之妹",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "王嘉《拾遺記》卷八",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%8B%BE%E9%81%BA%E8%A8%98/%E5%8D%B7%E5%85%AB",
+       "quote": "小則方寸，宮中謂之「機絕",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）孫權想要山川軍陣圖，她改用刺繡繡出山岳河海、城邑行陣，稱「針絕」。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "王嘉《拾遺記》卷八",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%8B%BE%E9%81%BA%E8%A8%98/%E5%8D%B7%E5%85%AB",
+       "quote": "寫以五岳河海城邑行陣之形",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "王嘉《拾遺記》卷八",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%8B%BE%E9%81%BA%E8%A8%98/%E5%8D%B7%E5%85%AB",
+       "quote": "乃進於吳主，時人謂之「針絕",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）用膠接髮絲織成輕幔，孫權行軍常帶著，稱「絲絕」。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "王嘉《拾遺記》卷八",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%8B%BE%E9%81%BA%E8%A8%98/%E5%8D%B7%E5%85%AB",
+       "quote": "捲之則可納於枕中，時人謂之「絲絕",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "（傳說）後來被人進讒，遭到斥退。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "王嘉《拾遺記》卷八",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%8B%BE%E9%81%BA%E8%A8%98/%E5%8D%B7%E5%85%AB",
+       "quote": "言夫人幻耀於人主，因而致退黜",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "《拾遺記》沒有寫外貌，只寫善畫、巧手。",
+    "inferred_zh": "東吳宮中的女畫師與繡工。壯年：神情專注、手指修長；吳地宮廷深衣（淺碧色）、簡潔高髻，面前繃架上繡著山川城邑圖。",
+    "weapon_zh": "無（繡針、繃架）",
+    "age_stages": [
+     "youth",
+     "prime"
+    ],
+    "avoid_zh": "不要兵器，不要與其他吳國后妃畫成同一張臉。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "int": {
+     "low": 72,
+     "high": 80,
+     "evidence": "民間傳說",
+     "reason_zh": "能繪繡山川城邑行陣圖，構思巧妙。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "王嘉《拾遺記》卷八",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%8B%BE%E9%81%BA%E8%A8%98/%E5%8D%B7%E5%85%AB",
+       "quote": "寫以五岳河海城邑行陣之形",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "王嘉《拾遺記》卷八",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/%E6%8B%BE%E9%81%BA%E8%A8%98/%E5%8D%B7%E5%85%AB",
+       "quote": "妾欲穷慮尽思，能使下綃帷而清風自入",
+       "layer": "民間傳說"
+      }
+     ]
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    },
+    "cha": {
+     "low": 50,
+     "high": 58,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "沒有這一項的事蹟，用史料不足的預設值。",
+     "cites": []
+    }
+   },
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "不是將領，若上陣只宜守勢。"
+    }
+   ],
+   "uncertain": [
+    "《拾遺記》稱趙達為「丞相」，正史趙達是術士、沒有官至丞相，不可當史實。",
+    "《三國志》沒有孫權趙夫人。",
+    "地圖繡成只是圖像工藝，沒有給佈陣特技。"
+   ],
+   "skills": [],
+   "omitted_zh": [
+    "精簡版省略 personality：性格可由事蹟與能力理由看出，另列會重複。",
+    "精簡版省略 romance_differences：《三國演義》沒有寫她的事，無從比較。"
+   ],
+   "mode_availability": [
+    "classic_pk"
+   ]
+  }
+ ]
+}

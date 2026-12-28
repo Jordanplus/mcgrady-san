@@ -1,0 +1,4339 @@
+{
+ "officers": [
+  {
+   "rid": "r0422",
+   "id": "du_furen",
+   "name_zh": "杜夫人",
+   "courtesy_zh": null,
+   "gender": "F",
+   "name_source": "查無本名；正史與裴注只稱「杜氏」「杜夫人」，沿用「杜夫人」。",
+   "historicity": "正史",
+   "other_names": [
+    "杜氏",
+    "沛王太妃"
+   ],
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有記載。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "卒年不詳。",
+    "cites": [],
+    "cause_zh": "正史沒有記載；青龍三年（235）仍以太妃身分在世。"
+   },
+   "native_place": {
+    "text": "史料沒有記載（前夫秦宜祿是新興人，屬夫籍）",
+    "city_id": null,
+    "cites": []
+   },
+   "factions": [
+    {
+     "lord": "呂布（部下秦宜祿之妻）",
+     "from": null,
+     "to": 198
+    },
+    {
+     "lord": "曹操",
+     "from": 198,
+     "to": 220
+    },
+    {
+     "lord": "曹魏（依子沛王曹林）",
+     "from": 220,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": 198,
+     "what_zh": "呂布被圍下邳時，丈夫秦宜祿出使在外，她留在城中；關羽屢次向曹操求娶她。（出自裴注引《獻帝傳》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "003",
+       "quote": "其前妻杜氏留下邳。布之被圍，關羽屢請於太祖",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": 198,
+     "what_zh": "城破後曹操見了她，自己納娶；兒子秦朗隨她養在曹操宮中。（出自裴注引《獻帝傳》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "003",
+       "quote": "及城陷，太祖見之，乃自納之",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "003",
+       "quote": "朗隨母氏畜于公宮，太祖甚愛之",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "為曹操生下沛穆王曹林、中山恭王曹袞。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "杜夫人生沛穆王林、中山恭王衮",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 235,
+     "what_zh": "中山王曹袞病重，朝廷遣太妃與沛王曹林一同前往探病。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "020",
+       "quote": "又遣太妃、沛王林幷就省疾",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "personality": [],
+   "appearance": [
+    {
+     "what_zh": "裴注引《蜀記》：曹操疑心她有過人容色，先派人接來看（沒有具體面貌描寫）。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "036",
+       "quote": "公疑其有異色，先遣迎看，因自留之",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    }
+   ],
+   "art_brief": {
+    "recorded_zh": "只有「有異色」一類的間接說法，沒有面貌、衣飾的具體記載。",
+    "inferred_zh": "下邳城破時推想約二十多歲，曾為人妻、有一子；漢末深衣、長襦，素色為主，神情謹慎內斂；晚年為王太妃，衣著端正、髮髻簡素。",
+    "weapon_zh": "無",
+    "age_stages": [
+     "youth",
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要媚態、露膚或舞姬造型；不要武裝。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有任何帶兵紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有個人武勇紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 55,
+     "high": 63,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有可評判智略的事蹟。",
+     "cites": []
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有參與政事的紀錄。",
+     "cites": []
+    },
+    "cha": {
+     "low": 50,
+     "high": 58,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有可評判待人感召的事蹟。",
+     "cites": []
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "沒有軍事紀錄，給守勢陣型作預設（推想）。"
+    }
+   ],
+   "romance_differences": [
+    "演義沒有寫杜夫人與關羽求娶一事，本地 120 回查不到「秦宜祿」。"
+   ],
+   "uncertain": [
+    "裴注引《蜀記》稱曹操、劉備圍下邳時關羽向曹操請求，與《獻帝傳》大致相同；事出裴注，陳壽正文沒有記載。",
+    "裴注引《魏末傳》寫何晏之妻金鄉公主向母親「沛王太妃」說何晏作惡，太妃笑她嫉妒（249 年前）。沛王太妃就是她；但同書又稱公主是何晏同母妹，裴松之指出沛王是杜夫人所生、何晏之母姓尹，斥為不可信，所以不採為事蹟，也不據此推定她活到 249 年。",
+    "生卒年不詳。"
+   ]
+  },
+  {
+   "rid": "r0433",
+   "id": "mao_huanghou",
+   "name_zh": "毛皇后",
+   "courtesy_zh": null,
+   "gender": "F",
+   "name_source": "查無本名；史書只稱「明悼毛皇后」，沿用「毛皇后」。",
+   "historicity": "正史",
+   "other_names": [
+    "明悼毛皇后",
+    "悼毛后"
+   ],
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有記載。",
+    "cites": []
+   },
+   "death": {
+    "year": 237,
+    "basis": "記載",
+    "how": "《明帝紀》景初元年記皇后毛氏卒；本傳寫被賜死。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "003",
+      "quote": "庚辰，皇后毛氏卒。冬十月丁未",
+      "layer": "正文"
+     },
+     {
+      "book": "sgz",
+      "vol": "005",
+      "quote": "景初元年，帝遊后園，召才人以上曲宴極樂",
+      "layer": "正文"
+     }
+    ],
+    "cause_zh": "被魏明帝賜死"
+   },
+   "native_place": {
+    "text": "河內郡",
+    "city_id": "luoyang",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "005",
+      "quote": "明悼毛皇后，河內人也。黃初中",
+      "layer": "正文"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "曹叡（魏）",
+     "from": null,
+     "to": 237
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "黃初年間選入東宮，受當時的平原王曹叡寵愛，出入同車。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "明帝時為平原王，進御有寵，出入與同輿輦",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 227,
+     "what_zh": "太和元年立為皇后；父親毛嘉、弟弟毛曾因此顯貴。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "太和元年，立為皇后。后父嘉，拜騎都尉",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 237,
+     "what_zh": "郭夫人得寵後失寵；曹叡游後園不讓她知道，她次日問起，曹叡認為左右洩漏，殺十餘人，賜她死，仍加諡葬愍陵。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "帝以左右洩之，所殺十餘人。賜后死",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "帝之幸郭元后也，后愛寵日弛",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "personality": [
+    {
+     "trait_zh": "失寵後仍當面提起皇帝瞞著她的遊宴",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "后曰：「昨日遊宴北園，樂乎？」",
+       "layer": "正文"
+      }
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "沒有面貌、衣飾記載。",
+    "inferred_zh": "出身典虞車工之家；入東宮時推想二十歲上下，立后後穿曹魏皇后禮服、假髻步搖，神情溫順中帶不安。",
+    "weapon_zh": "無",
+    "age_stages": [
+     "youth",
+     "prime"
+    ],
+    "avoid_zh": "不要武裝；不要華麗到蓋過出身寒微的特點；不要哭啼媚態。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有任何帶兵紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有個人武勇紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 55,
+     "high": 63,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有可評判智略的事蹟。",
+     "cites": []
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有參與政事的紀錄。因問起遊宴而被賜死，是失寵與皇帝猜疑所致，不能當成政治能力的依據。",
+     "cites": []
+    },
+    "cha": {
+     "low": 50,
+     "high": 58,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有可評判待人感召的事蹟。",
+     "cites": []
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "沒有軍事紀錄，給守勢陣型作預設（推想）。"
+    }
+   ],
+   "romance_differences": [
+    "演義第一百五回寫毛后乘小車遇曹叡於曲廊而笑問；第一百六回寫曹叡病中見毛皇后帶宮人索命。"
+   ],
+   "uncertain": [
+    "生年不詳。",
+    "「后知之」的消息來源，本傳沒有寫。"
+   ]
+  },
+  {
+   "rid": "r0434",
+   "id": "guo_huanghou_mingyuan",
+   "name_zh": "明元郭皇后",
+   "courtesy_zh": null,
+   "gender": "F",
+   "name_source": "查無本名；史書稱「明元郭皇后」，沿用此稱。",
+   "historicity": "正史",
+   "other_names": [
+    "郭太后",
+    "永寧太后"
+   ],
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有記載。",
+    "cites": []
+   },
+   "death": {
+    "year": 263,
+    "basis": "記載",
+    "how": "本傳作景元四年十二月崩（本地文字缺「月」字），景元五年二月葬；《陳留王紀》記同年十二月皇太后崩。十二月換算西曆可能已是 264 年初。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "004",
+      "quote": "乙卯，以征西將軍鄧艾為太尉，鎮西將軍鍾會為司徒。皇太后崩",
+      "layer": "正文"
+     },
+     {
+      "book": "sgz",
+      "vol": "005",
+      "quote": "景元四年十二日崩，五年二月，葬高平陵西",
+      "layer": "正文"
+     }
+    ],
+    "cause_zh": "正史沒有寫死因"
+   },
+   "native_place": {
+    "text": "西平郡",
+    "city_id": "xiliang",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "005",
+      "quote": "明元郭皇后，西平人也，世河右大族",
+      "layer": "正文"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "曹叡（魏）",
+     "from": null,
+     "to": 239
+    },
+    {
+     "lord": "曹魏（皇太后）",
+     "from": 239,
+     "to": 263
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "黃初年間本郡反叛，沒入宮中；明帝時受寵，拜夫人。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "黃初中，本郡反叛，遂沒入宮",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 238,
+     "what_zh": "明帝病重，景初二年十二月立她為皇后。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "003",
+       "quote": "帝寢疾不豫。辛巳，立皇后",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "帝疾困，遂立為皇后",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 239,
+     "what_zh": "齊王曹芳即位，尊她為皇太后，稱永寧宮。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "齊王即位，尊后為皇太后，稱永寧宮",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 247,
+     "what_zh": "曹爽採用何晏、鄧颺、丁謐的計策，把她遷到永寧宮，獨攬朝政。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "001",
+       "quote": "曹爽用何晏、鄧颺、丁謐之謀，遷太后於永寧宮",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 249,
+     "what_zh": "高平陵之變，司馬懿向她奏請罷免曹爽兄弟，以她的詔令行事。",
+     "cites": [
+      {
+       "book": "js",
+       "vol": "001",
+       "quote": "帝于是奏永寧太后廢爽兄弟",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "皇太後令勑臣如奏施行",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 254,
+     "what_zh": "司馬師廢曹芳，想改立彭城王曹據。她以輩分不合、明帝將絕嗣為由反對，主張立高貴鄉公曹髦，並堅持親手交付璽綬；司馬師再召群臣商議後照辦。（出自裴注引《魏略》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "004",
+       "quote": "彭城王，我之季叔也，今來立，我當何之",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "004",
+       "quote": "以皇太后令示之，乃定迎高貴鄉公",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "004",
+       "quote": "明日我自欲以璽綬手授之也",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "三位幼主在位期間，輔政大臣的重大決定都先向她啟奏才施行。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "與奪大事，皆先諮啟於太后而後施行",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "毌丘儉（255）起兵時假借她的詔令；她死後，鍾會（264）又假託她的遺詔起兵。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "毌丘儉、鍾會等作亂，咸假其命而以為辭焉",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "028",
+       "quote": "遂矯太后詔，罪狀大將軍司馬景王",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "028",
+       "quote": "矯太后遺詔，使會起兵廢文王",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "personality": [
+    {
+     "trait_zh": "受制於權臣時仍據理力爭（裴注）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "004",
+       "quote": "我欲見大將軍，口有所說",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "004",
+       "quote": "於禮，小宗有後大宗之義，其詳議之",
+       "layer": "裴注"
+      }
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "沒有面貌、衣飾記載。",
+    "inferred_zh": "河西大族之女；入宮時青年，臨朝時三十歲以後；曹魏太后禮服、深色、假髻與步搖，端坐、神情克制。",
+    "weapon_zh": "無",
+    "age_stages": [
+     "youth",
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要武裝；不要畫成胡服女將；不要年輕嬌豔的太后形象。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有任何帶兵紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有個人武勇紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 66,
+     "high": 74,
+     "evidence": "正史",
+     "reason_zh": "廢立時看出改立彭城王等於斷絕明帝一系，用宗法道理讓司馬師改立曹髦；但廢曹芳一事未能阻止（裴注引《魏略》）。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "004",
+       "quote": "且明皇帝當絕嗣乎",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "004",
+       "quote": "以皇太后令示之，乃定迎高貴鄉公",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "pol": {
+     "low": 60,
+     "high": 68,
+     "evidence": "正史",
+     "reason_zh": "三位幼主在位時，大事須先向她啟奏，並曾改變司馬師的立嗣人選；但實權在輔政大臣手中，廢立多借她的名義，所以只給普通偏上。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "值三主幼弱，宰輔統政，與奪大事",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "004",
+       "quote": "以皇太后令示之，乃定迎高貴鄉公",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "cha": {
+     "low": 50,
+     "high": 58,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有可評判待人感召的事蹟。",
+     "cites": []
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "沒有軍事紀錄，給守勢陣型作預設（推想）。"
+    }
+   ],
+   "romance_differences": [
+    "演義第一百七回寫高平陵之變時她「懼怕，只得從之」；第一百九回寫她否決彭城王、提議立曹髦，並當面斥責曹芳荒淫，沒有寫《魏略》中她不悅、要求面見司馬師的情節。"
+   ],
+   "uncertain": [
+    "生年不詳。",
+    "「先諮啟於太后」多大程度是形式，史料沒有說明。",
+    "立為皇后，《明帝紀》記在景初二年十二月辛巳，依年號記為 238；換算西曆可能已是 239 年初。",
+    "遷居永寧宮的年份依《晉書·宣帝紀》正始八年（247）。",
+    "裴注引《魏書》群臣奏章說她殺曹芳寵愛的張美人、禺婉；這是廢帝時羅織罪名的文書，不採為她的事蹟。"
+   ]
+  },
+  {
+   "rid": "r0435",
+   "id": "ding_furen",
+   "name_zh": "丁夫人",
+   "courtesy_zh": null,
+   "gender": "F",
+   "name_source": "查無本名；史書與裴注只稱「丁夫人」。",
+   "historicity": "正史",
+   "other_names": [
+    "丁氏"
+   ],
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有記載。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "卒年不詳；死後由卞后請曹操安葬，可知死在曹操去世（220）之前。",
+    "cites": [],
+    "cause_zh": "正史沒有寫死因；裴注引《魏略》說死後由卞后請曹操安葬在許城南。"
+   },
+   "native_place": {
+    "text": "史料沒有記載",
+    "city_id": null,
+    "cites": []
+   },
+   "factions": [
+    {
+     "lord": "曹操",
+     "from": null,
+     "to": 197
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "是曹操的正室，撫養劉夫人所生、早年喪母的曹昂。（出自裴注引《魏略》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "劉早終，丁養子脩。子脩亡於穰",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": 197,
+     "what_zh": "曹昂戰死於穰後，她常指責曹操害死兒子，哭泣不停，被遣回娘家。（出自裴注引《魏略》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "丁常言：「將我兒殺之，都不復念！」",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "曹操親自去接，她坐在織機前不回頭也不答應，兩人就此斷絕；娘家不敢讓她改嫁。（出自裴注引《魏略》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "夫人不顧，又不應。太祖却行",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "遂與絕，欲其家嫁之，其家不敢",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    }
+   ],
+   "personality": [
+    {
+     "trait_zh": "剛烈，認定的事不回頭（裴注）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "夫人踞機如故。太祖到，撫其背曰",
+       "layer": "裴注"
+      }
+     ]
+    },
+    {
+     "trait_zh": "為正室時看輕卞氏母子（裴注）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "加有子脩，丁視后母子不足",
+       "layer": "裴注"
+      }
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "只寫到她坐在織機前，沒有面貌記載。",
+    "inferred_zh": "正室主母，推想被廢時三四十歲；漢末素色深衣、麻布圍裳，坐於織機旁，面容沉靜而倔強；晚年簡樸布衣。",
+    "weapon_zh": "無（可畫織梭）",
+    "age_stages": [
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要年輕嬌媚；不要華貴珠翠；不要武器。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有任何帶兵紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有個人武勇紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 55,
+     "high": 63,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有可評判智略的事蹟。",
+     "cites": []
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有參與政事的紀錄。",
+     "cites": []
+    },
+    "cha": {
+     "low": 44,
+     "high": 52,
+     "evidence": "正史",
+     "reason_zh": "對卞氏母子不大看得起、對曹操決絕不回應，待人偏剛硬（事出裴注）。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "加有子脩，丁視后母子不足",
+       "layer": "裴注"
+      }
+     ]
+    }
+   },
+   "skills": [
+    {
+     "skill_id": "composed",
+     "reason_zh": "曹操親臨、撫背相勸，仍不為所動。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "夫人踞機如故。太祖到，撫其背曰",
+       "layer": "裴注"
+      }
+     ]
+    }
+   ],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "沒有軍事紀錄，給守勢陣型作預設（推想）。"
+    }
+   ],
+   "romance_differences": [
+    "演義第六十八回只寫「丁夫人無出」，曹操因此黜丁夫人、立卞氏，沒有怨子離異一事。"
+   ],
+   "uncertain": [
+    "生卒年不詳；廢黜年份依《武宣卞皇后傳》「建安初」與曹昂戰死（197）推定。",
+    "撫養曹昂與離異經過都出自裴注引《魏略》。"
+   ]
+  },
+  {
+   "rid": "r0445",
+   "id": "he_taihou",
+   "name_zh": "何太后",
+   "courtesy_zh": null,
+   "gender": "F",
+   "name_source": "查無本名；《後漢書》寫「諱某」。網路流傳的「何蓮」查不到古籍出處，不採用，沿用「何太后」。",
+   "historicity": "正史",
+   "other_names": [
+    "靈思何皇后",
+    "何皇后"
+   ],
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有記載。",
+    "cites": []
+   },
+   "death": {
+    "year": 189,
+    "basis": "記載",
+    "how": "董卓廢少帝後進毒弒太后；《董卓傳》記廢帝後殺王與何太后。",
+    "cites": [
+     {
+      "book": "hhs",
+      "vol": "010b",
+      "quote": "因進酖，弒而崩。在位十年。",
+      "layer": "正文"
+     },
+     {
+      "book": "sgz",
+      "vol": "006",
+      "quote": "尋又殺王及何太后。立靈帝少子陳留王",
+      "layer": "正文"
+     }
+    ],
+    "cause_zh": "被董卓毒殺"
+   },
+   "native_place": {
+    "text": "南陽郡宛縣",
+    "city_id": "wan",
+    "cites": [
+     {
+      "book": "hhs",
+      "vol": "010b",
+      "quote": "靈思何皇后諱某，南陽宛人。家本屠者",
+      "layer": "正文"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "東漢",
+     "from": null,
+     "to": 189
+    }
+   ],
+   "events": [
+    {
+     "year": 180,
+     "what_zh": "屠家出身入掖庭，生皇子辯，光和三年立為皇后。",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "010b",
+       "quote": "光和三年，立爲皇后",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 181,
+     "what_zh": "王美人生皇子協後，她毒殺王美人；靈帝想廢后，因宦官求情作罷。",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "010b",
+       "quote": "四年，生皇子恊，后遂酖殺美人",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 189,
+     "what_zh": "臨朝後與婆婆董太后爭權，多次阻止她參與政事，並把她的威脅告訴何進；何進等奏請把董太后遷回本國，董太后不久憂懼病死。",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "010b",
+       "quote": "后每欲參干政事，太后輒相禁塞",
+       "layer": "正文"
+      },
+      {
+       "book": "hhs",
+       "vol": "010b",
+       "quote": "何太后聞，以告進",
+       "layer": "正文"
+      },
+      {
+       "book": "hhs",
+       "vol": "010b",
+       "quote": "后憂怖，疾病暴崩",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 189,
+     "what_zh": "少帝即位，以太后臨朝；兄長何進想誅宦官，她不肯聽從。",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "069",
+       "quote": "太后不聽，曰：「中官統領禁省",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 189,
+     "what_zh": "何進被殺、宮中大亂，她被段珪等劫走，從閣道投下得以脫身。",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "069",
+       "quote": "段珪等懼，乃釋太后。太后投閣得免",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 189,
+     "what_zh": "董卓廢少帝，以逼迫永樂太后為罪名遷她到永安宮，不久毒殺。",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "010b",
+       "quote": "乃遷於永安宮，因進酖，弒而崩",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "personality": [
+    {
+     "trait_zh": "強勢善妒，後宮懼怕",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "010b",
+       "quote": "性彊忌，後宮莫不震懾",
+       "layer": "正文"
+      }
+     ]
+    }
+   ],
+   "appearance": [
+    {
+     "what_zh": "身高七尺一寸。",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "010b",
+       "quote": "長七尺一寸。生皇子辯",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "art_brief": {
+    "recorded_zh": "正史只記身高七尺一寸。",
+    "inferred_zh": "身形高挑的宮中女子，入宮時青年，臨朝時約三十多歲（推想）；漢代皇后深衣、假髻步搖，神情嚴厲多疑。",
+    "weapon_zh": "無",
+    "age_stages": [
+     "youth",
+     "prime"
+    ],
+    "avoid_zh": "不要妖冶造型；不要矮小柔弱；不要持毒酒作招牌姿勢。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有任何帶兵紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有個人武勇紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 55,
+     "high": 63,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有可評判智略的事蹟。",
+     "cites": []
+    },
+    "pol": {
+     "low": 30,
+     "high": 38,
+     "evidence": "正史",
+     "reason_zh": "臨朝後一再阻擋何進誅宦官，內外失措，何氏因此覆滅。",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "069",
+       "quote": "太后不聽，曰：「中官統領禁省",
+       "layer": "正文"
+      },
+      {
+       "book": "hhs",
+       "vol": "069",
+       "quote": "董卓遂廢帝，又迫殺太后",
+       "layer": "正文"
+      }
+     ]
+    },
+    "cha": {
+     "low": 34,
+     "high": 42,
+     "evidence": "正史",
+     "reason_zh": "性強忌，令後宮畏懼，不得人心。",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "010b",
+       "quote": "性彊忌，後宮莫不震懾",
+       "layer": "正文"
+      }
+     ]
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "沒有軍事紀錄，給守勢陣型作預設（推想）。"
+    }
+   ],
+   "romance_differences": [
+    "演義第四回寫李儒把何太后推下樓摔死；《後漢書》寫進毒酒弒殺。"
+   ],
+   "uncertain": [
+    "生年不詳。",
+    "《後漢書·何進傳》說她與何進得以顯貴，中常侍郭勝（何進同郡人）出過力，這可能是她袒護宦官的原因之一（推測）。"
+   ]
+  },
+  {
+   "rid": "r0456",
+   "id": "liu_furen_yuanshao",
+   "name_zh": "劉夫人",
+   "courtesy_zh": null,
+   "gender": "F",
+   "name_source": "查無本名；史書只稱「紹妻劉氏」。",
+   "historicity": "正史",
+   "other_names": [
+    "劉氏",
+    "紹後妻劉"
+   ],
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有記載。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "卒年不詳。",
+    "cites": [],
+    "cause_zh": "正史沒有記載。"
+   },
+   "native_place": {
+    "text": "史料沒有記載",
+    "city_id": null,
+    "cites": []
+   },
+   "factions": [
+    {
+     "lord": "袁紹",
+     "from": null,
+     "to": 202
+    },
+    {
+     "lord": "袁尚",
+     "from": 202,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "偏愛親子袁尚，常向袁紹稱道他的才能。（《典論》見裴注，《後漢書》亦載）",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "074a",
+       "quote": "紹後妻劉有寵，而偏愛尚，數稱於紹",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "006",
+       "quote": "紹妻劉氏愛尚，數稱其才",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "正史",
+      "裴注"
+     ]
+    },
+    {
+     "year": 202,
+     "what_zh": "袁紹死後尚未入殮，她把寵妾五人全部殺死，又毀其容貌。（出自裴注引《典論》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "006",
+       "quote": "紹死，僵尸未殯，寵妾五人，劉盡殺之",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "006",
+       "quote": "乃髠頭墨靣以毀其形",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": 204,
+     "what_zh": "鄴城陷落，她與兒媳甄氏坐在堂上；曹丕進門時，她惶恐地「兩手自搏」（裴注引《魏略》）；曹操安撫她，歸還家人與寶物，賜給絹帛並供給糧食。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "紹妻及后共坐皇堂上",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "005",
+       "quote": "后怖，以頭伏姑膝上，紹妻兩手自搏",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "001",
+       "quote": "慰勞紹妻，還其家人寶物，賜雜繒絮，廩食之",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史",
+      "裴注"
+     ]
+    }
+   ],
+   "personality": [
+    {
+     "trait_zh": "極為善妒殘忍（裴注）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "006",
+       "quote": "劉氏性酷妬，紹死，僵尸未殯",
+       "layer": "裴注"
+      }
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "沒有面貌、衣飾記載。",
+    "inferred_zh": "四世三公家的主母，有成年兒子，推想四十多歲；漢末貴婦深色錦衣、高髻，神情精明而嚴厲。",
+    "weapon_zh": "無",
+    "age_stages": [
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要年輕嬌妾樣貌；不要血腥場面；不要畫成女將。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有任何帶兵紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有個人武勇紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 55,
+     "high": 63,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有可評判智略的事蹟。",
+     "cites": []
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：只知她偏愛袁尚、常向袁紹稱讚他；袁紹自己也喜愛袁尚，奉袁尚繼位的是審配等人，不能據此評定政治能力。",
+     "cites": []
+    },
+    "cha": {
+     "low": 22,
+     "high": 30,
+     "evidence": "正史",
+     "reason_zh": "酷妒殘殺寵妾，屬明確惡評（裴注、《後漢書》注引《典論》）。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "006",
+       "quote": "劉氏性酷妬，紹死，僵尸未殯",
+       "layer": "裴注"
+      }
+     ]
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "沒有軍事紀錄，給守勢陣型作預設（推想）。"
+    }
+   ],
+   "romance_differences": [
+    "演義第三十二回寫她在袁紹病榻前問「尚可繼後嗣否」，紹點頭後立遺囑；史書寫審配等矯遺命奉尚。",
+    "演義第三十三回寫她向曹操進獻甄氏給曹丕；正史裴注沒有進獻一事。"
+   ],
+   "uncertain": [
+    "生卒年、籍貫不詳。",
+    "鄴城陷落時的情形，裴注引《魏略》與《世語》細節不同，取《魏略》；「自搏」解作自縛請罪，也有解作自己拍打，未能確定。",
+    "殺寵妾事出曹丕《典論》，出自敵方記述。"
+   ]
+  },
+  {
+   "rid": "r0466",
+   "id": "cai_furen",
+   "name_zh": "蔡夫人",
+   "courtesy_zh": null,
+   "gender": "F",
+   "name_source": "查無本名；只知姓蔡，沿用「蔡夫人」。",
+   "historicity": "正史",
+   "other_names": [
+    "蔡氏"
+   ],
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有記載。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "卒年不詳。",
+    "cites": [],
+    "cause_zh": "正史沒有記載；演義寫于禁奉曹操之命殺她與劉琮。"
+   },
+   "native_place": {
+    "text": "南郡襄陽（依弟弟蔡瑁的籍貫推定）",
+    "city_id": "xiangyang",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "006",
+      "quote": "延中廬人蒯良、蒯越、襄陽人蔡瑁與謀",
+      "layer": "裴注"
+     },
+     {
+      "book": "hhs",
+      "vol": "074b",
+      "quote": "又妻弟蔡瑁及外甥張允並得幸於表",
+      "layer": "正文"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "劉表",
+     "from": null,
+     "to": 208
+    },
+    {
+     "lord": "劉琮",
+     "from": 208,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": 200,
+     "what_zh": "劉表要殺出使回來的韓嵩，她認為韓嵩賢，出言勸阻。（裴注引《傅子》，《後漢書》亦載）",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "074b",
+       "quote": "表妻蔡氏知嵩賢，諫止之",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "006",
+       "quote": "表怒不已，其妻蔡氏諫之曰",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "正史",
+      "裴注"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "劉琮娶了她的姪女後，她偏愛劉琮、厭惡劉琦，毀譽之言日日傳到劉表耳中；劉表也和她一樣想立劉琮。",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "074b",
+       "quote": "蔡氏遂愛琮而惡琦，毀譽之言日聞於表",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "006",
+       "quote": "表及妻愛少子琮，欲以爲後",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 207,
+     "what_zh": "演義：夜裡勸劉表防備劉備，又與蔡瑁謀害他。（依演義）",
+     "cites": [
+      {
+       "book": "yy",
+       "vol": "034",
+       "quote": "蔡夫人乃夜對劉表曰：「我聞荊州人多與劉備往來",
+       "layer": "演義"
+      },
+      {
+       "book": "yy",
+       "vol": "034",
+       "quote": "蔡氏乃密召蔡瑁入，商議此事",
+       "layer": "演義"
+      }
+     ],
+     "sources": [
+      "演義"
+     ]
+    },
+    {
+     "year": 208,
+     "what_zh": "演義：劉表死後與蔡瑁等假造遺囑立劉琮，隨後母子降曹。（依演義）",
+     "cites": [
+      {
+       "book": "yy",
+       "vol": "040",
+       "quote": "蔡夫人與蔡瑁、張允商議，假寫遺囑",
+       "layer": "演義"
+      },
+      {
+       "book": "yy",
+       "vol": "041",
+       "quote": "與母蔡夫人齎捧印綬兵符，親自渡江拜迎曹操",
+       "layer": "演義"
+      }
+     ],
+     "sources": [
+      "演義"
+     ]
+    }
+   ],
+   "personality": [
+    {
+     "trait_zh": "能識人，替韓嵩說話",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "074b",
+       "quote": "表妻蔡氏知嵩賢，諫止之",
+       "layer": "正文"
+      }
+     ]
+    },
+    {
+     "trait_zh": "偏愛偏憎，影響繼承",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "074b",
+       "quote": "表寵耽後妻，每信受焉",
+       "layer": "正文"
+      }
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "沒有面貌、衣飾記載。",
+    "inferred_zh": "荊州大族之女、州牧後妻，推想三十多歲到四十歲；襄陽貴婦錦衣、高髻，常立於屏風旁，神情警覺。",
+    "weapon_zh": "無",
+    "age_stages": [
+     "prime"
+    ],
+    "avoid_zh": "不要妖婦造型；不要武裝。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有任何帶兵紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有個人武勇紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 60,
+     "high": 68,
+     "evidence": "正史",
+     "reason_zh": "知道韓嵩是賢人、諫劉表不可殺，判斷正確。",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "074b",
+       "quote": "表妻蔡氏知嵩賢，諫止之",
+       "layer": "正文"
+      }
+     ]
+    },
+    "pol": {
+     "low": 46,
+     "high": 54,
+     "evidence": "正史",
+     "reason_zh": "能左右劉表的繼承安排，但結果使荊州內部分裂。",
+     "cites": [
+      {
+       "book": "hhs",
+       "vol": "074b",
+       "quote": "蔡氏遂愛琮而惡琦，毀譽之言日聞於表",
+       "layer": "正文"
+      },
+      {
+       "book": "hhs",
+       "vol": "074b",
+       "quote": "表寵耽後妻，每信受焉",
+       "layer": "正文"
+      }
+     ]
+    },
+    "cha": {
+     "low": 50,
+     "high": 58,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有可評判待人感召的事蹟。",
+     "cites": []
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "沒有軍事紀錄，給守勢陣型作預設（推想）。"
+    }
+   ],
+   "romance_differences": [
+    "演義把她寫成屢次謀害劉備、偽造遺命的主謀，並寫她與劉琮被于禁所殺；正史沒有這些事。",
+    "演義第三十四回把劉琮寫成她親生；《後漢書》只說劉琮娶了她的姪女，沒有說是她所生。"
+   ],
+   "uncertain": [
+    "《襄陽耆舊記》說她是蔡諷的小女，姊姊嫁黃承彥，照此說她是諸葛亮之妻的姨母。她與蔡瑁的長幼有兩說：《後漢書》稱蔡瑁為「妻弟」，《襄陽耆舊記》維基文庫本作「瑁之妹」，他本作「瑁之姊」。",
+    "韓嵩事的年份依官渡之戰前後推定為 200。"
+   ]
+  },
+  {
+   "rid": "r0501",
+   "id": "xiahou_lingnv",
+   "name_zh": "夏侯令女",
+   "courtesy_zh": null,
+   "gender": "F",
+   "name_source": "《三國志》卷9裴注引皇甫謐《列女傳》：「名令女」。",
+   "historicity": "正史",
+   "other_names": [
+    "令女",
+    "曹文叔妻"
+   ],
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有記載。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "卒年不詳。",
+    "cites": [],
+    "cause_zh": "正史沒有記載。"
+   },
+   "native_place": {
+    "text": "譙郡（沛國譙縣一帶）",
+    "city_id": "qiao",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "009",
+      "quote": "妻譙郡夏侯文寧之女，名令女",
+      "layer": "裴注"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "曹爽家族（曹文叔妻）",
+     "from": null,
+     "to": 249
+    },
+    {
+     "lord": "曹氏後人",
+     "from": 249,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "嫁曹爽堂弟曹文叔；文叔早死、無子，她斷髮表明不再嫁。（出自裴注引《列女傳》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "恐家必嫁己，乃斷髮以爲信",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "家中仍想把她改嫁，她用刀截去兩耳，平常依附曹爽居住。（出自裴注引《列女傳》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "令女聞，即復以刀截兩耳，居止常依爽",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": 249,
+     "what_zh": "曹爽一族被誅後，叔父強迎她歸家，父親派人勸改嫁，她再割鼻明志。（出自裴注引《列女傳》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "令女於是竊入寢室，以刀斷鼻，蒙被而臥",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": 249,
+     "what_zh": "司馬懿聽說後嘉許她，准她收養兒子作曹氏後嗣，名聲傳於世。（出自裴注引《列女傳》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "司馬宣王聞而嘉之，聽使乞子字養",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    }
+   ],
+   "personality": [
+    {
+     "trait_zh": "守節堅定，不因曹氏衰敗而變（裴注）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "聞仁者不以盛衰改節，義者不以存亡易心",
+       "layer": "裴注"
+      }
+     ]
+    }
+   ],
+   "appearance": [
+    {
+     "what_zh": "為拒改嫁而斷髮、截耳、斷鼻（裴注）。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "恐家必嫁己，乃斷髮以爲信",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "以刀斷鼻，蒙被而臥",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    }
+   ],
+   "art_brief": {
+    "recorded_zh": "裴注記她斷髮、截去雙耳與鼻。",
+    "inferred_zh": "成年寡婦，推想二十多歲到三十歲；曹魏素服、短而束起的頭髮，以頭巾遮耳、面紗半掩，眼神堅定。",
+    "weapon_zh": "無",
+    "age_stages": [
+     "youth",
+     "prime"
+    ],
+    "avoid_zh": "不要直接呈現傷口或血腥；不要畫成未成年；不要華麗妝飾。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有任何帶兵紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有個人武勇紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 55,
+     "high": 63,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有可評判智略的事蹟。",
+     "cites": []
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有參與政事的紀錄。",
+     "cites": []
+    },
+    "cha": {
+     "low": 66,
+     "high": 74,
+     "evidence": "正史",
+     "reason_zh": "節義言行連司馬懿也嘉許，名顯於世（裴注）。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "司馬宣王聞而嘉之，聽使乞子字養",
+       "layer": "裴注"
+      }
+     ]
+    }
+   },
+   "skills": [
+    {
+     "skill_id": "composed",
+     "reason_zh": "家人一再勸誘施壓，意志不動搖（裴注）。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "聞仁者不以盛衰改節，義者不以存亡易心",
+       "layer": "裴注"
+      }
+     ]
+    }
+   ],
+   "formations": [
+    {
+     "formation_id": "heng_e",
+     "reason_zh": "堅守不移，對應防守陣型（推想）。"
+    }
+   ],
+   "romance_differences": [
+    "演義第一百七回寫她「截耳自誓」「斷去其鼻」，大意與裴注同。"
+   ],
+   "uncertain": [
+    "生卒年不詳。",
+    "全部事蹟出自裴注引皇甫謐《列女傳》，陳壽正文沒有記載。"
+   ]
+  },
+  {
+   "rid": "r0503",
+   "id": "ruan_shi_xuyun",
+   "name_zh": "阮氏",
+   "courtesy_zh": null,
+   "gender": "F",
+   "name_source": "查無本名；史料只稱「阮氏」「允妻」。",
+   "historicity": "正史",
+   "other_names": [
+    "許允妻"
+   ],
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有記載。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "卒年不詳。",
+    "cites": [],
+    "cause_zh": "正史沒有記載。"
+   },
+   "native_place": {
+    "text": "陳留郡尉氏縣（依《世說新語·賢媛》與劉孝標注引《陳留志名》：阮共之女；非正史）",
+    "city_id": "chenliu",
+    "cites": [
+     {
+      "book": "folk",
+      "work": "《世說新語·賢媛》",
+      "era": "南朝宋",
+      "url": "https://zh.wikisource.org/wiki/世說新語/賢媛",
+      "quote": "許允婦，是阮衛尉女，德如妹",
+      "layer": "其他古籍",
+      "layer_override": "其他古籍"
+     },
+     {
+      "book": "folk",
+      "work": "《世說新語·賢媛》劉孝標注引《陳留志名》",
+      "era": "南朝梁",
+      "url": "https://zh.wikisource.org/wiki/世說新語/賢媛",
+      "quote": "阮共字伯彥，尉氏人",
+      "layer": "其他古籍",
+      "layer_override": "其他古籍"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "曹魏（許允妻）",
+     "from": null,
+     "to": 254
+    },
+    {
+     "lord": "曹魏",
+     "from": 254,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "新婚時許允嫌她貌醜，她以「士有百行」反問許允好色不好德，使他改容敬重。（出自裴注引《魏氏春秋》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "婦曰：「士有百行，以德爲首",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "許允任吏部郎被明帝召問時，她提醒「明主可以理奪，難以情求」，許允依言應對得免。（出自裴注引《魏氏春秋》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "謂曰：「明主可以理奪，難以情求。」",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": 254,
+     "what_zh": "許允出鎮前自以為脫禍，她看出禍事已顯。（出自裴注引《魏氏春秋》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "妻曰：「禍見於此，何免之有？」",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": 254,
+     "what_zh": "許允被害後鍾會奉命察看兩子，她教兒子如何應答，兒子因此免禍。（出自裴注引《魏氏春秋》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "會反命，具以狀對，卒免其禍，皆母之教也",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    }
+   ],
+   "personality": [
+    {
+     "trait_zh": "賢明而鎮定（裴注）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "婦正在機，神色不變，曰：「早知爾耳。」",
+       "layer": "裴注"
+      }
+     ]
+    }
+   ],
+   "appearance": [
+    {
+     "what_zh": "裴注稱她「賢明而醜」。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "允妻阮氏賢明而醜，允始見愕然",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    }
+   ],
+   "art_brief": {
+    "recorded_zh": "只說相貌不美，沒有具體五官描寫。",
+    "inferred_zh": "士族主母，從新婚青年到喪夫中年；樸素的曹魏深衣、簡單髮髻，面貌平實、目光銳利，常在織機旁。",
+    "weapon_zh": "無（可畫織梭）",
+    "age_stages": [
+     "youth",
+     "prime"
+    ],
+    "avoid_zh": "不要醜化成怪相或漫畫化；也不要改畫成美女。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有任何帶兵紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有個人武勇紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 80,
+     "high": 87,
+     "evidence": "正史",
+     "reason_zh": "預料丈夫應對之道與禍事，又教子避過鍾會的試探，數事皆中（裴注）。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "謂曰：「明主可以理奪，難以情求。」",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "妻曰：「禍見於此，何免之有？」",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "pol": {
+     "low": 56,
+     "high": 64,
+     "evidence": "正史",
+     "reason_zh": "教丈夫在明帝面前據理說明選任郡守的依據，因此獲釋；沒有親自參與政事（裴注）。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "明主可以理奪，難以情求",
+       "layer": "裴注"
+      },
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "帝前取事視之，乃釋遣出",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "cha": {
+     "low": 62,
+     "high": 70,
+     "evidence": "正史",
+     "reason_zh": "以言辭折服丈夫，從此受敬重（裴注）。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "允有慙色，知其非凡，遂雅相親重",
+       "layer": "裴注"
+      }
+     ]
+    }
+   },
+   "skills": [
+    {
+     "skill_id": "counter_plot",
+     "reason_zh": "鍾會奉命察看其子，她預先教導應對，化解試探（裴注）。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "景王遣鍾會看之，若才藝德能及父，當收",
+       "layer": "裴注"
+      }
+     ]
+    },
+    {
+     "skill_id": "composed",
+     "reason_zh": "聞夫死訊仍在織機上神色不變（裴注）。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "009",
+       "quote": "婦正在機，神色不變，曰：「早知爾耳。」",
+       "layer": "裴注"
+      }
+     ]
+    }
+   ],
+   "formations": [
+    {
+     "formation_id": "heng_e",
+     "reason_zh": "全以防守保全家門（推想）。"
+    },
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "沒有軍事紀錄，給守勢陣型作預設（推想）。"
+    }
+   ],
+   "romance_differences": [
+    "演義沒有寫阮氏的事蹟。"
+   ],
+   "uncertain": [
+    "生卒年不詳。父親阮共（衛尉）、兄阮侃（字德如）只見《世說新語》與劉孝標注，《三國志》與裴注沒有寫；程式把這類引文標成「民間傳說」，實為南朝筆記。",
+    "事蹟全出裴注引《魏氏春秋》。"
+   ]
+  },
+  {
+   "rid": "r0582",
+   "id": "jiang_xu_mu",
+   "name_zh": "姜敘母",
+   "courtesy_zh": null,
+   "gender": "F",
+   "name_source": "查無本名；史書與裴注只稱「姜敘母」「叙母」。",
+   "historicity": "正史",
+   "other_names": [
+    "叙母"
+   ],
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "正史沒有記載；演義稱楊阜來見時她八十二歲，不採為生年。",
+    "cites": []
+   },
+   "death": {
+    "year": 214,
+    "basis": "推算",
+    "how": "楊阜傳稱建安十七年九月起兵，但《武帝紀》記馬超被逐在十九年正月；依本庫姜敘、楊阜考據取 214。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "025",
+      "quote": "十七年九月，與叙起兵於鹵城",
+      "layer": "正文"
+     },
+     {
+      "book": "sgz",
+      "vol": "025",
+      "quote": "超怒，殺之。阜與超戰，身被五創",
+      "layer": "正文"
+     }
+    ],
+    "cause_zh": "罵馬超，被馬超所殺"
+   },
+   "native_place": {
+    "text": "天水郡（依其子姜敘籍貫）",
+    "city_id": "tianshui",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "025",
+      "quote": "姜叙母者，天水姜伯弈之母也",
+      "layer": "裴注"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "曹操（涼州舊吏一方）",
+     "from": null,
+     "to": 214
+    }
+   ],
+   "events": [
+    {
+     "year": 214,
+     "what_zh": "姜敘的表親楊阜哭訴韋康遇害，她慨然要姜敘聽從楊阜之計。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "叙母慨然，勑叙從阜計",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 214,
+     "what_zh": "勉勵兒子速起兵、不要顧念自己，說為忠義而死是大事。（出自裴注引《列女傳》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "汝無顧我，事淹變生。人誰不死",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": 214,
+     "what_zh": "馬超襲破歷城捉住她，她當面痛罵馬超，被殺。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "叙母罵之曰：「汝背父之逆子，殺君之桀賊",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "personality": [
+    {
+     "trait_zh": "深明大義、把忠義看得比性命重（裴注）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "死國，忠義之大者。但當速發",
+       "layer": "裴注"
+      }
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "正史沒有面貌記載；演義稱年八十二。",
+    "inferred_zh": "西州邊郡老婦，白髮、拄杖；漢末粗厚的深衣與頭巾，腰背挺直、怒目直視。",
+    "weapon_zh": "拄杖",
+    "age_stages": [
+     "elder"
+    ],
+    "avoid_zh": "不要柔弱哭泣；不要披甲上陣。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有任何帶兵紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有個人武勇紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 62,
+     "high": 70,
+     "evidence": "正史",
+     "reason_zh": "判斷局勢後支持起兵，並指出事久生變（裴注）。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "汝無顧我，事淹變生。人誰不死",
+       "layer": "裴注"
+      }
+     ]
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有參與政事的紀錄。",
+     "cites": []
+    },
+    "cha": {
+     "low": 72,
+     "high": 80,
+     "evidence": "正史",
+     "reason_zh": "一番話使兒子下定決心起兵，曹操下手令褒揚她明智。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "姜叙之母，勸叙早發，明智乃爾",
+       "layer": "正文"
+      }
+     ]
+    }
+   },
+   "skills": [
+    {
+     "skill_id": "encourage",
+     "reason_zh": "勉勵兒子起兵討馬超，以自身性命堅定其志。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "025",
+       "quote": "叙母慨然，勑叙從阜計",
+       "layer": "正文"
+      }
+     ]
+    }
+   ],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "沒有軍事紀錄，給守勢陣型作預設（推想）。"
+    }
+   ],
+   "romance_differences": [
+    "演義第六十四回說她是楊阜之姑、時年八十二；正史沒有寫她的年紀。"
+   ],
+   "uncertain": [
+    "親屬關係兩說：《楊阜傳》稱姜敘是楊阜「外兄」（她是楊阜的姑母），裴注引《列女傳》稱楊阜是姜敘「姑子」（她是楊阜的舅母），裴松之已指出兩者不同。",
+    "起兵年份有 212（傳文十七年）、213、214 諸說，取 214 與本庫一致。"
+   ]
+  },
+  {
+   "rid": "r0619",
+   "id": "wu_xian",
+   "name_zh": "吳莧",
+   "courtesy_zh": null,
+   "gender": "F",
+   "name_source": "「吳莧」僅見於網路與通俗讀物轉述，查不到可核對的原書（待查）；史書只稱穆皇后、吳壹之妹。",
+   "historicity": "正史",
+   "other_names": [
+    "穆皇后",
+    "吳皇后"
+   ],
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有記載。",
+    "cites": []
+   },
+   "death": {
+    "year": 245,
+    "basis": "記載",
+    "how": "本傳：延熙八年薨，合葬惠陵。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "034",
+      "quote": "延熙八年，后薨，合葬惠陵。",
+      "layer": "正文"
+     }
+    ],
+    "cause_zh": "正史沒有寫死因"
+   },
+   "native_place": {
+    "text": "陳留郡",
+    "city_id": "chenliu",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "034",
+      "quote": "先主穆皇后，陳留人也",
+      "layer": "正文"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "劉焉、劉璋（劉瑁妻）",
+     "from": null,
+     "to": 214
+    },
+    {
+     "lord": "劉備",
+     "from": 214,
+     "to": 223
+    },
+    {
+     "lord": "劉禪（皇太后）",
+     "from": 223,
+     "to": 245
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "幼年喪父，隨兄依附劉焉入蜀；劉焉聽相者說她當大貴，替兒子劉瑁娶她，劉瑁死後寡居。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "034",
+       "quote": "焉時將子瑁自隨，遂為瑁納后",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 214,
+     "what_zh": "劉備定益州後，經群臣勸說與法正進言，納她為夫人。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "034",
+       "quote": "晉文之於子圉乎？」於是納后為夫人",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 219,
+     "what_zh": "立為漢中王后。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "034",
+       "quote": "建安二十四年，立為漢中王后",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 221,
+     "what_zh": "章武元年立為皇后。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "034",
+       "quote": "今以后為皇后，遣使持節丞相亮授璽綬",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 223,
+     "what_zh": "後主即位，尊為皇太后，稱長樂宮。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "034",
+       "quote": "後主即位，尊后為皇太后，稱長樂宮",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "personality": [],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "沒有面貌、衣飾記載。",
+    "inferred_zh": "蜀漢皇后，入侍劉備時推想二三十歲、曾寡居；蜀錦深衣、假髻步搖，儀態沉穩。",
+    "weapon_zh": "無",
+    "age_stages": [
+     "youth",
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要少女新嫁的樣貌；不要武裝（那是孫夫人的形象）。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有任何帶兵紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有個人武勇紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 55,
+     "high": 63,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有可評判智略的事蹟。",
+     "cites": []
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有參與政事的紀錄。",
+     "cites": []
+    },
+    "cha": {
+     "low": 50,
+     "high": 58,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有可評判待人感召的事蹟。",
+     "cites": []
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "沒有軍事紀錄，給守勢陣型作預設（推想）。"
+    }
+   ],
+   "romance_differences": [
+    "演義第七十七回寫她生劉永、劉理；正史只說劉永、劉理是後主庶弟，沒有說是穆皇后所生。"
+   ],
+   "uncertain": [
+    "生年不詳。",
+    "彈詞《三國志玉璽傳》把吳皇后寫成邢姣花，姓氏與正史不合，不採用。",
+    "本名「吳莧」來源不明。"
+   ]
+  },
+  {
+   "rid": "r0620",
+   "id": "gan_mei",
+   "name_zh": "甘梅",
+   "courtesy_zh": null,
+   "gender": "F",
+   "name_source": "正德《夔州府志》引元·陳嗣源《昭烈皇后墓碑》：「甘梅乃蜀先主之夫人也」（元至正十一年，1351）。清代方志按語已有人認為此名出於衍義小說。",
+   "historicity": "正史",
+   "other_names": [
+    "甘夫人",
+    "甘皇后",
+    "昭烈皇后"
+   ],
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有記載。",
+    "cites": []
+   },
+   "death": {
+    "year": 209,
+    "basis": "推算",
+    "how": "本傳只說後卒、葬南郡；劉備任荊州牧後娶孫夫人，推定她卒於當陽之戰後、209 年前後。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "034",
+      "quote": "後卒，葬於南郡。章武二年",
+      "layer": "正文"
+     },
+     {
+      "book": "yy",
+      "vol": "054",
+      "quote": "劉玄德沒了甘夫人，即日安排殯葬",
+      "layer": "演義"
+     }
+    ],
+    "year_min": 208,
+    "year_max": 210,
+    "cause_zh": "正史沒有寫死因"
+   },
+   "native_place": {
+    "text": "沛國",
+    "city_id": "qiao",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "034",
+      "quote": "先主甘皇后，沛人也",
+      "layer": "正文"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "劉備",
+     "from": null,
+     "to": 209
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "劉備任豫州刺史、住小沛時納為妾；劉備幾次喪失正室，她常代管內室事務。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "034",
+       "quote": "先主數喪嫡室，常攝內事",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 207,
+     "what_zh": "在荊州生劉禪。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "034",
+       "quote": "隨先主於荊州，產後主",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 208,
+     "what_zh": "當陽長阪被曹軍追上，劉備棄下母子，靠趙雲保護脫險。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "034",
+       "quote": "棄后及後主，賴趙雲保護，得免於難",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "036",
+       "quote": "保護甘夫人，即後主母也，皆得免難",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "傳說：劉備把一尊玉人放在她身旁賞玩，她以吳、魏未滅為由勸阻，劉備撤去玉人。（傳說，王嘉《拾遺記》）",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "王嘉《拾遺記》卷八",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/拾遺記/卷八",
+       "quote": "今吳、魏未滅，安以妖玩經怀",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": 222,
+     "what_zh": "章武二年追諡皇思夫人並遷葬蜀地，劉備去世後與他合葬，追諡昭烈皇后。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "034",
+       "quote": "章武二年，追諡皇思夫人，遷葬於蜀",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "personality": [
+    {
+     "trait_zh": "行止仁厚、謹慎（諸葛亮奏請追諡時的評語）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "034",
+       "quote": "皇思夫人履行脩仁，淑慎其身",
+       "layer": "正文"
+      }
+     ]
+    },
+    {
+     "trait_zh": "明事理、能規勸（傳說）",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "王嘉《拾遺記》卷八",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/拾遺記/卷八",
+       "quote": "君子議以甘后為神智婦人焉",
+       "layer": "民間傳說"
+      }
+     ]
+    }
+   ],
+   "appearance": [
+    {
+     "what_zh": "傳說：膚色潔白，可與玉人相比。（王嘉《拾遺記》）",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "王嘉《拾遺記》卷八",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/拾遺記/卷八",
+       "quote": "后與玉人潔白齊潤",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    }
+   ],
+   "art_brief": {
+    "recorded_zh": "《拾遺記》傳說她膚色潔白如玉；正史沒有外貌記載。",
+    "inferred_zh": "沛地出身的側室，推想二十多到三十歲；漢末素色深衣、簡潔髮髻，常抱襁褓嬰兒，神情溫和而持重。",
+    "weapon_zh": "無",
+    "age_stages": [
+     "youth",
+     "prime"
+    ],
+    "avoid_zh": "不要媚態或玉人賞玩式的構圖；不要武裝。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有任何帶兵紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有個人武勇紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 70,
+     "high": 78,
+     "evidence": "民間傳說",
+     "reason_zh": "《拾遺記》稱她是「神智婦人」。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "王嘉《拾遺記》卷八",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/拾遺記/卷八",
+       "quote": "君子議以甘后為神智婦人焉",
+       "layer": "民間傳說"
+      }
+     ]
+    },
+    "pol": {
+     "low": 50,
+     "high": 58,
+     "evidence": "正史",
+     "reason_zh": "長期代管劉備內室事務；只限家事，沒有參與政事的紀錄。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "034",
+       "quote": "先主數喪嫡室，常攝內事",
+       "layer": "正文"
+      }
+     ]
+    },
+    "cha": {
+     "low": 64,
+     "high": 72,
+     "evidence": "演義",
+     "reason_zh": "寄居曹營與千里尋夫途中，遇事出面安定人心、與關羽商量（依演義）。",
+     "cites": [
+      {
+       "book": "yy",
+       "vol": "028",
+       "quote": "甘夫人曰：「二叔因不知你等下落",
+       "layer": "演義"
+      }
+     ]
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "沒有軍事紀錄，給守勢陣型作預設（推想）。"
+    }
+   ],
+   "romance_differences": [
+    "演義寫甘夫人隨關羽過五關尋劉備；《三國志平話》把長阪坡託付阿斗後死去的人寫成甘夫人，演義改為糜夫人。",
+    "演義第三十四回寫她夜夢仰吞北斗而生阿斗。"
+   ],
+   "uncertain": [
+    "卒年只能推定。",
+    "元至正十一年墓碑說她在長阪之難中身亡、由趙雲推牆掩埋，情節與《三國志平話》相近，與本傳「賴趙雲保護，得免於難」矛盾，取本傳。",
+    "夔州與南郡兩地葬處記載不一；夔州甘夫人墓是地方說法。",
+    "甘梅之名最早只能追到元代碑文，彈詞另有「甘英」一說。"
+   ]
+  },
+  {
+   "rid": "r0621",
+   "id": "huang_yueying",
+   "name_zh": "黃月英",
+   "courtesy_zh": null,
+   "gender": "F",
+   "name_source": "後世戲曲，目前最早查到 1960 年京劇《初出茅廬》（另有百科稱出自袁闊成評書，未核對）；清代以前沒有查到。史書沒有留下名字。",
+   "historicity": "正史",
+   "other_names": [
+    "黃氏",
+    "黃夫人"
+   ],
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有記載。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "卒年不詳。",
+    "cites": [],
+    "cause_zh": "正史沒有記載；演義說諸葛亮死後不久去世。"
+   },
+   "native_place": {
+    "text": "沔南（襄陽一帶，依父親黃承彥）",
+    "city_id": "xiangyang",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "035",
+      "quote": "黃承彥者，高爽開列，為沔南名士",
+      "layer": "裴注"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "劉備、劉禪（諸葛亮妻）",
+     "from": null,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "父親黃承彥向諸葛亮提親，自稱有醜女而才能相配，諸葛亮答應，即載送過門，鄉里以此作諺語取笑。（出自裴注引《襄陽記》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "035",
+       "quote": "孔明許，即載送之。時人以為笑樂",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "演義：諸葛亮的學問多得她贊助。（依演義）",
+     "cites": [
+      {
+       "book": "yy",
+       "vol": "117",
+       "quote": "武侯之學，夫人多所贊助焉",
+       "layer": "演義"
+      }
+     ],
+     "sources": [
+      "演義"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "傳說：客人來訪，她很快備好麵食；諸葛亮偷看，原來是木人在磨麥，於是向她學藝，後來改成木牛流馬。（傳說，《桂海虞衡志》所記）",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "范成大《桂海虞衡志》所記沔南傳說（清張澍《諸葛亮集》引）",
+       "era": "南宋",
+       "url": "https://zh.wikisource.org/wiki/諸葛亮集_(張澍)/制作篇",
+       "quote": "屬妻黃氏具麵，頃之麵至。侯怪其速，後潛窺之，見數木人斫麥",
+       "layer": "民間傳說"
+      },
+      {
+       "book": "folk",
+       "work": "范成大《桂海虞衡志》所記沔南傳說（清張澍《諸葛亮集》引）",
+       "era": "南宋",
+       "url": "https://zh.wikisource.org/wiki/諸葛亮集_(張澍)/制作篇",
+       "quote": "遂拜其妻，求傳是術，後變其制爲木牛流馬",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "演義：臨終只以忠孝勉勵兒子諸葛瞻。（依演義）",
+     "cites": [
+      {
+       "book": "yy",
+       "vol": "117",
+       "quote": "臨終遺教，惟以忠孝勉其子瞻",
+       "layer": "演義"
+      }
+     ],
+     "sources": [
+      "演義"
+     ]
+    }
+   ],
+   "personality": [
+    {
+     "trait_zh": "重忠孝（演義）",
+     "cites": [
+      {
+       "book": "yy",
+       "vol": "117",
+       "quote": "臨終遺教，惟以忠孝勉其子瞻",
+       "layer": "演義"
+      }
+     ]
+    }
+   ],
+   "appearance": [
+    {
+     "what_zh": "裴注引《襄陽記》：黃承彥自稱女兒黃頭髮、膚色黑。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "035",
+       "quote": "身有醜女，黃頭黑色，而才堪相配",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "what_zh": "演義：相貌很醜。",
+     "cites": [
+      {
+       "book": "yy",
+       "vol": "117",
+       "quote": "母貌甚陋，而有奇才",
+       "layer": "演義"
+      }
+     ],
+     "sources": [
+      "演義"
+     ]
+    }
+   ],
+   "art_brief": {
+    "recorded_zh": "黃髮（偏黃褐）、膚色深；父親與演義都說貌醜。",
+    "inferred_zh": "荊州名士之女，成婚時青年；髮色偏黃、深膚色，樸素的荊襄深衣、束袖，手持墨斗、規尺或木製機件，眼神聰慧。",
+    "weapon_zh": "無（工匠器具）",
+    "age_stages": [
+     "youth",
+     "prime"
+    ],
+    "avoid_zh": "不要改畫成白皙美人；不要醜化成怪相；不要蒸汽龐克機械。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有任何帶兵紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有個人武勇紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 86,
+     "high": 92,
+     "evidence": "演義",
+     "reason_zh": "演義稱她通天文地理、韜略遁甲無所不曉。",
+     "cites": [
+      {
+       "book": "yy",
+       "vol": "117",
+       "quote": "上通天文，下察地理；凡韜略遁甲諸書",
+       "layer": "演義"
+      }
+     ]
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：演義只說諸葛亮的學問多得她贊助，沒有參與政事的情節。",
+     "cites": []
+    },
+    "cha": {
+     "low": 50,
+     "high": 58,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有可評判待人感召的事蹟。",
+     "cites": []
+    }
+   },
+   "skills": [
+    {
+     "skill_id": "forced_march",
+     "reason_zh": "傳說木牛流馬的技法由她傳出，有助糧運與行軍（依傳說推想）。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "范成大《桂海虞衡志》所記沔南傳說（清張澍《諸葛亮集》引）",
+       "era": "南宋",
+       "url": "https://zh.wikisource.org/wiki/諸葛亮集_(張澍)/制作篇",
+       "quote": "遂拜其妻，求傳是術，後變其制爲木牛流馬",
+       "layer": "民間傳說"
+      }
+     ]
+    }
+   ],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "不臨陣，給守勢預設（推想）。"
+    },
+    {
+     "formation_id": "gou_xing",
+     "reason_zh": "與山地糧運的木牛流馬傳說相配（推想）。"
+    }
+   ],
+   "romance_differences": [
+    "演義寫她「上通天文，下察地理」、教子忠孝；正史裴注只記提親一事。",
+    "民國小說《反三國志》另寫她自毀容貌避禍、隨軍出征，屬近代創作，不採用。"
+   ],
+   "uncertain": [
+    "正史正文沒有她的記載；《襄陽記》出自裴注。",
+    "「黃頭黑色」出自其父自謙之語。",
+    "「才堪相配」是父親的話，不單獨作能力依據。",
+    "《桂海虞衡志》一條經張澍轉引，沒有核對范成大原書。",
+    "《襄陽耆舊記》說黃承彥娶蔡諷長女，照此說蔡瑁、劉表後妻蔡夫人是她的舅父與姨母；但沒有寫明她是蔡氏所生。"
+   ]
+  },
+  {
+   "rid": "r0627",
+   "id": "xu_mu",
+   "name_zh": "徐母",
+   "courtesy_zh": null,
+   "gender": "F",
+   "name_source": "查無本名；史書只稱「庶母」，演義稱「徐母」。",
+   "historicity": "正史有人、事蹟多出演義",
+   "other_names": [
+    "徐庶母"
+   ],
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有記載。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "卒年不詳。",
+    "cites": [],
+    "cause_zh": "正史沒有記載；演義寫她見徐庶棄劉備歸曹，自縊而死。"
+   },
+   "native_place": {
+    "text": "潁川郡（依其子徐庶籍貫）",
+    "city_id": "xuchang",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "035",
+      "quote": "潁川徐庶元直與亮友善",
+      "layer": "正文"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "曹操（被俘）",
+     "from": 208,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": 208,
+     "what_zh": "曹操南征追破劉備，俘獲徐庶的母親，徐庶因此辭別劉備歸曹。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "035",
+       "quote": "為曹公所追破，獲庶母。庶辭先主",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 207,
+     "what_zh": "演義：被曹操接到許昌，要她寫信召子，她斥曹操為漢賊，舉硯打他。（依演義）",
+     "cites": [
+      {
+       "book": "yy",
+       "vol": "036",
+       "quote": "言訖，取石硯便打曹操",
+       "layer": "演義"
+      }
+     ],
+     "sources": [
+      "演義"
+     ]
+    },
+    {
+     "year": 207,
+     "what_zh": "演義：徐庶受偽信趕來，她痛罵兒子棄明投暗，隨後自縊。（依演義）",
+     "cites": [
+      {
+       "book": "yy",
+       "vol": "037",
+       "quote": "家人出報曰：「老夫人縊於梁間",
+       "layer": "演義"
+      }
+     ],
+     "sources": [
+      "演義"
+     ]
+    }
+   ],
+   "personality": [
+    {
+     "trait_zh": "剛烈、重大義（演義）",
+     "cites": [
+      {
+       "book": "yy",
+       "vol": "036",
+       "quote": "汝雖託名漢相，實為漢賊",
+       "layer": "演義"
+      }
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "沒有面貌、衣飾記載。",
+    "inferred_zh": "潁川寒門老母，兒子已成年多年，推想五六十歲以上；灰白髮、粗布深衣，手持石硯、挺身斥責。",
+    "weapon_zh": "石硯",
+    "age_stages": [
+     "elder"
+    ],
+    "avoid_zh": "不要富貴裝扮；不要自縊場面。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有任何帶兵紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有個人武勇紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 66,
+     "high": 74,
+     "evidence": "演義",
+     "reason_zh": "能分辨曹操與劉備的是非；但不察程昱假意結交，回信讓對方得以摹仿筆跡（依演義）。",
+     "cites": [
+      {
+       "book": "yy",
+       "vol": "036",
+       "quote": "吾久聞玄德乃中山靖王之後",
+       "layer": "演義"
+      },
+      {
+       "book": "yy",
+       "vol": "036",
+       "quote": "徐母因亦作手啟答之",
+       "layer": "演義"
+      }
+     ]
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有參與政事的紀錄。",
+     "cites": []
+    },
+    "cha": {
+     "low": 76,
+     "high": 84,
+     "evidence": "演義",
+     "reason_zh": "大義凜然，後世作詩讚頌（依演義）。",
+     "cites": [
+      {
+       "book": "yy",
+       "vol": "037",
+       "quote": "賢哉徐母！流芳千古",
+       "layer": "演義"
+      }
+     ]
+    }
+   },
+   "skills": [
+    {
+     "skill_id": "composed",
+     "reason_zh": "在曹操面前毫不畏懼，舉硯擊操（依演義）。",
+     "cites": [
+      {
+       "book": "yy",
+       "vol": "036",
+       "quote": "言訖，取石硯便打曹操",
+       "layer": "演義"
+      }
+     ]
+    }
+   ],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "沒有軍事紀錄，給守勢陣型作預設（推想）。"
+    }
+   ],
+   "romance_differences": [
+    "正史只說徐庶母親被俘、徐庶因此歸曹，時間在 208 年長阪；演義改為 207 年偽信騙走徐庶，母親自縊。"
+   ],
+   "uncertain": [
+    "生卒年不詳。",
+    "演義的罵曹、自縊在正史找不到依據。"
+   ]
+  },
+  {
+   "rid": "r0633",
+   "id": "mi_lvyun",
+   "name_zh": "糜綠筠",
+   "courtesy_zh": null,
+   "gender": "F",
+   "name_source": "彈詞《三國志玉璽傳》（作者佚名，約明末清初；鄭州圖書館藏清乾隆元年至二十年抄本），寫作「糜綠筠」；依轉述，未看到彈詞原文。",
+   "historicity": "正史有人、事蹟多出演義",
+   "other_names": [
+    "糜夫人",
+    "麋夫人"
+   ],
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有記載。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "卒年不詳。",
+    "cites": [],
+    "cause_zh": "正史沒有記載；演義寫當陽投井而死（208）。"
+   },
+   "native_place": {
+    "text": "東海郡朐縣（依兄麋竺籍貫）",
+    "city_id": "xiapi",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "038",
+      "quote": "麋竺字子仲，東海朐人也",
+      "layer": "正文"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "劉備",
+     "from": 196,
+     "to": 208
+    }
+   ],
+   "events": [
+    {
+     "year": 196,
+     "what_zh": "呂布襲下邳、擄走劉備妻子後，麋竺把妹妹送給劉備作夫人，並以奴客、金銀助軍。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "038",
+       "quote": "竺于是進妹于先主為夫人",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 200,
+     "what_zh": "演義：下邳失守後與甘夫人一同由關羽護衛，寄居許都。（依演義）",
+     "cites": [
+      {
+       "book": "yy",
+       "vol": "025",
+       "quote": "甘、糜二夫人聽得關公到來，急出迎之",
+       "layer": "演義"
+      }
+     ],
+     "sources": [
+      "演義"
+     ]
+    },
+    {
+     "year": 208,
+     "what_zh": "演義：當陽亂軍中腿受傷，抱阿斗坐在枯井旁，把孩子交給趙雲後投井。（依演義）",
+     "cites": [
+      {
+       "book": "yy",
+       "vol": "041",
+       "quote": "糜夫人乃棄阿斗於地，翻身投入枯井中而死",
+       "layer": "演義"
+      }
+     ],
+     "sources": [
+      "演義"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "傳說：當陽長坂坡南麓有娘娘井，又稱糜夫人井。（地方傳說）",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "當陽地方傳說（娘娘井）",
+       "era": "地方傳說，流傳年代不詳；今見四川方志網文",
+       "url": "https://m.thepaper.cn/newsDetail_forward_10229859",
+       "quote": "长坂坡的南麓，还有遗迹娘娘井，又称糜夫人井",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    }
+   ],
+   "personality": [
+    {
+     "trait_zh": "捨己保全劉氏血脈（演義）",
+     "cites": [
+      {
+       "book": "yy",
+       "vol": "041",
+       "quote": "妾已重傷，死何足惜",
+       "layer": "演義"
+      }
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "沒有面貌、衣飾記載。",
+    "inferred_zh": "東海富商之女，推想二三十歲；出嫁時衣料講究，亂軍中髮亂衣污、懷抱襁褓、倚井而坐，神情決絕。",
+    "weapon_zh": "無",
+    "age_stages": [
+     "youth",
+     "prime"
+    ],
+    "avoid_zh": "不要直接畫投井死狀；不要武裝；不要媚態。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有任何帶兵紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有個人武勇紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 55,
+     "high": 63,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有可評判智略的事蹟。",
+     "cites": []
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有參與政事的紀錄。",
+     "cites": []
+    },
+    "cha": {
+     "low": 66,
+     "high": 74,
+     "evidence": "演義",
+     "reason_zh": "捨身保幼主，後人詩讚（依演義）。",
+     "cites": [
+      {
+       "book": "yy",
+       "vol": "041",
+       "quote": "拚將一死存劉嗣，勇決還虧女丈夫",
+       "layer": "演義"
+      }
+     ]
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "沒有軍事紀錄，給守勢陣型作預設（推想）。"
+    }
+   ],
+   "romance_differences": [
+    "投井是演義情節；《三國志平話》寫在長阪託付阿斗後死去的是甘夫人。"
+   ],
+   "uncertain": [
+    "正史只記兄長進妹為夫人，之後下落不詳。",
+    "演義第八十五回寫她被追諡為皇后，正史沒有此事。",
+    "娘娘井傳說顯然受演義影響，且只查到現代網文轉述。"
+   ]
+  },
+  {
+   "rid": "r0679",
+   "id": "da_qiao",
+   "name_zh": "大喬",
+   "courtesy_zh": null,
+   "gender": "F",
+   "name_source": "通行名「大喬」（《三國演義》；正史作「大橋」）。本名「喬靚」最早查到京劇《鳳凰二喬》（1960年，阿甲、翁偶虹改編），記在 given_name。",
+   "historicity": "正史",
+   "given_name": "喬靚",
+   "other_names": [
+    "大橋",
+    "喬靚"
+   ],
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有記載。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "卒年不詳。",
+    "cites": [],
+    "cause_zh": "正史沒有記載。"
+   },
+   "native_place": {
+    "text": "廬江郡皖縣（依孫策、周瑜攻皖得橋公二女推定）",
+    "city_id": "lujiang",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "054",
+      "quote": "從攻皖，拔之。時得橋公兩女，皆國色也",
+      "layer": "正文"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "孫策",
+     "from": 199,
+     "to": 200
+    },
+    {
+     "lord": "東吳（孫策遺屬）",
+     "from": 200,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": 199,
+     "what_zh": "孫策、周瑜攻下皖城，得到橋公兩個女兒，孫策自納大橋。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "054",
+       "quote": "策自納大橋，瑜納小橋",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 199,
+     "what_zh": "孫策曾對周瑜打趣說橋公二女雖流離，得兩人作婿也足可歡喜。（出自裴注引《江表傳》）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "054",
+       "quote": "橋公二女雖流離，得吾二人作婿",
+       "layer": "裴注"
+      }
+     ],
+     "sources": [
+      "裴注"
+     ]
+    },
+    {
+     "year": null,
+     "what_zh": "傳說：潛山喬公故宅寺前有井，相傳是二喬梳妝之處，井水呈胭脂色。（傳說）",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "王士禛《皇華紀聞》卷一「胭脂井」（潛山傳說）",
+       "era": "清康熙",
+       "url": "https://zh.wikisource.org/wiki/皇華紀聞/卷1",
+       "quote": "寺前有井，相傳二喬梳妝之所，至今水胭脂色，土人號為胭脂井",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    }
+   ],
+   "personality": [],
+   "appearance": [
+    {
+     "what_zh": "正史稱橋公兩女「皆國色」。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "054",
+       "quote": "時得橋公兩女，皆國色也",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "art_brief": {
+    "recorded_zh": "只有「國色」二字。",
+    "inferred_zh": "皖城士家長女，出嫁時青年，不久喪夫；江淮淡雅深衣、垂髻，寡居後素服，神情端靜，與妹妹的明快區分。",
+    "weapon_zh": "無",
+    "age_stages": [
+     "youth",
+     "prime"
+    ],
+    "avoid_zh": "不要露膚或性感造型；不要武裝；不要與小喬同一張臉。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有任何帶兵紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有個人武勇紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 55,
+     "high": 63,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有可評判智略的事蹟。",
+     "cites": []
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有參與政事的紀錄。",
+     "cites": []
+    },
+    "cha": {
+     "low": 50,
+     "high": 58,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有可評判待人感召的事蹟。",
+     "cites": []
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "沒有軍事紀錄，給守勢陣型作預設（推想）。"
+    }
+   ],
+   "romance_differences": [
+    "演義寫諸葛亮藉《銅雀臺賦》說曹操想得二喬激怒周瑜；曹操在赤壁船上也提起此事。"
+   ],
+   "uncertain": [
+    "生卒年、本名不詳。",
+    "橋公是否太尉橋玄：清代傳說如此，年代不合，不採用。",
+    "孫策死後的生活沒有記載。"
+   ]
+  },
+  {
+   "rid": "r0698",
+   "id": "xu_kun_mu",
+   "name_zh": "徐琨母",
+   "courtesy_zh": null,
+   "gender": "F",
+   "name_source": "查無本名；孫堅之妹、徐真之妻，史書只稱「琨母」。",
+   "historicity": "正史",
+   "other_names": [
+    "琨母",
+    "孫氏"
+   ],
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有記載。",
+    "cites": []
+   },
+   "death": {
+    "year": null,
+    "basis": "不詳",
+    "how": "卒年不詳。",
+    "cites": [],
+    "cause_zh": "正史沒有記載。"
+   },
+   "native_place": {
+    "text": "吳郡富春（依兄孫堅籍貫）",
+    "city_id": "wu",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "046",
+      "quote": "堅世仕呉，家於富春",
+      "layer": "裴注"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "孫策",
+     "from": 195,
+     "to": null
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "孫堅把妹妹嫁給同郡徐真，生子徐琨。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "050",
+       "quote": "祖父真，與權父堅相親，堅以妹妻真，生琨",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 195,
+     "what_zh": "孫策渡江攻張英時船少，她在軍中提醒停軍求船恐敵水軍先到，建議砍蘆葦紮筏助渡，孫策照辦，擊破張英。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "050",
+       "quote": "宜伐蘆葦以為泭，佐船渡軍",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "050",
+       "quote": "琨具啟策，策即行之",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "personality": [
+    {
+     "trait_zh": "臨事果決、有急智",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "050",
+       "quote": "恐州家多發水軍來逆人，則不利矣",
+       "layer": "正文"
+      }
+     ]
+    }
+   ],
+   "appearance": [],
+   "art_brief": {
+    "recorded_zh": "沒有面貌、衣飾記載。",
+    "inferred_zh": "孫氏宗女、隨軍的中年母親，推想四十歲上下；江東深衣外加行旅斗篷，束髮，手指江岸蘆葦，神情俐落。",
+    "weapon_zh": "無（可持蘆葦）",
+    "age_stages": [
+     "prime",
+     "elder"
+    ],
+    "avoid_zh": "不要披甲持兵；不要年輕少女。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有任何帶兵紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有個人武勇紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 72,
+     "high": 80,
+     "evidence": "正史",
+     "reason_zh": "看出停軍待船的風險並提出可行辦法，立即見效。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "050",
+       "quote": "恐州家多發水軍來逆人，則不利矣",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "050",
+       "quote": "眾悉俱濟，遂破英，擊走笮",
+       "layer": "正文"
+      }
+     ]
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有參與政事的紀錄。",
+     "cites": []
+    },
+    "cha": {
+     "low": 50,
+     "high": 58,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有可評判待人感召的事蹟。",
+     "cites": []
+    }
+   },
+   "skills": [
+    {
+     "skill_id": "forced_march",
+     "reason_zh": "獻紮筏之策使全軍及時渡江。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "050",
+       "quote": "宜伐蘆葦以為泭，佐船渡軍",
+       "layer": "正文"
+      }
+     ]
+    }
+   ],
+   "formations": [
+    {
+     "formation_id": "shui_zhen",
+     "reason_zh": "獻策事在渡江作戰（推想）。"
+    },
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "沒有軍事紀錄，給守勢陣型作預設（推想）。"
+    }
+   ],
+   "romance_differences": [
+    "演義沒有寫她獻策一事。"
+   ],
+   "uncertain": [
+    "生卒年不詳。",
+    "橫江、當利之戰年份依本庫徐琨考據取 195。"
+   ]
+  },
+  {
+   "rid": "r0699",
+   "id": "bu_lianshi",
+   "name_zh": "步練師",
+   "courtesy_zh": null,
+   "gender": "F",
+   "name_source": "唐·許嵩《建康實錄》卷二：「后諱練師，臨淮淮陰人也」。",
+   "historicity": "正史",
+   "other_names": [
+    "步夫人",
+    "步皇后"
+   ],
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有記載。",
+    "cites": []
+   },
+   "death": {
+    "year": 238,
+    "basis": "記載",
+    "how": "《吳主傳》赤烏元年記步夫人卒、追贈皇后。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "047",
+      "quote": "步夫人卒，追贈皇后",
+      "layer": "正文"
+     }
+    ],
+    "cause_zh": "正史沒有寫死因"
+   },
+   "native_place": {
+    "text": "臨淮郡淮陰",
+    "city_id": "xiapi",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "050",
+      "quote": "吳主權步夫人，臨淮淮陰人也",
+      "layer": "正文"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "孫權",
+     "from": null,
+     "to": 238
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "漢末隨母遷廬江，孫策破廬江後渡江；以美麗得孫權寵愛，生魯班、魯育二女。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "050",
+       "quote": "以美麗得幸於權，寵冠後庭",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 229,
+     "what_zh": "孫權稱帝前後想立她為后，群臣主張立徐夫人，拖延十餘年，但宮中都稱她皇后。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "050",
+       "quote": "權依違者十餘年，然宮內皆稱皇后",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 238,
+     "what_zh": "去世後追贈皇后印綬，葬蔣陵。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "050",
+       "quote": "及薨，臣下緣權指，請追正名號",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "personality": [
+    {
+     "trait_zh": "不妒忌，常推薦引進他人",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "050",
+       "quote": "夫人性不妒忌，多所推近，故久見愛待",
+       "layer": "正文"
+      }
+     ]
+    }
+   ],
+   "appearance": [
+    {
+     "what_zh": "以美麗得寵。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "050",
+       "quote": "以美麗得幸於權，寵冠後庭",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "art_brief": {
+    "recorded_zh": "只說美麗。",
+    "inferred_zh": "江淮出身，入宮時青年、卒時中年；東吳宮廷深衣、步搖，笑容寬和、舉止親切。",
+    "weapon_zh": "無",
+    "age_stages": [
+     "youth",
+     "prime"
+    ],
+    "avoid_zh": "不要妖冶；不要善妒冷豔的表情；不要武裝。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有任何帶兵紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有個人武勇紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 55,
+     "high": 63,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有可評判智略的事蹟。",
+     "cites": []
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有參與政事的紀錄。",
+     "cites": []
+    },
+    "cha": {
+     "low": 80,
+     "high": 88,
+     "evidence": "正史",
+     "reason_zh": "不妒忌、推引旁人，長久受愛重，宮中與親戚都以皇后相稱。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "050",
+       "quote": "夫人性不妒忌，多所推近，故久見愛待",
+       "layer": "正文"
+      }
+     ]
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "沒有軍事紀錄，給守勢陣型作預設（推想）。"
+    }
+   ],
+   "romance_differences": [
+    "演義沒有寫步夫人的事蹟。"
+   ],
+   "uncertain": [
+    "生年不詳。",
+    "本名出自唐代《建康實錄》，陳壽沒有記載。"
+   ]
+  },
+  {
+   "rid": "r0700",
+   "id": "pan_shu",
+   "name_zh": "潘淑",
+   "courtesy_zh": null,
+   "gender": "F",
+   "name_source": "唐·許嵩《建康實錄》卷二：通行本作「后諱淑」（本次所見維基文庫本作「后謹淑」，「謹」疑為「諱」之誤）。",
+   "historicity": "正史",
+   "other_names": [
+    "潘夫人",
+    "潘皇后"
+   ],
+   "birth": {
+    "year": null,
+    "basis": "不詳",
+    "how": "史料沒有記載。",
+    "cites": []
+   },
+   "death": {
+    "year": 252,
+    "basis": "記載",
+    "how": "《吳主傳》神鳳元年記皇后潘氏薨；本傳寫被宮人縊殺。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "047",
+      "quote": "皇后潘氏薨。諸將吏數詣王表請福",
+      "layer": "正文"
+     }
+    ],
+    "cause_zh": "病中被宮人合謀縊殺"
+   },
+   "native_place": {
+    "text": "會稽郡句章",
+    "city_id": "kuaiji",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "050",
+      "quote": "吳主權潘夫人，會稽句章人也",
+      "layer": "正文"
+     }
+    ]
+   },
+   "factions": [
+    {
+     "lord": "孫權",
+     "from": null,
+     "to": 252
+    }
+   ],
+   "events": [
+    {
+     "year": null,
+     "what_zh": "父親為吏犯法被處死，她與姊姊被送入織室，孫權見後召入後宮。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "050",
+       "quote": "夫人與姊俱輸織室，權見而異之",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 243,
+     "what_zh": "生皇子孫亮。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "050",
+       "quote": "以蔽膝受之，遂生（孫）亮",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 251,
+     "what_zh": "兒子立為太子後，太元元年立為皇后。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "047",
+       "quote": "太元元年夏五月，立皇后潘氏",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    },
+    {
+     "year": 252,
+     "what_zh": "孫權病重時她向中書令孫弘問呂后專政舊事；侍疾勞累病倒，被宮人趁昏睡縊殺。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "050",
+       "quote": "夫人使問中書令孫弘呂后專制故事",
+       "layer": "正文"
+      },
+      {
+       "book": "sgz",
+       "vol": "050",
+       "quote": "諸宮人伺其昏臥，共縊殺之",
+       "layer": "正文"
+      }
+     ],
+     "sources": [
+      "正史"
+     ]
+    }
+   ],
+   "personality": [
+    {
+     "trait_zh": "陰險善妒，屢次進讒（正史）",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "050",
+       "quote": "性險妒容媚，自始至卒，譖害袁夫人等甚眾",
+       "layer": "正文"
+      }
+     ]
+    },
+    {
+     "trait_zh": "能察覺盛極將衰（傳說）",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "王嘉《拾遺記》卷八",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/拾遺記/卷八",
+       "quote": "時人謂「夫人知幾其神」",
+       "layer": "民間傳說"
+      }
+     ]
+    }
+   ],
+   "appearance": [
+    {
+     "what_zh": "傳說：容貌姿態少有人比，號為江東絕色。（王嘉《拾遺記》）",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "王嘉《拾遺記》卷八",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/拾遺記/卷八",
+       "quote": "容態少俦，為江東絕色",
+       "layer": "民間傳說"
+      }
+     ],
+     "sources": [
+      "民間傳說"
+     ]
+    }
+   ],
+   "art_brief": {
+    "recorded_zh": "《拾遺記》稱江東絕色，入織室時面有愁容。",
+    "inferred_zh": "織室出身，入宮時青年（畫成成年人）；由素布織衣到東吳皇后禮服；五官秀麗、眼神精明帶戒備。",
+    "weapon_zh": "無（可持如意或織梭）",
+    "age_stages": [
+     "youth",
+     "prime"
+    ],
+    "avoid_zh": "不要性感或病弱橫陳造型；不要畫成未成年；不要縊殺場面。"
+   },
+   "abilities": {
+    "lea": {
+     "low": 10,
+     "high": 18,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有任何帶兵紀錄。",
+     "cites": []
+    },
+    "war": {
+     "low": 15,
+     "high": 23,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：沒有個人武勇紀錄。",
+     "cites": []
+    },
+    "int": {
+     "low": 64,
+     "high": 72,
+     "evidence": "民間傳說",
+     "reason_zh": "《拾遺記》記她以泣魚典故戒孫權樂極生悲。",
+     "cites": [
+      {
+       "book": "folk",
+       "work": "王嘉《拾遺記》卷八",
+       "era": "東晉",
+       "url": "https://zh.wikisource.org/wiki/拾遺記/卷八",
+       "quote": "昔聞泣魚，今乃為喜，有喜必憂，以為深戒",
+       "layer": "民間傳說"
+      }
+     ]
+    },
+    "pol": {
+     "low": 35,
+     "high": 43,
+     "evidence": "不足",
+     "default_role": "其他",
+     "reason_zh": "史料不足：只問過呂后專政的舊事，沒有實際干政；譖害後宮屬待人問題，算在魅力。",
+     "cites": []
+    },
+    "cha": {
+     "low": 26,
+     "high": 34,
+     "evidence": "正史",
+     "reason_zh": "善妒進讒，宮人合謀殺她，屬明確惡評。",
+     "cites": [
+      {
+       "book": "sgz",
+       "vol": "050",
+       "quote": "諸宮人伺其昏臥，共縊殺之",
+       "layer": "正文"
+      }
+     ]
+    }
+   },
+   "skills": [],
+   "formations": [
+    {
+     "formation_id": "fang_yuan",
+     "reason_zh": "沒有軍事紀錄，給守勢陣型作預設（推想）。"
+    }
+   ],
+   "romance_differences": [
+    "演義第一百八回只提到潘夫人生孫亮。"
+   ],
+   "uncertain": [
+    "生年不詳；孫亮生年依其即位年齡推算為 243。",
+    "《拾遺記》稱她最後被疏遠棄逐，與本傳「立為皇后、被宮人縊殺」不同，取正史。",
+    "《建康實錄》校者指宮人「不堪勞苦」之說是誤讀本傳。"
+   ]
+  }
+ ]
+}
