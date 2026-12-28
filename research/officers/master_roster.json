@@ -278,7 +278,27 @@
      "quote": "司馬懿謀殺曹爽，又來賺夏侯霸，霸因此投降"
     }
    ],
-   "rid": "r0005"
+   "rid": "r0005",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "179–251，享年73",
+     "cite": {
+      "book": "js",
+      "vol": "001",
+      "quote": "秋八月戊寅，崩於京師，時年七十三"
+     }
+    },
+    {
+     "field": "appearance",
+     "value": "狼顧，能回頭向後而身不動",
+     "cite": {
+      "book": "js",
+      "vol": "001",
+      "quote": "乃召使前行，令反顧，面正向後而身不動"
+     }
+    }
+   ]
   },
   {
    "name_zh": "司馬師",
@@ -338,7 +358,27 @@
      "quote": "懿長子司馬師，字子元"
     }
    ],
-   "rid": "r0006"
+   "rid": "r0006",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "208–255，享年48",
+     "cite": {
+      "book": "js",
+      "vol": "002",
+      "quote": "辛亥，崩于許昌，時年四十八"
+     }
+    },
+    {
+     "field": "appearance",
+     "value": "風采雅致，沈毅",
+     "cite": {
+      "book": "js",
+      "vol": "002",
+      "quote": "雅有風彩，沈毅多大略"
+     }
+    }
+   ]
   },
   {
    "name_zh": "司馬昭",
@@ -402,7 +442,18 @@
      "quote": "次子司馬昭，字子尚：二人素有大志，通曉兵書"
     }
    ],
-   "rid": "r0007"
+   "rid": "r0007",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "211–265，享年55",
+     "cite": {
+      "book": "js",
+      "vol": "002",
+      "quote": "秋八月辛卯，帝崩于露寢，時年五十五"
+     }
+    }
+   ]
   },
   {
    "name_zh": "甄氏",
@@ -1449,7 +1500,18 @@
      "quote": "杜預乘勢掩殺，吳兵死者，不計其數"
     }
    ],
-   "rid": "r0026"
+   "rid": "r0026",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "享年63，卒於太康五年閏十二月（見卷三，約西元285年初）",
+     "cite": {
+      "book": "js",
+      "vol": "034",
+      "quote": "行次鄧縣而卒，時年六十三"
+     }
+    }
+   ]
   },
   {
    "name_zh": "張遼",
@@ -3460,7 +3522,7 @@
    "name_zh": "羊祜",
    "same_name": false,
    "aliases": [],
-   "courtesy_zh": null,
+   "courtesy_zh": "叔子",
    "gender": "M",
    "faction": "曹魏→西晉",
    "roles": [
@@ -3497,9 +3559,34 @@
      "book": "yy",
      "vol": "120",
      "quote": "羊祜入朝，奏辭歸鄉養病"
+    },
+    {
+     "book": "js",
+     "vol": "034",
+     "quote": "羊祜，字叔子，泰山南城人也"
     }
    ],
-   "rid": "r0063"
+   "rid": "r0063",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "221–278，享年58（卒於咸寧四年見卷三）",
+     "cite": {
+      "book": "js",
+      "vol": "034",
+      "quote": "乃舉杜預自代。尋卒，時年五十八"
+     }
+    },
+    {
+     "field": "appearance",
+     "value": "身長七尺三寸，鬚眉美",
+     "cite": {
+      "book": "js",
+      "vol": "034",
+      "quote": "身長七尺三寸，美鬚眉，善談論"
+     }
+    }
+   ]
   },
   {
    "name_zh": "貂蟬",
@@ -4359,7 +4446,7 @@
    "name_zh": "司馬炎",
    "same_name": false,
    "aliases": [],
-   "courtesy_zh": null,
+   "courtesy_zh": "安世",
    "gender": "M",
    "faction": "曹魏→西晉",
    "roles": [
@@ -4400,9 +4487,34 @@
      "book": "yy",
      "vol": "120",
      "quote": "司馬炎必有吞吳之心"
+    },
+    {
+     "book": "js",
+     "vol": "003",
+     "quote": "武皇帝諱炎，字安世，文帝長子也"
     }
    ],
-   "rid": "r0080"
+   "rid": "r0080",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "236–290，享年55",
+     "cite": {
+      "book": "js",
+      "vol": "003",
+      "quote": "己酉，帝崩于含章殿，時年五十五"
+     }
+    },
+    {
+     "field": "appearance",
+     "value": "髮長委地，手過膝",
+     "cite": {
+      "book": "js",
+      "vol": "003",
+      "quote": "髮委地，手過膝，此非人臣之相也"
+     }
+    }
+   ]
   },
   {
    "name_zh": "卞夫人",
@@ -7871,7 +7983,18 @@
      "quote": "賈充自外而入，帝師潰散，猶稱天子，手劒奮擊"
     }
    ],
-   "rid": "r0150"
+   "rid": "r0150",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "217–282，享年66",
+     "cite": {
+      "book": "js",
+      "vol": "040",
+      "quote": "太康三年四月薨，時年六十六"
+     }
+    }
+   ]
   },
   {
    "name_zh": "劉馥",
@@ -8637,7 +8760,18 @@
      "quote": "太尉王祥、司空荀顗諫曰：「前代立少"
     }
    ],
-   "rid": "r0169"
+   "rid": "r0169",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "臨終自言年八十五；卒年卷三作泰始四年（268），卷三十三作五年（269），待校",
+     "cite": {
+      "book": "js",
+      "vol": "033",
+      "quote": "夫生之有死，自然之理。吾年八十有五"
+     }
+    }
+   ]
   },
   {
    "name_zh": "龐淯",
@@ -8852,7 +8986,18 @@
      "quote": "文王使監軍衛瓘喻艾：「事當須報，不宜輒行"
     }
    ],
-   "rid": "r0174"
+   "rid": "r0174",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "220–291，享年72",
+     "cite": {
+      "book": "js",
+      "vol": "036",
+      "quote": "與子恆、嶽、裔及孫等九人同被害，時年七十二"
+     }
+    }
+   ]
   },
   {
    "name_zh": "蔡邕",
@@ -9082,7 +9227,27 @@
      "quote": "籍字嗣宗。《魏氏春秋》曰：籍曠達不羈"
     }
    ],
-   "rid": "r0180"
+   "rid": "r0180",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "210–263，享年54",
+     "cite": {
+      "book": "js",
+      "vol": "049",
+      "quote": "景元四年冬卒，時年五十四"
+     }
+    },
+    {
+     "field": "appearance",
+     "value": "容貌瑰傑",
+     "cite": {
+      "book": "js",
+      "vol": "049",
+      "quote": "籍容貌瑰傑，志氣宏放"
+     }
+    }
+   ]
   },
   {
    "name_zh": "嵇康",
@@ -9122,7 +9287,27 @@
      "quote": "康字叔夜。案〈嵇氏譜〉：康父昭，字子遠"
     }
    ],
-   "rid": "r0181"
+   "rid": "r0181",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "享年40",
+     "cite": {
+      "book": "js",
+      "vol": "049",
+      "quote": "《廣陵散》於今絶矣！」時年四十"
+     }
+    },
+    {
+     "field": "appearance",
+     "value": "身長七尺八寸，不加修飾而風儀出眾",
+     "cite": {
+      "book": "js",
+      "vol": "049",
+      "quote": "身長七尺八寸，美詞氣，有風儀，而土木形骸"
+     }
+    }
+   ]
   },
   {
    "name_zh": "吳質",
@@ -10284,7 +10469,18 @@
      "quote": "其姊辛憲英見之，問曰：「汝有何事，慌速如此"
     }
    ],
-   "rid": "r0209"
+   "rid": "r0209",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "191–269，享年79",
+     "cite": {
+      "book": "js",
+      "vol": "096",
+      "quote": "泰始五年卒，年七十九"
+     }
+    }
+   ]
   },
   {
    "name_zh": "楊阜",
@@ -10916,7 +11112,18 @@
      "quote": "時文鴦懸鞭立於父側"
     }
    ],
-   "rid": "r0224"
+   "rid": "r0224",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "卒於291，遭司馬繇藉故誅殺",
+     "cite": {
+      "book": "js",
+      "vol": "038",
+      "quote": "繇慮俶為舅家之患，是日亦以非罪誅俶"
+     }
+    }
+   ]
   },
   {
    "name_zh": "諸葛誕",
@@ -14570,7 +14777,7 @@
    "name_zh": "王濬",
    "same_name": false,
    "aliases": [],
-   "courtesy_zh": null,
+   "courtesy_zh": "士治",
    "gender": "M",
    "faction": "西晉",
    "roles": [
@@ -14602,9 +14809,25 @@
      "book": "sgz",
      "vol": "048",
      "quote": "王濬最先到，於是受皓之降，解縛焚櫬"
+    },
+    {
+     "book": "js",
+     "vol": "042",
+     "quote": "王濬，字士治，弘農湖人也。家世二"
     }
    ],
-   "rid": "r0305"
+   "rid": "r0305",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "享年80，卒於太康六年十二月（約西元286年初）",
+     "cite": {
+      "book": "js",
+      "vol": "042",
+      "quote": "太康六年卒，時年八十"
+     }
+    }
+   ]
   },
   {
    "name_zh": "劉繇",
@@ -14759,7 +14982,9 @@
   {
    "name_zh": "孫魯班",
    "same_name": false,
-   "aliases": [],
+   "aliases": [
+    "全公主"
+   ],
    "courtesy_zh": "大虎",
    "gender": "F",
    "faction": "東吳",
@@ -14788,6 +15013,14 @@
     {
      "book": "sgz",
      "vol": "057"
+    },
+    {
+     "book": "sgz",
+     "vol": "029"
+    },
+    {
+     "book": "yy",
+     "vol": "040"
     }
    ],
    "summary_zh": "孫權長女，譖王夫人、孫和，捲入兩宮之爭",
@@ -14796,9 +15029,17 @@
      "book": "sgz",
      "vol": "050",
      "quote": "長曰魯班，字大虎，前配周瑜子循"
+    },
+    {
+     "book": "sgz",
+     "vol": "050",
+     "quote": "長曰魯班，字大虎，前配周瑜子循，後配全琮"
     }
    ],
-   "rid": "r0309"
+   "rid": "r0309",
+   "merged_rids": [
+    "r0703"
+   ]
   },
   {
    "name_zh": "孫靜",
@@ -20020,7 +20261,7 @@
    "name_zh": "鄭沖",
    "same_name": false,
    "aliases": [],
-   "courtesy_zh": null,
+   "courtesy_zh": "文和",
    "gender": "M",
    "faction": "曹魏→西晉",
    "roles": [
@@ -20045,6 +20286,11 @@
      "book": "sgz",
      "vol": "004",
      "quote": "十二月，以光祿勳鄭冲為司空"
+    },
+    {
+     "book": "js",
+     "vol": "033",
+     "quote": "鄭沖，字文和，滎陽開封人也"
     }
    ],
    "rid": "r0427"
@@ -20081,7 +20327,7 @@
    "name_zh": "司馬孚",
    "same_name": false,
    "aliases": [],
-   "courtesy_zh": null,
+   "courtesy_zh": "叔達",
    "gender": "M",
    "faction": "曹魏→西晉",
    "roles": [
@@ -20127,9 +20373,25 @@
      "book": "yy",
      "vol": "119",
      "quote": "太傳司馬孚哭拜於奐前曰：「臣身為魏臣"
+    },
+    {
+     "book": "js",
+     "vol": "037",
+     "quote": "安平獻王孚，字叔達，宣帝次弟也"
     }
    ],
-   "rid": "r0429"
+   "rid": "r0429",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "180–272，享年93",
+     "cite": {
+      "book": "js",
+      "vol": "037",
+      "quote": "泰始八年薨，時年九十三"
+     }
+    }
+   ]
   },
   {
    "name_zh": "龐會",
@@ -20184,7 +20446,7 @@
    "name_zh": "石苞",
    "same_name": false,
    "aliases": [],
-   "courtesy_zh": null,
+   "courtesy_zh": "仲容",
    "gender": "M",
    "faction": "曹魏→西晉",
    "roles": [
@@ -20229,9 +20491,34 @@
      "book": "sgz",
      "vol": "004",
      "quote": "石苞鬻鐵於長安，得見司馬宣王，宣王知焉"
+    },
+    {
+     "book": "js",
+     "vol": "033",
+     "quote": "石苞，字仲容，渤海南皮人也"
     }
    ],
-   "rid": "r0431"
+   "rid": "r0431",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "卒年卷三作泰始九年（273），卷三十三作八年（272），待校；歲數不載",
+     "cite": {
+      "book": "js",
+      "vol": "003",
+      "quote": "司徒、樂陵公石苞薨"
+     }
+    },
+    {
+     "field": "appearance",
+     "value": "容貌俊偉，時人稱「姣無雙」",
+     "cite": {
+      "book": "js",
+      "vol": "033",
+      "quote": "時人爲之語曰：「石仲容，姣無雙。」"
+     }
+    }
+   ]
   },
   {
    "name_zh": "虞松",
@@ -23534,7 +23821,18 @@
      "quote": "且說曹爽手下司馬魯芝，見城中事變，來與參軍辛敞商議曰"
     }
    ],
-   "rid": "r0500"
+   "rid": "r0500",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "190–273，享年84",
+     "cite": {
+      "book": "js",
+      "vol": "090",
+      "quote": "泰始九年卒，年八十四"
+     }
+    }
+   ]
   },
   {
    "name_zh": "夏侯令女",
@@ -24538,7 +24836,18 @@
      "quote": "何曾曰：「天下大事，皆在晉王"
     }
    ],
-   "rid": "r0524"
+   "rid": "r0524",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "199–278，享年80",
+     "cite": {
+      "book": "js",
+      "vol": "033",
+      "quote": "咸寧四年薨，時年八十"
+     }
+    }
+   ]
   },
   {
    "name_zh": "衛固",
@@ -24766,7 +25075,7 @@
    "name_zh": "張華",
    "same_name": false,
    "aliases": [],
-   "courtesy_zh": null,
+   "courtesy_zh": "茂先",
    "gender": "M",
    "faction": "曹魏→西晉",
    "roles": [
@@ -24795,9 +25104,25 @@
      "book": "yy",
      "vol": "120",
      "quote": "張華突然而起，推卻棋枰，斂手奏曰"
+    },
+    {
+     "book": "js",
+     "vol": "036",
+     "quote": "張華，字茂先，范陽方城人也"
     }
    ],
-   "rid": "r0531"
+   "rid": "r0531",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "232–300，享年69（永康元年遇害）",
+     "cite": {
+      "book": "js",
+      "vol": "036",
+      "quote": "夷三族，朝野莫不悲痛之。時年六十九"
+     }
+    }
+   ]
   },
   {
    "name_zh": "司馬望",
@@ -26195,7 +26520,7 @@
    "name_zh": "山濤",
    "same_name": false,
    "aliases": [],
-   "courtesy_zh": null,
+   "courtesy_zh": "巨源",
    "gender": "M",
    "faction": "曹魏→西晉",
    "roles": [
@@ -26237,15 +26562,31 @@
      "book": "yy",
      "vol": "119",
      "quote": "山濤諫曰：「廢長立幼，違禮不祥"
+    },
+    {
+     "book": "js",
+     "vol": "043",
+     "quote": "山濤，字巨源，河內懷人也"
     }
    ],
-   "rid": "r0569"
+   "rid": "r0569",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "205–283，享年79",
+     "cite": {
+      "book": "js",
+      "vol": "043",
+      "quote": "乙太康四年薨，時年七十九"
+     }
+    }
+   ]
   },
   {
    "name_zh": "王戎",
    "same_name": false,
    "aliases": [],
-   "courtesy_zh": null,
+   "courtesy_zh": "濬沖",
    "gender": "M",
    "faction": "曹魏→西晉",
    "roles": [
@@ -26288,9 +26629,34 @@
      "book": "sgz",
      "vol": "048",
      "quote": "建威將軍王戎向武昌，平南將軍胡奮向夏口，鎮南將軍杜預向江陵"
+    },
+    {
+     "book": "js",
+     "vol": "043",
+     "quote": "王戎，字濬沖，琅邪臨沂人也"
     }
    ],
-   "rid": "r0570"
+   "rid": "r0570",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "234–305，享年72",
+     "cite": {
+      "book": "js",
+      "vol": "043",
+      "quote": "永興二年，薨於郟縣，時年七十二"
+     }
+    },
+    {
+     "field": "appearance",
+     "value": "眼神明亮，視日不眩",
+     "cite": {
+      "book": "js",
+      "vol": "043",
+      "quote": "戎幼而穎悟，神彩秀徹。視日不眩"
+     }
+    }
+   ]
   },
   {
    "name_zh": "潘勖",
@@ -26547,7 +26913,18 @@
      "quote": "陳騫領精兵在後，卻令偏將成倅引兵數萬先去誘敵"
     }
    ],
-   "rid": "r0576"
+   "rid": "r0576",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "享年81；列傳作292年薨，卷三作281年薨，待校",
+     "cite": {
+      "book": "js",
+      "vol": "035",
+      "quote": "元康二年薨，年八十一"
+     }
+    }
+   ]
   },
   {
    "name_zh": "王象",
@@ -26641,7 +27018,18 @@
      "quote": "裴秀二人再拜而奏曰：「殿下正當法曹丕紹漢故事"
     }
    ],
-   "rid": "r0578"
+   "rid": "r0578",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "224–271，享年48",
+     "cite": {
+      "book": "js",
+      "vol": "035",
+      "quote": "泰始七年薨，時年四十八"
+     }
+    }
+   ]
   },
   {
    "name_zh": "裴徽",
@@ -26996,7 +27384,18 @@
      "quote": "威字伯虎。少有志尚，厲操清白。質之爲荊州也"
     }
    ],
-   "rid": "r0587"
+   "rid": "r0587",
+   "jin_notes": [
+    {
+     "field": "courtesy_zh",
+     "value": "伯武（晉書；現有字為伯虎，疑避唐諱改）",
+     "cite": {
+      "book": "js",
+      "vol": "090",
+      "quote": "胡威，字伯武，一名貔。淮南壽春人"
+     }
+    }
+   ]
   },
   {
    "name_zh": "王渾",
@@ -27041,7 +27440,18 @@
      "quote": "安東將軍王渾、揚州刺史周浚向牛渚，建威將軍王戎向武昌"
     }
    ],
-   "rid": "r0588"
+   "rid": "r0588",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "223–297，享年75",
+     "cite": {
+      "book": "js",
+      "vol": "042",
+      "quote": "元康七年薨，時年七十五"
+     }
+    }
+   ]
   },
   {
    "name_zh": "唐咨",
@@ -27579,7 +27989,18 @@
      "quote": "使護軍胡烈等行前，攻破關城，得庫藏積穀"
     }
    ],
-   "rid": "r0600"
+   "rid": "r0600",
+   "jin_notes": [
+    {
+     "field": "courtesy_zh",
+     "value": "武玄（晉書；現有字為玄武，待校）",
+     "cite": {
+      "book": "js",
+      "vol": "057",
+      "quote": "烈字武玄，為將伐蜀"
+     }
+    }
+   ]
   },
   {
    "name_zh": "胡淵",
@@ -27622,7 +28043,7 @@
    "name_zh": "向雄",
    "same_name": false,
    "aliases": [],
-   "courtesy_zh": null,
+   "courtesy_zh": "茂伯",
    "gender": "M",
    "faction": "曹魏→西晉",
    "roles": [
@@ -27646,6 +28067,11 @@
      "book": "sgz",
      "vol": "028",
      "quote": "文王聞鍾會功曹向雄之收葬會也，召而責之曰"
+    },
+    {
+     "book": "js",
+     "vol": "048",
+     "quote": "向雄，字茂伯，河內山陽人也"
     }
    ],
    "rid": "r0602"
@@ -28287,46 +28713,6 @@
    "rid": "r0617"
   },
   {
-   "name_zh": "甘皇后",
-   "same_name": false,
-   "aliases": [],
-   "courtesy_zh": null,
-   "gender": "F",
-   "faction": "蜀漢",
-   "roles": [
-    "后妃"
-   ],
-   "tier": "B",
-   "historicity": "正史",
-   "sources": [
-    {
-     "book": "sgz",
-     "vol": "034"
-    },
-    {
-     "book": "sgz",
-     "vol": "036"
-    },
-    {
-     "book": "yy",
-     "vol": "042"
-    },
-    {
-     "book": "yy",
-     "vol": "025"
-    }
-   ],
-   "summary_zh": "劉備妾、劉禪生母，長阪賴趙雲得免",
-   "cites": [
-    {
-     "book": "sgz",
-     "vol": "034",
-     "quote": "先主數喪嫡室，常攝內事"
-    }
-   ],
-   "rid": "r0618"
-  },
-  {
    "name_zh": "穆皇后",
    "same_name": false,
    "aliases": [],
@@ -28361,7 +28747,9 @@
   {
    "name_zh": "甘夫人",
    "same_name": false,
-   "aliases": [],
+   "aliases": [
+    "甘皇后"
+   ],
    "courtesy_zh": null,
    "gender": "F",
    "faction": "劉備",
@@ -28390,6 +28778,14 @@
     {
      "book": "yy",
      "vol": "028"
+    },
+    {
+     "book": "sgz",
+     "vol": "036"
+    },
+    {
+     "book": "yy",
+     "vol": "042"
     }
    ],
    "summary_zh": "劉禪生母，追諡昭烈皇后",
@@ -28398,9 +28794,17 @@
      "book": "yy",
      "vol": "025",
      "quote": "甘夫人曰：「昨日曹軍入城，我等皆以為必死"
+    },
+    {
+     "book": "sgz",
+     "vol": "034",
+     "quote": "先主數喪嫡室，常攝內事"
     }
    ],
-   "rid": "r0620"
+   "rid": "r0620",
+   "merged_rids": [
+    "r0618"
+   ]
   },
   {
    "name_zh": "黃氏",
@@ -30793,7 +31197,9 @@
   {
    "name_zh": "大喬",
    "same_name": false,
-   "aliases": [],
+   "aliases": [
+    "大橋"
+   ],
    "courtesy_zh": null,
    "gender": "F",
    "faction": "東吳",
@@ -30818,6 +31224,10 @@
     {
      "book": "yy",
      "vol": "044"
+    },
+    {
+     "book": "yy",
+     "vol": "048"
     }
    ],
    "summary_zh": "橋公長女，國色，嫁孫策（正史作大橋）",
@@ -30826,9 +31236,17 @@
      "book": "yy",
      "vol": "044",
      "quote": "大喬是孫伯符將軍主婦，小喬乃瑜之妻也"
+    },
+    {
+     "book": "sgz",
+     "vol": "054",
+     "quote": "策自納大橋，瑜納小橋"
     }
    ],
-   "rid": "r0679"
+   "rid": "r0679",
+   "merged_rids": [
+    "r0713"
+   ]
   },
   {
    "name_zh": "李衡",
@@ -30996,7 +31414,7 @@
    "name_zh": "陶璜",
    "same_name": false,
    "aliases": [],
-   "courtesy_zh": null,
+   "courtesy_zh": "世英",
    "gender": "M",
    "faction": "東吳→西晉",
    "roles": [
@@ -31017,6 +31435,11 @@
      "book": "sgz",
      "vol": "048",
      "quote": "陶璜等以炅壯勇，欲赦之"
+    },
+    {
+     "book": "js",
+     "vol": "057",
+     "quote": "陶璜，字世英，丹陽秣陵人也"
     }
    ],
    "rid": "r0684"
@@ -31289,38 +31712,6 @@
     }
    ],
    "rid": "r0691"
-  },
-  {
-   "name_zh": "吳彥",
-   "same_name": false,
-   "aliases": [],
-   "courtesy_zh": null,
-   "gender": "M",
-   "faction": "東吳→西晉",
-   "roles": [
-    "統兵"
-   ],
-   "tier": "B",
-   "historicity": "正史",
-   "sources": [
-    {
-     "book": "sgz",
-     "vol": "048"
-    },
-    {
-     "book": "yy",
-     "vol": "120"
-    }
-   ],
-   "summary_zh": "建平太守，見流柹預警，拒城不下",
-   "cites": [
-    {
-     "book": "sgz",
-     "vol": "048",
-     "quote": "吳彥取其流柹以呈孫皓，曰：「晉必有攻吳之計"
-    }
-   ],
-   "rid": "r0692"
   },
   {
    "name_zh": "劉基",
@@ -31678,50 +32069,6 @@
    "rid": "r0702"
   },
   {
-   "name_zh": "全公主",
-   "same_name": false,
-   "aliases": [],
-   "courtesy_zh": null,
-   "gender": "F",
-   "faction": "東吳",
-   "roles": [
-    "其他"
-   ],
-   "tier": "B",
-   "historicity": "正史",
-   "sources": [
-    {
-     "book": "sgz",
-     "vol": "050"
-    },
-    {
-     "book": "sgz",
-     "vol": "059"
-    },
-    {
-     "book": "sgz",
-     "vol": "064"
-    },
-    {
-     "book": "sgz",
-     "vol": "029"
-    },
-    {
-     "book": "yy",
-     "vol": "040"
-    }
-   ],
-   "summary_zh": "孫魯班，孫權之女，構陷太子與朱公主",
-   "cites": [
-    {
-     "book": "sgz",
-     "vol": "050",
-     "quote": "長曰魯班，字大虎，前配周瑜子循，後配全琮"
-    }
-   ],
-   "rid": "r0703"
-  },
-  {
    "name_zh": "孫奐",
    "same_name": false,
    "aliases": [],
@@ -32060,78 +32407,6 @@
    "rid": "r0712"
   },
   {
-   "name_zh": "大橋",
-   "same_name": false,
-   "aliases": [],
-   "courtesy_zh": null,
-   "gender": "F",
-   "faction": "東吳",
-   "roles": [
-    "其他"
-   ],
-   "tier": "B",
-   "historicity": "正史有人、事蹟多出演義",
-   "sources": [
-    {
-     "book": "sgz",
-     "vol": "054"
-    },
-    {
-     "book": "yy",
-     "vol": "044"
-    },
-    {
-     "book": "yy",
-     "vol": "048"
-    }
-   ],
-   "summary_zh": "橋公之女，孫策納之，國色",
-   "cites": [
-    {
-     "book": "sgz",
-     "vol": "054",
-     "quote": "策自納大橋，瑜納小橋"
-    }
-   ],
-   "rid": "r0713"
-  },
-  {
-   "name_zh": "小橋",
-   "same_name": false,
-   "aliases": [],
-   "courtesy_zh": null,
-   "gender": "F",
-   "faction": "東吳",
-   "roles": [
-    "其他"
-   ],
-   "tier": "B",
-   "historicity": "正史有人、事蹟多出演義",
-   "sources": [
-    {
-     "book": "sgz",
-     "vol": "054"
-    },
-    {
-     "book": "yy",
-     "vol": "044"
-    },
-    {
-     "book": "yy",
-     "vol": "048"
-    }
-   ],
-   "summary_zh": "橋公之女，周瑜納之，國色",
-   "cites": [
-    {
-     "book": "sgz",
-     "vol": "054",
-     "quote": "策自納大橋，瑜納小橋"
-    }
-   ],
-   "rid": "r0714"
-  },
-  {
    "name_zh": "蔣幹",
    "same_name": false,
    "aliases": [],
@@ -32210,7 +32485,9 @@
   {
    "name_zh": "小喬",
    "same_name": false,
-   "aliases": [],
+   "aliases": [
+    "小橋"
+   ],
    "courtesy_zh": null,
    "gender": "F",
    "faction": "東吳",
@@ -32235,6 +32512,10 @@
     {
      "book": "yy",
      "vol": "057"
+    },
+    {
+     "book": "yy",
+     "vol": "048"
     }
    ],
    "summary_zh": "橋公次女，國色，嫁周瑜（正史作小橋）",
@@ -32243,9 +32524,17 @@
      "book": "yy",
      "vol": "044",
      "quote": "大喬是孫伯符將軍主婦，小喬乃瑜之妻也"
+    },
+    {
+     "book": "sgz",
+     "vol": "054",
+     "quote": "策自納大橋，瑜納小橋"
     }
    ],
-   "rid": "r0717"
+   "rid": "r0717",
+   "merged_rids": [
+    "r0714"
+   ]
   },
   {
    "name_zh": "馬忠",
@@ -32795,8 +33084,10 @@
   {
    "name_zh": "吾彥",
    "same_name": false,
-   "aliases": [],
-   "courtesy_zh": null,
+   "aliases": [
+    "吳彥"
+   ],
+   "courtesy_zh": "士則",
    "gender": "M",
    "faction": "東吳→西晉",
    "roles": [
@@ -32824,9 +33115,33 @@
      "book": "sgz",
      "vol": "058",
      "quote": "令將軍左奕、吾彥、蔡貢等徑赴西陵"
+    },
+    {
+     "book": "sgz",
+     "vol": "048",
+     "quote": "吳彥取其流柹以呈孫皓，曰：「晉必有攻吳之計"
+    },
+    {
+     "book": "js",
+     "vol": "057",
+     "quote": "吾彥，字士則，吳郡吳人也"
     }
    ],
-   "rid": "r0731"
+   "rid": "r0731",
+   "merged_rids": [
+    "r0692"
+   ],
+   "jin_notes": [
+    {
+     "field": "appearance",
+     "value": "身長八尺，力能格猛獸",
+     "cite": {
+      "book": "js",
+      "vol": "057",
+      "quote": "身長八尺，手格猛獸，旅力絕群"
+     }
+    }
+   ]
   },
   {
    "name_zh": "孫慮",
@@ -32957,7 +33272,7 @@
    "name_zh": "周處",
    "same_name": false,
    "aliases": [],
-   "courtesy_zh": null,
+   "courtesy_zh": "子隱",
    "gender": "M",
    "faction": "東吳→西晉",
    "roles": [
@@ -32982,9 +33297,25 @@
      "book": "sgz",
      "vol": "060",
      "quote": "子處，亦有文武材干"
+    },
+    {
+     "book": "js",
+     "vol": "058",
+     "quote": "周處，字子隱，義興陽羨人也"
     }
    ],
-   "rid": "r0736"
+   "rid": "r0736",
+   "jin_notes": [
+    {
+     "field": "appearance",
+     "value": "膂力過人，好騎馬打獵",
+     "cite": {
+      "book": "js",
+      "vol": "058",
+      "quote": "膂力絶人，好馳騁田獵，不修細行"
+     }
+    }
+   ]
   },
   {
    "name_zh": "徐詳",
@@ -33287,7 +33618,10 @@
   {
    "name_zh": "曹皇后",
    "same_name": false,
-   "aliases": [],
+   "aliases": [
+    "曹節",
+    "獻穆皇后"
+   ],
    "courtesy_zh": null,
    "gender": "F",
    "faction": "曹魏→漢室",
@@ -37912,7 +38246,7 @@
    "roles": [
     "后妃"
    ],
-   "tier": "C",
+   "tier": "B",
    "historicity": "正史",
    "sources": [
     {
@@ -40305,21 +40639,31 @@
    "rid": "r0937"
   },
   {
-   "name_zh": "呂布妻",
+   "name_zh": "嚴氏",
    "same_name": false,
-   "aliases": [],
+   "aliases": [
+    "呂布妻"
+   ],
    "courtesy_zh": null,
    "gender": "F",
    "faction": "呂布",
    "roles": [
     "其他"
    ],
-   "tier": "C",
-   "historicity": "正史",
+   "tier": "B",
+   "historicity": "正史有人、事蹟多出演義",
    "sources": [
     {
      "book": "sgz",
      "vol": "007"
+    },
+    {
+     "book": "yy",
+     "vol": "019"
+    },
+    {
+     "book": "yy",
+     "vol": "016"
     }
    ],
    "summary_zh": "呂布之妻，阻其出城斷曹軍糧道；史不載其名",
@@ -40328,9 +40672,17 @@
      "book": "sgz",
      "vol": "007",
      "quote": "自將騎斷太祖糧道。布妻謂曰"
+    },
+    {
+     "book": "yy",
+     "vol": "019",
+     "quote": "嚴氏泣曰：「將軍若出，陳宮，高順，安能堅守城池"
     }
    ],
-   "rid": "r0938"
+   "rid": "r0938",
+   "merged_rids": [
+    "r1699"
+   ]
   },
   {
    "name_zh": "李堪",
@@ -41450,7 +41802,7 @@
    "roles": [
     "其他"
    ],
-   "tier": "C",
+   "tier": "B",
    "historicity": "正史有人、事蹟多出演義",
    "sources": [
     {
@@ -42135,7 +42487,7 @@
    "roles": [
     "其他"
    ],
-   "tier": "C",
+   "tier": "B",
    "historicity": "正史",
    "sources": [
     {
@@ -42583,7 +42935,18 @@
      "quote": "子襃，字偉元。少立操尚，非禮不動。身長八尺四寸"
     }
    ],
-   "rid": "r1005"
+   "rid": "r1005",
+   "jin_notes": [
+    {
+     "field": "appearance",
+     "value": "身長八尺四寸，容貌絕異，聲音清亮",
+     "cite": {
+      "book": "js",
+      "vol": "088",
+      "quote": "身長八尺四寸，容貌絕異，音聲清亮"
+     }
+    }
+   ]
   },
   {
    "name_zh": "管統",
@@ -43292,7 +43655,18 @@
      "quote": "表字偉容，年二十餘爲散騎侍郎。時同寮諸郎共平尚書事"
     }
    ],
-   "rid": "r1028"
+   "rid": "r1028",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "204–275，享年72",
+     "cite": {
+      "book": "js",
+      "vol": "044",
+      "quote": "咸寧元年八月卒，時年七十二"
+     }
+    }
+   ]
   },
   {
    "name_zh": "張登",
@@ -44452,7 +44826,18 @@
      "quote": "泰子袤，字林叔。泰与华歆、荀攸善。见袤曰"
     }
    ],
-   "rid": "r1067"
+   "rid": "r1067",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "189–273，享年85",
+     "cite": {
+      "book": "js",
+      "vol": "044",
+      "quote": "九年薨，時年八十五"
+     }
+    }
+   ]
   },
   {
    "name_zh": "靳富",
@@ -46224,7 +46609,7 @@
    "name_zh": "向秀",
    "same_name": false,
    "aliases": [],
-   "courtesy_zh": null,
+   "courtesy_zh": "子期",
    "gender": "M",
    "faction": "曹魏→西晉",
    "roles": [
@@ -46244,6 +46629,11 @@
      "book": "sgz",
      "vol": "021",
      "quote": "河內山濤、河南向秀、籍兄子咸、琅邪王戎"
+    },
+    {
+     "book": "js",
+     "vol": "049",
+     "quote": "向秀，字子期，河内懷人也。淸悟有"
     }
    ],
    "rid": "r1124"
@@ -46252,7 +46642,7 @@
    "name_zh": "劉伶",
    "same_name": false,
    "aliases": [],
-   "courtesy_zh": null,
+   "courtesy_zh": "伯倫",
    "gender": "M",
    "faction": "曹魏→西晉",
    "roles": [
@@ -46272,15 +46662,31 @@
      "book": "sgz",
      "vol": "021",
      "quote": "沛人劉伶相與友善，遊於竹林，號爲七賢"
+    },
+    {
+     "book": "js",
+     "vol": "049",
+     "quote": "劉伶，字伯倫，沛國人也"
     }
    ],
-   "rid": "r1125"
+   "rid": "r1125",
+   "jin_notes": [
+    {
+     "field": "appearance",
+     "value": "身長六尺，容貌甚陋",
+     "cite": {
+      "book": "js",
+      "vol": "049",
+      "quote": "身長六尺，容貌甚陋"
+     }
+    }
+   ]
   },
   {
    "name_zh": "阮咸",
    "same_name": false,
    "aliases": [],
-   "courtesy_zh": null,
+   "courtesy_zh": "仲容",
    "gender": "M",
    "faction": "曹魏→西晉",
    "roles": [
@@ -46300,6 +46706,11 @@
      "book": "sgz",
      "vol": "021",
      "quote": "籍兄子咸、琅邪王戎、沛人劉伶相與友善"
+    },
+    {
+     "book": "js",
+     "vol": "049",
+     "quote": "阮咸字仲容。父熙，武都太守"
     }
    ],
    "rid": "r1126"
@@ -46308,7 +46719,7 @@
    "name_zh": "孫登",
    "same_name": true,
    "aliases": [],
-   "courtesy_zh": null,
+   "courtesy_zh": "公和",
    "gender": "M",
    "faction": "曹魏",
    "roles": [
@@ -46328,6 +46739,11 @@
      "book": "sgz",
      "vol": "021",
      "quote": "見隱者孫登。康欲與之言，登默然不對"
+    },
+    {
+     "book": "js",
+     "vol": "094",
+     "quote": "孫登，字公和，汲郡共人也"
     }
    ],
    "rid": "r1127"
@@ -48958,7 +49374,7 @@
    "name_zh": "段灼",
    "same_name": false,
    "aliases": [],
-   "courtesy_zh": null,
+   "courtesy_zh": "休然",
    "gender": "M",
    "faction": "曹魏→西晉",
    "roles": [
@@ -48978,6 +49394,11 @@
      "book": "sgz",
      "vol": "028",
      "quote": "三年，議郎段灼上疏理艾曰"
+    },
+    {
+     "book": "js",
+     "vol": "048",
+     "quote": "段灼，字休然，敦煌人也"
     }
    ],
    "rid": "r1210"
@@ -48992,7 +49413,7 @@
    "roles": [
     "學術"
    ],
-   "tier": "C",
+   "tier": "B",
    "historicity": "正史",
    "sources": [
     {
@@ -51773,7 +52194,7 @@
    "roles": [
     "后妃"
    ],
-   "tier": "C",
+   "tier": "B",
    "historicity": "正史",
    "sources": [
     {
@@ -52692,7 +53113,7 @@
    "name_zh": "荀勖",
    "same_name": false,
    "aliases": [],
-   "courtesy_zh": null,
+   "courtesy_zh": "公曾",
    "gender": "M",
    "faction": "曹魏→西晉",
    "roles": [
@@ -52729,6 +53150,11 @@
      "book": "sgz",
      "vol": "035",
      "quote": "侍中領中書監濟北侯臣荀勖、中書令關內侯臣和嶠奏"
+    },
+    {
+     "book": "js",
+     "vol": "039",
+     "quote": "荀勖，字公曾，潁川潁陰人"
     }
    ],
    "rid": "r1322"
@@ -52784,7 +53210,7 @@
    "roles": [
     "其他"
    ],
-   "tier": "C",
+   "tier": "B",
    "historicity": "正史有人、事蹟多出演義",
    "sources": [
     {
@@ -56741,7 +57167,7 @@
    "roles": [
     "其他"
    ],
-   "tier": "C",
+   "tier": "B",
    "historicity": "正史",
    "sources": [
     {
@@ -57030,8 +57456,10 @@
   {
    "name_zh": "滕循",
    "same_name": false,
-   "aliases": [],
-   "courtesy_zh": null,
+   "aliases": [
+    "滕修"
+   ],
+   "courtesy_zh": "顯先",
    "gender": "M",
    "faction": "東吳→西晉",
    "roles": [
@@ -57060,6 +57488,11 @@
      "book": "sgz",
      "vol": "048",
      "quote": "假節領廣州牧，率萬人從東道討馬"
+    },
+    {
+     "book": "js",
+     "vol": "057",
+     "quote": "滕修，字顯先，南陽西鄂人也"
     }
    ],
    "rid": "r1452"
@@ -57720,7 +58153,7 @@
    "name_zh": "唐彬",
    "same_name": false,
    "aliases": [],
-   "courtesy_zh": null,
+   "courtesy_zh": "儒宗",
    "gender": "M",
    "faction": "西晉",
    "roles": [
@@ -57744,15 +58177,40 @@
      "book": "sgz",
      "vol": "048",
      "quote": "廣武將軍唐彬浮江東下，太尉賈充爲大都督"
+    },
+    {
+     "book": "js",
+     "vol": "042",
+     "quote": "唐彬，字儒宗，魯國鄒人也"
     }
    ],
-   "rid": "r1473"
+   "rid": "r1473",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "235–294，享年60",
+     "cite": {
+      "book": "js",
+      "vol": "042",
+      "quote": "元康四年卒官，時年六十"
+     }
+    },
+    {
+     "field": "appearance",
+     "value": "身長八尺，跑得快，力氣過人",
+     "cite": {
+      "book": "js",
+      "vol": "042",
+      "quote": "身長八尺，走及奔鹿，強力兼人"
+     }
+    }
+   ]
   },
   {
    "name_zh": "司馬伷",
    "same_name": false,
    "aliases": [],
-   "courtesy_zh": null,
+   "courtesy_zh": "子將",
    "gender": "M",
    "faction": "曹魏→西晉",
    "roles": [
@@ -57776,9 +58234,25 @@
      "book": "sgz",
      "vol": "048",
      "quote": "晉命鎮東大將軍司馬伷向涂中，安東將軍王渾"
+    },
+    {
+     "book": "js",
+     "vol": "038",
+     "quote": "琅邪武王伷，字子將，正始初封南安亭侯"
     }
    ],
-   "rid": "r1474"
+   "rid": "r1474",
+   "jin_notes": [
+    {
+     "field": "lifespan",
+     "value": "227–283，享年57",
+     "cite": {
+      "book": "js",
+      "vol": "038",
+      "quote": "太康四年薨，時年五十七"
+     }
+    }
+   ]
   },
   {
    "name_zh": "朱皓",
@@ -63242,7 +63716,7 @@
   },
   {
    "name_zh": "王宏",
-   "same_name": false,
+   "same_name": true,
    "aliases": [],
    "courtesy_zh": "長文",
    "gender": "M",
@@ -64511,7 +64985,7 @@
    "roles": [
     "后妃"
    ],
-   "tier": "C",
+   "tier": "B",
    "historicity": "正史有人、事蹟多出演義",
    "sources": [
     {
@@ -64900,38 +65374,6 @@
     }
    ],
    "rid": "r1698"
-  },
-  {
-   "name_zh": "嚴氏",
-   "same_name": false,
-   "aliases": [],
-   "courtesy_zh": null,
-   "gender": "F",
-   "faction": "呂布",
-   "roles": [
-    "其他"
-   ],
-   "tier": "C",
-   "historicity": "演義虛構",
-   "sources": [
-    {
-     "book": "yy",
-     "vol": "019"
-    },
-    {
-     "book": "yy",
-     "vol": "016"
-    }
-   ],
-   "summary_zh": "演義呂布正妻，勸阻呂布出城",
-   "cites": [
-    {
-     "book": "yy",
-     "vol": "019",
-     "quote": "嚴氏泣曰：「將軍若出，陳宮，高順，安能堅守城池"
-    }
-   ],
-   "rid": "r1699"
   },
   {
    "name_zh": "秦慶童",
@@ -67473,7 +67915,7 @@
    "roles": [
     "其他"
    ],
-   "tier": "C",
+   "tier": "B",
    "historicity": "演義虛構",
    "sources": [
     {
@@ -67501,7 +67943,7 @@
    "roles": [
     "其他"
    ],
-   "tier": "C",
+   "tier": "B",
    "historicity": "演義虛構",
    "sources": [
     {
@@ -67635,7 +68077,7 @@
    "name_zh": "楊濟",
    "same_name": false,
    "aliases": [],
-   "courtesy_zh": null,
+   "courtesy_zh": "文通",
    "gender": "M",
    "faction": "西晉",
    "roles": [
@@ -67655,9 +68097,4730 @@
      "book": "yy",
      "vol": "120",
      "quote": "又令冠軍將軍楊濟出屯襄陽，節制諸路人馬"
+    },
+    {
+     "book": "js",
+     "vol": "040",
+     "quote": "濟字文通，歷位鎮南、征北將軍"
     }
    ],
    "rid": "r1793"
+  },
+  {
+   "name_zh": "張春華",
+   "same_name": false,
+   "aliases": [
+    "宣穆張皇后",
+    "宣穆皇后"
+   ],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "曹魏",
+   "roles": [
+    "后妃"
+   ],
+   "tier": "A",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "031"
+    }
+   ],
+   "summary_zh": "司馬懿之妻，焚口滅跡親執炊，絕食使夫致歉",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "031",
+     "quote": "宣穆張皇后諱春華，河內平皋人也"
+    },
+    {
+     "book": "js",
+     "vol": "031",
+     "quote": "后乃恐事泄致禍，遂手殺之以滅口，而親自執爨"
+    }
+   ],
+   "rid": "r1794"
+  },
+  {
+   "name_zh": "夏侯徽",
+   "same_name": false,
+   "aliases": [
+    "景懷夏侯皇后",
+    "景懷皇后"
+   ],
+   "courtesy_zh": "媛容",
+   "gender": "F",
+   "faction": "曹魏",
+   "roles": [
+    "后妃"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "031"
+    }
+   ],
+   "summary_zh": "司馬師元配，有識度，遭忌被鴆殺，年二十四",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "031",
+     "quote": "景懷夏侯皇后諱徽，字媛容，沛國譙人也"
+    },
+    {
+     "book": "js",
+     "vol": "031",
+     "quote": "后既魏氏之甥，帝深忌之。青龍二年，遂以鴆崩，時年二十四"
+    }
+   ],
+   "rid": "r1795"
+  },
+  {
+   "name_zh": "羊徽瑜",
+   "same_name": false,
+   "aliases": [
+    "景獻羊皇后",
+    "弘訓太后"
+   ],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "后妃"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "031"
+    }
+   ],
+   "summary_zh": "司馬師繼室，蔡邕外孫女，羊祜之姊，聰敏有才行",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "031",
+     "quote": "景獻羊皇后諱徽瑜，泰山南城人"
+    },
+    {
+     "book": "js",
+     "vol": "031",
+     "quote": "后聰敏有才行。景懷皇后崩，景帝更娶鎮北將軍濮陽吳質女，見黜，復納后"
+    }
+   ],
+   "rid": "r1796"
+  },
+  {
+   "name_zh": "王元姬",
+   "same_name": false,
+   "aliases": [
+    "文明王皇后",
+    "文明皇后"
+   ],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "后妃"
+   ],
+   "tier": "A",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "031"
+    },
+    {
+     "book": "sgz",
+     "vol": "013"
+    }
+   ],
+   "summary_zh": "司馬昭之妻，王肅之女，預言鍾會必反",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "031",
+     "quote": "文明王皇后諱元姬，東海郯人也"
+    },
+    {
+     "book": "js",
+     "vol": "031",
+     "quote": "會見利忘義，好為事端，寵過必亂，不可大任"
+    },
+    {
+     "book": "sgz",
+     "vol": "013",
+     "quote": "肅女適司馬文王，即文明皇后，生晉武帝、齊獻王攸"
+    }
+   ],
+   "rid": "r1797"
+  },
+  {
+   "name_zh": "楊艷",
+   "same_name": false,
+   "aliases": [
+    "武元楊皇后",
+    "元楊皇后"
+   ],
+   "courtesy_zh": "瓊芝",
+   "gender": "F",
+   "faction": "西晉",
+   "roles": [
+    "后妃"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "031"
+    }
+   ],
+   "summary_zh": "晉武帝皇后，力保太子，主持選妃",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "031",
+     "quote": "武元楊皇后諱艷，字瓊芝，弘農華陰人也"
+    },
+    {
+     "book": "js",
+     "vol": "031",
+     "quote": "立嫡以長不以賢，豈可動乎"
+    }
+   ],
+   "rid": "r1798"
+  },
+  {
+   "name_zh": "左芬",
+   "same_name": false,
+   "aliases": [
+    "左棻",
+    "左貴嬪"
+   ],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "西晉",
+   "roles": [
+    "后妃",
+    "學術"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "031"
+    }
+   ],
+   "summary_zh": "左思之妹，以才德入宮，作離思賦與楊后誄",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "031",
+     "quote": "左貴嬪名芬。兄思，別有傳。芬少好學，善綴文，名亞于思"
+    },
+    {
+     "book": "js",
+     "vol": "031",
+     "quote": "後為貴嬪，姿陋無寵，以才德見禮"
+    }
+   ],
+   "rid": "r1799"
+  },
+  {
+   "name_zh": "胡芳",
+   "same_name": false,
+   "aliases": [
+    "胡貴嬪",
+    "胡夫人"
+   ],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "西晉",
+   "roles": [
+    "后妃"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "031"
+    }
+   ],
+   "summary_zh": "胡奮之女，將門出身，直言答晉武帝",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "031",
+     "quote": "胡貴嬪名芳。父奮，別有傳"
+    },
+    {
+     "book": "js",
+     "vol": "031",
+     "quote": "北伐公孫，西距諸葛，非將種而何"
+    }
+   ],
+   "rid": "r1800"
+  },
+  {
+   "name_zh": "謝玖",
+   "same_name": false,
+   "aliases": [
+    "謝才人"
+   ],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "西晉",
+   "roles": [
+    "后妃"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "031"
+    }
+   ],
+   "summary_zh": "屠羊家出身，入東宮侍寢，避賈妃妒忌",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "031",
+     "quote": "謝夫人名玖。家本貧賤，父以屠羊為業"
+    },
+    {
+     "book": "js",
+     "vol": "031",
+     "quote": "賈后妒忌之，玖求還西宮，遂生愍懷太子"
+    }
+   ],
+   "rid": "r1801"
+  },
+  {
+   "name_zh": "嚴憲",
+   "same_name": false,
+   "aliases": [
+    "杜有道妻嚴氏"
+   ],
+   "courtesy_zh": "憲",
+   "gender": "F",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "其他"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "096"
+    }
+   ],
+   "summary_zh": "守寡教子，料何晏必敗，許女嫁傅玄，戒杜預忍辱",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "096",
+     "quote": "杜有道妻嚴氏，字憲，京兆人也。貞淑有識量"
+    },
+    {
+     "book": "js",
+     "vol": "096",
+     "quote": "晏等驕移，必當自敗，司馬太傅獸睡耳"
+    }
+   ],
+   "rid": "r1802"
+  },
+  {
+   "name_zh": "鍾琰",
+   "same_name": false,
+   "aliases": [
+    "王渾妻鍾氏",
+    "鍾琰之"
+   ],
+   "courtesy_zh": "琰",
+   "gender": "F",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "其他"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "096"
+    }
+   ],
+   "summary_zh": "鍾繇曾孫女，王渾之妻，善文嘯詠，識人壽夭",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "096",
+     "quote": "王渾妻鍾氏，字琰，潁川人，魏太傅繇曾孫也"
+    },
+    {
+     "book": "js",
+     "vol": "096",
+     "quote": "此人才足拔萃，然地寒壽促，不足展其器用"
+    }
+   ],
+   "rid": "r1803"
+  },
+  {
+   "name_zh": "曹氏",
+   "same_name": false,
+   "aliases": [
+    "鄭袤妻曹氏"
+   ],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "其他"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "096"
+    }
+   ],
+   "summary_zh": "鄭袤繼室，孝勤持家，懼盛滿，散財親族",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "096",
+     "quote": "鄭袤妻曹氏。魯國薛人也"
+    },
+    {
+     "book": "js",
+     "vol": "096",
+     "quote": "曹氏深懼盛滿，每默等升進，輒憂之形於聲色"
+    }
+   ],
+   "rid": "r1804"
+  },
+  {
+   "name_zh": "任氏",
+   "same_name": false,
+   "aliases": [
+    "皇甫謐叔母任氏"
+   ],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "曹魏",
+   "roles": [
+    "其他"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "051"
+    }
+   ],
+   "summary_zh": "皇甫謐叔母，以孟母曾父訓勉，使其發憤讀書",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "051",
+     "quote": "嘗得瓜果，輒進所嗣叔母任氏"
+    },
+    {
+     "book": "js",
+     "vol": "051",
+     "quote": "修身篤學，自汝得之，于我何有"
+    }
+   ],
+   "rid": "r1805"
+  },
+  {
+   "name_zh": "賈充前妻李氏",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "其他"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "040"
+    }
+   ],
+   "summary_zh": "李豐之女，坐父流徙，赦還仍不得歸，作女訓",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "040",
+     "quote": "初，充前妻李氏淑美有才行，生二女褒、裕"
+    },
+    {
+     "book": "js",
+     "vol": "040",
+     "quote": "父豐誅，李氏坐流徙"
+    },
+    {
+     "book": "js",
+     "vol": "040",
+     "quote": "李氏作《女訓》行於世"
+    }
+   ],
+   "rid": "r1806"
+  },
+  {
+   "name_zh": "郭槐",
+   "same_name": false,
+   "aliases": [
+    "廣城君",
+    "宜城君"
+   ],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "其他"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "040"
+    }
+   ],
+   "summary_zh": "賈充繼妻，性妒，拒李氏還，謀女為太子妃",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "040",
+     "quote": "充婦廣城君郭槐，性妒忌"
+    },
+    {
+     "book": "js",
+     "vol": "040",
+     "quote": "刊定律令，爲佐命之功，我有其分。李那得與我並"
+    }
+   ],
+   "rid": "r1807"
+  },
+  {
+   "name_zh": "柳氏",
+   "same_name": false,
+   "aliases": [
+    "賈充母柳氏",
+    "魯國太夫人"
+   ],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "其他"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "040"
+    }
+   ],
+   "summary_zh": "賈充之母，重節義，不知子事而屢罵成濟不忠",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "040",
+     "quote": "充母柳見古今重節義，竟不知充與成濟事，以濟不忠，數追罵之"
+    },
+    {
+     "book": "js",
+     "vol": "040",
+     "quote": "我教汝迎李新婦尚不肯，安問他事"
+    }
+   ],
+   "rid": "r1808"
+  },
+  {
+   "name_zh": "賈褒",
+   "same_name": false,
+   "aliases": [
+    "賈荃",
+    "齊王攸妃"
+   ],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "西晉",
+   "roles": [
+    "其他"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "040"
+    }
+   ],
+   "summary_zh": "賈充長女，齊王攸妃，當眾叩頭求迎還生母",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "040",
+     "quote": "褒一名荃，裕一名浚"
+    },
+    {
+     "book": "js",
+     "vol": "040",
+     "quote": "乃排幔出於坐中，叩頭流血，向充及群僚陳母應還之意"
+    }
+   ],
+   "rid": "r1809"
+  },
+  {
+   "name_zh": "賈午",
+   "same_name": false,
+   "aliases": [
+    "韓壽妻"
+   ],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "西晉",
+   "roles": [
+    "其他"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "040"
+    }
+   ],
+   "summary_zh": "賈充少女，竊奇香贈韓壽，終得成婚",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "040",
+     "quote": "母賈午，充少女也"
+    },
+    {
+     "book": "js",
+     "vol": "040",
+     "quote": "其女密盜以遺壽，充僚屬與壽燕處，聞其芬馥"
+    }
+   ],
+   "rid": "r1810"
+  },
+  {
+   "name_zh": "杜韡",
+   "same_name": false,
+   "aliases": [
+    "傅玄繼室杜氏"
+   ],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "其他"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "096"
+    }
+   ],
+   "summary_zh": "嚴憲之女，有淑德，何晏當權時嫁傅玄為繼室",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "096",
+     "quote": "植遂顯名于時，韡亦有淑德，傳玄求為繼室，憲便許之"
+    }
+   ],
+   "rid": "r1811"
+  },
+  {
+   "name_zh": "朱氏",
+   "same_name": false,
+   "aliases": [
+    "王祥繼母朱氏"
+   ],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "東漢",
+   "roles": [
+    "其他"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "033"
+    }
+   ],
+   "summary_zh": "王祥繼母，不慈，屢加苛求而祥愈恭謹",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "033",
+     "quote": "繼母朱氏不慈，數譖之，由是失愛於父"
+    },
+    {
+     "book": "js",
+     "vol": "033",
+     "quote": "有丹柰結實，母命守之，每風雨，祥輒抱樹而泣"
+    }
+   ],
+   "rid": "r1812"
+  },
+  {
+   "name_zh": "章丹",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "東吳",
+   "roles": [
+    "方術"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "094"
+    }
+   ],
+   "summary_zh": "會稽女巫，善歌舞幻術，能吞刀吐火；年代約吳末",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "094",
+     "quote": "其從父敬甯祠先人，迎女巫章丹、陳珠二人，並有國色"
+    },
+    {
+     "book": "js",
+     "vol": "094",
+     "quote": "丹、珠乃拔刀破舌，吞刀吐火，雲霧杳冥，流光電發"
+    }
+   ],
+   "rid": "r1813"
+  },
+  {
+   "name_zh": "陳珠",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "東吳",
+   "roles": [
+    "方術"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "094"
+    }
+   ],
+   "summary_zh": "會稽女巫，與章丹同演幻術歌舞；年代約吳末",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "094",
+     "quote": "其從父敬甯祠先人，迎女巫章丹、陳珠二人，並有國色"
+    },
+    {
+     "book": "js",
+     "vol": "094",
+     "quote": "忽見丹、珠在中庭，輕步佪舞，靈談鬼笑"
+    }
+   ],
+   "rid": "r1814"
+  },
+  {
+   "name_zh": "司馬攸",
+   "same_name": false,
+   "aliases": [
+    "齊獻王",
+    "齊王攸"
+   ],
+   "courtesy_zh": "大猷",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "治政",
+    "學術"
+   ],
+   "tier": "A",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "038"
+    }
+   ],
+   "summary_zh": "司馬昭次子，過繼司馬師，才望出武帝之右",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "038",
+     "quote": "齊獻王攸，字大猷，少而岐嶷"
+    },
+    {
+     "book": "js",
+     "vol": "038",
+     "quote": "才望出武帝之右，宣帝每器之。景帝無子，命攸為嗣"
+    }
+   ],
+   "rid": "r1815"
+  },
+  {
+   "name_zh": "司馬亮",
+   "same_name": false,
+   "aliases": [
+    "汝南文成王",
+    "汝南王亮"
+   ],
+   "courtesy_zh": "子翼",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "統兵",
+    "治政"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "059"
+    }
+   ],
+   "summary_zh": "司馬懿第四子，討諸葛誕失利，督關中坐救援不力",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "059",
+     "quote": "汝南文成王亮，字子翼，宣帝第四子也"
+    },
+    {
+     "book": "js",
+     "vol": "059",
+     "quote": "討諸葛誕于壽春，失利，免官"
+    }
+   ],
+   "rid": "r1816"
+  },
+  {
+   "name_zh": "司馬駿",
+   "same_name": false,
+   "aliases": [
+    "扶風武王",
+    "汝陰王駿"
+   ],
+   "courtesy_zh": "子臧",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "統兵",
+    "治政"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "038"
+    }
+   ],
+   "summary_zh": "司馬懿之子，鎮關中有威恩，討樹機能，得民心",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "038",
+     "quote": "扶風武王駿，字子臧。幼聰惠"
+    },
+    {
+     "book": "js",
+     "vol": "038",
+     "quote": "咸甯初，羌虜樹機能等叛，遣眾討之，斬三千餘級"
+    }
+   ],
+   "rid": "r1817"
+  },
+  {
+   "name_zh": "司馬順",
+   "same_name": false,
+   "aliases": [
+    "習陽亭侯順"
+   ],
+   "courtesy_zh": "子思",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "其他"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "037"
+    }
+   ],
+   "summary_zh": "司馬通之子，歎禪讓為假名而哭，遭廢徙武威",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "037",
+     "quote": "順字子思，初封習陽亭侯"
+    },
+    {
+     "book": "js",
+     "vol": "037",
+     "quote": "事乖唐虞，而假為禪名"
+    }
+   ],
+   "rid": "r1818"
+  },
+  {
+   "name_zh": "馮紞",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "少胄",
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "治政",
+    "謀士"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "039"
+    }
+   ],
+   "summary_zh": "與荀勖、賈充相結，諫阻伐吳，構陷齊王攸",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "039",
+     "quote": "馮紞，字少胄，安平人也"
+    },
+    {
+     "book": "js",
+     "vol": "039",
+     "quote": "初謀伐吳，紞與賈充、荀勖同共苦諫不可"
+    }
+   ],
+   "rid": "r1819"
+  },
+  {
+   "name_zh": "楊珧",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "文琚",
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "040"
+    },
+    {
+     "book": "js",
+     "vol": "057"
+    }
+   ],
+   "summary_zh": "楊駿之弟，一族二后而懼禍，為馬隆將士爭賞",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "040",
+     "quote": "珧字文琚，歷位尚書令、衞將軍"
+    },
+    {
+     "book": "js",
+     "vol": "040",
+     "quote": "歷觀古今，一族二后，未嘗以全，而受覆宗之禍"
+    },
+    {
+     "book": "js",
+     "vol": "057",
+     "quote": "衛將軍楊珧駁曰：「前精募將士"
+    }
+   ],
+   "rid": "r1820"
+  },
+  {
+   "name_zh": "魏舒",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "陽元",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "治政"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "041"
+    }
+   ],
+   "summary_zh": "大器晚成，善射，司馬昭倚重，後為司徒",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "041",
+     "quote": "魏舒，字陽元，任城樊人也。少孤，為外家寧氏所養"
+    },
+    {
+     "book": "js",
+     "vol": "041",
+     "quote": "身長八尺二寸，姿望秀偉，飲酒石餘"
+    }
+   ],
+   "rid": "r1821"
+  },
+  {
+   "name_zh": "李憙",
+   "same_name": false,
+   "aliases": [
+    "李喜"
+   ],
+   "courtesy_zh": "季和",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "治政",
+    "統兵"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "041"
+    }
+   ],
+   "summary_zh": "御史中丞不畏強禦，涼州刺史，便宜出兵破羌",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "041",
+     "quote": "李憙，字季和，上黨銅鞮人也"
+    },
+    {
+     "book": "js",
+     "vol": "041",
+     "quote": "羌虜犯塞，憙因其隙會，不及啟聞，輒以便宜出軍深入，遂大克獲"
+    }
+   ],
+   "rid": "r1822"
+  },
+  {
+   "name_zh": "劉寔",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "子真",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "治政",
+    "學術"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "041"
+    }
+   ],
+   "summary_zh": "貧而好學，料鍾鄧破蜀不還，著崇讓論",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "041",
+     "quote": "劉寔，字子真，平原高唐人也"
+    },
+    {
+     "book": "js",
+     "vol": "041",
+     "quote": "破蜀必矣，而皆不還"
+    }
+   ],
+   "rid": "r1823"
+  },
+  {
+   "name_zh": "劉智",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "子房",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "學術",
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "041"
+    }
+   ],
+   "summary_zh": "劉寔之弟，負薪讀書，管輅稱與語神思清發",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "041",
+     "quote": "弟智，字子房，貞素有兄風"
+    },
+    {
+     "book": "js",
+     "vol": "041",
+     "quote": "吾與劉潁川兄弟語，使人神思清發，昏不假寐"
+    }
+   ],
+   "rid": "r1824"
+  },
+  {
+   "name_zh": "李胤",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "宣伯",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "治政"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "044"
+    }
+   ],
+   "summary_zh": "至孝，御史中丞百官所憚，伐蜀時督關中",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "044",
+     "quote": "李胤，字宣伯，遼東襄平人也"
+    },
+    {
+     "book": "js",
+     "vol": "044",
+     "quote": "伐蜀之役，為西中郎將、督關中諸軍事"
+    }
+   ],
+   "rid": "r1825"
+  },
+  {
+   "name_zh": "鄭默",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "思元",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "治政",
+    "學術"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "044"
+    }
+   ],
+   "summary_zh": "鄭袤之子，整理祕書，東郡開倉賑飢",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "044",
+     "quote": "默字思元。起家秘書郎，考核舊文，刪省浮穢"
+    },
+    {
+     "book": "js",
+     "vol": "044",
+     "quote": "值歲荒人饑，默輒開倉振給，乃舍都亭，自表待罪"
+    }
+   ],
+   "rid": "r1826"
+  },
+  {
+   "name_zh": "華廙",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "長駿",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "044"
+    }
+   ],
+   "summary_zh": "華表之子，都督河北，拒荀勖求婚遭構免官",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "044",
+     "quote": "廙字長駿，弘敏有才義"
+    },
+    {
+     "book": "js",
+     "vol": "044",
+     "quote": "中書監荀勖先為中子求廙女，廙不許，為恨"
+    }
+   ],
+   "rid": "r1827"
+  },
+  {
+   "name_zh": "石鑒",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "林伯",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "統兵",
+    "治政"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "044"
+    }
+   ],
+   "summary_zh": "御史中丞，督隴右、鎮南，兩度虛報戰功遭免",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "044",
+     "quote": "石鑒，字林伯，樂陵厭次人也"
+    },
+    {
+     "book": "js",
+     "vol": "044",
+     "quote": "時秦、涼為虜所敗，遣鑒都督隴右諸軍事，坐論功虛偽免官"
+    }
+   ],
+   "rid": "r1828"
+  },
+  {
+   "name_zh": "劉毅",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "仲雄",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "治政"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "045"
+    }
+   ],
+   "summary_zh": "剛直敢言，彈劾不避權貴，為諫官與司隸",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "045",
+     "quote": "劉毅，字仲雄，東萊掖人"
+    },
+    {
+     "book": "js",
+     "vol": "045",
+     "quote": "既能攫獸，又能殺鼠，何損於犬"
+    }
+   ],
+   "rid": "r1829"
+  },
+  {
+   "name_zh": "程衛",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "長玄",
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "045"
+    }
+   ],
+   "summary_zh": "都官從事，不顧說情馳車入營收羊琇屬吏",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "045",
+     "quote": "程衛，字長玄，廣平曲周人也"
+    },
+    {
+     "book": "js",
+     "vol": "045",
+     "quote": "逕自馳車入護軍營，收琇屬吏"
+    }
+   ],
+   "rid": "r1830"
+  },
+  {
+   "name_zh": "和嶠",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "長輿",
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "045"
+    }
+   ],
+   "summary_zh": "夏侯玄之甥，直言太子不慧，參謀平吳",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "045",
+     "quote": "和嶠，字長輿，汝南西平人也"
+    },
+    {
+     "book": "js",
+     "vol": "045",
+     "quote": "吳平，以參謀議功，賜弟郁爵汝南亭侯"
+    }
+   ],
+   "rid": "r1831"
+  },
+  {
+   "name_zh": "任愷",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "元褒",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "治政",
+    "謀士"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "045"
+    }
+   ],
+   "summary_zh": "侍中，忠正參決大政，與賈充相爭，薦充鎮關中",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "045",
+     "quote": "任愷，字元褒，樂安博昌人也"
+    },
+    {
+     "book": "js",
+     "vol": "045",
+     "quote": "愷惡賈充之為人也，不欲令久執朝政，每裁抑焉"
+    }
+   ],
+   "rid": "r1832"
+  },
+  {
+   "name_zh": "郭奕",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "大業",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "治政",
+    "統兵"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "045"
+    }
+   ],
+   "summary_zh": "傾慕羊祜，請司馬昭疏遠荀勖，雍州刺史；郭嘉之子亦名奕",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "045",
+     "quote": "郭奕，字大業，太原陽曲人也。少有重名"
+    },
+    {
+     "book": "js",
+     "vol": "045",
+     "quote": "時鍾會反于蜀，荀勖即會之從甥，少長會家，勖為文帝掾，奕啟出之"
+    }
+   ],
+   "rid": "r1833"
+  },
+  {
+   "name_zh": "侯史光",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "孝明",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "治政",
+    "學術"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "045"
+    }
+   ],
+   "summary_zh": "持節巡行天下風俗，御史中丞，劾王祥久疾",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "045",
+     "quote": "侯史光，字孝明，東萊掖人也"
+    },
+    {
+     "book": "js",
+     "vol": "045",
+     "quote": "太保王祥久疾廢朝，光奏請免之"
+    }
+   ],
+   "rid": "r1834"
+  },
+  {
+   "name_zh": "何攀",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "惠興",
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "謀士",
+    "治政"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "045"
+    }
+   ],
+   "summary_zh": "為皇甫晏申冤，奉王濬命入朝陳伐吳之策",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "045",
+     "quote": "何攀，字惠興，蜀郡郫人也"
+    },
+    {
+     "book": "js",
+     "vol": "045",
+     "quote": "濬謀伐吳，遣攀奉表詣台，口陳事機"
+    }
+   ],
+   "rid": "r1835"
+  },
+  {
+   "name_zh": "劉頌",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "子雅",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "治政"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "046"
+    }
+   ],
+   "summary_zh": "使蜀請賑除名，守廷尉六年，校平吳諸將爭功",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "046",
+     "quote": "劉頌，字子雅，廣陵人"
+    },
+    {
+     "book": "js",
+     "vol": "046",
+     "quote": "時人以頌比張釋之。在職六年，號為詳平"
+    }
+   ],
+   "rid": "r1836"
+  },
+  {
+   "name_zh": "傅玄",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "休奕",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "學術",
+    "治政"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "047"
+    }
+   ],
+   "summary_zh": "傅幹之子，剛直諫官，精音律詩賦，屢陳農政",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "047",
+     "quote": "傅玄，字休奕，北地泥陽人也"
+    },
+    {
+     "book": "js",
+     "vol": "047",
+     "quote": "玄少孤貧，博學善屬文，解鐘律。性剛勁亮直，不能容人之短"
+    }
+   ],
+   "rid": "r1837"
+  },
+  {
+   "name_zh": "庾峻",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "山甫",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "學術",
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "050"
+    }
+   ],
+   "summary_zh": "博士，為曹髦講尚書，侍御史斷長安大獄",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "050",
+     "quote": "庾峻，字山甫，潁川鄢陵人也"
+    },
+    {
+     "book": "js",
+     "vol": "050",
+     "quote": "屬高貴鄉公幸太學，問《尚書》義于峻，峻援引師說，發明經旨"
+    }
+   ],
+   "rid": "r1838"
+  },
+  {
+   "name_zh": "庾純",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "謀甫",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "治政",
+    "學術"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "050"
+    }
+   ],
+   "summary_zh": "河南尹，酒席上當面質問賈充高貴鄉公何在",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "050",
+     "quote": "庾純，字謀甫，博學有才義，為世儒宗"
+    },
+    {
+     "book": "js",
+     "vol": "050",
+     "quote": "賈充！天下凶凶，由爾一人"
+    }
+   ],
+   "rid": "r1839"
+  },
+  {
+   "name_zh": "秦秀",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "玄良",
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "學術",
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "050"
+    }
+   ],
+   "summary_zh": "秦朗之子，博士，直言議何曾惡諡",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "050",
+     "quote": "秦秀，字玄良，新興雲中人也。父朗，魏驍騎將軍"
+    },
+    {
+     "book": "js",
+     "vol": "050",
+     "quote": "然資性驕奢，不循軌則"
+    }
+   ],
+   "rid": "r1840"
+  },
+  {
+   "name_zh": "皇甫謐",
+   "same_name": false,
+   "aliases": [
+    "玄晏先生"
+   ],
+   "courtesy_zh": "士安",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "學術"
+   ],
+   "tier": "A",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "051"
+    }
+   ],
+   "summary_zh": "皇甫嵩曾孫，發憤帶經而農，屢徵不仕，著述甚豐",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "051",
+     "quote": "皇甫謐，字士安，幼名靜，安定朝那人，漢太尉嵩之曾孫也"
+    },
+    {
+     "book": "js",
+     "vol": "051",
+     "quote": "居貧，躬自稼穡，帶經而農，遂博綜典籍百家之言"
+    }
+   ],
+   "rid": "r1841"
+  },
+  {
+   "name_zh": "郤詵",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "廣基",
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "學術",
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "052"
+    }
+   ],
+   "summary_zh": "泰始中舉賢良對策，博學倜儻",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "052",
+     "quote": "郤詵，字廣基，濟陰單父人也"
+    },
+    {
+     "book": "js",
+     "vol": "052",
+     "quote": "詔天下舉賢良直言之士，太守文立舉詵應選"
+    }
+   ],
+   "rid": "r1842"
+  },
+  {
+   "name_zh": "阮種",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "德猷",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "學術",
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "052"
+    }
+   ],
+   "summary_zh": "嵇康所重，何曾舉賢良，泰始年間對策",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "052",
+     "quote": "阮種，字德猷，陳留尉氏人"
+    },
+    {
+     "book": "js",
+     "vol": "052",
+     "quote": "弱冠有殊操，為嵇康所重"
+    }
+   ],
+   "rid": "r1843"
+  },
+  {
+   "name_zh": "裴楷",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "叔則",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "治政",
+    "學術"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "035"
+    }
+   ],
+   "summary_zh": "裴徽之子，人稱玉人，定律令，解卜辭安群臣",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "035",
+     "quote": "楷字叔則。父徽，魏冀州刺史"
+    },
+    {
+     "book": "js",
+     "vol": "035",
+     "quote": "裴楷清通，王戎簡要，皆其選也"
+    }
+   ],
+   "rid": "r1844"
+  },
+  {
+   "name_zh": "孫楚",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "子荊",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "學術"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "056"
+    }
+   ],
+   "summary_zh": "孫資之孫，才高傲物，為石苞作書勸孫皓降",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "056",
+     "quote": "孫楚，字子荊，太原中都人也。祖資，魏驃騎將軍"
+    },
+    {
+     "book": "js",
+     "vol": "056",
+     "quote": "文帝遣符劭、孫郁使吳，將軍石苞令楚作書遺孫皓"
+    }
+   ],
+   "rid": "r1845"
+  },
+  {
+   "name_zh": "馬隆",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "孝興",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "A",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "057"
+    },
+    {
+     "book": "sgz",
+     "vol": "028"
+    }
+   ],
+   "summary_zh": "私財葬令狐愚，募三千勇士，斬樹機能平涼州",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "057",
+     "quote": "馬隆，字孝興，東平平陸人。少而智勇，好立名節"
+    },
+    {
+     "book": "js",
+     "vol": "057",
+     "quote": "隆依八陣圖作偏箱車，地廣則鹿角車營"
+    },
+    {
+     "book": "sgz",
+     "vol": "028",
+     "quote": "兗州武吏東平馬隆，託為愚家客，以私財更殯葬"
+    }
+   ],
+   "rid": "r1846"
+  },
+  {
+   "name_zh": "羊琇",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "稚舒",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "統兵",
+    "謀士"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "093"
+    },
+    {
+     "book": "sgz",
+     "vol": "004"
+    }
+   ],
+   "summary_zh": "辛憲英之子，隨鍾會諫反，助司馬炎固儲位",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "093",
+     "quote": "羊琇，字稚舒，景獻皇后之從父弟也"
+    },
+    {
+     "book": "js",
+     "vol": "093",
+     "quote": "及會謀反，琇正言苦諫，還，賜爵關內侯"
+    },
+    {
+     "book": "sgz",
+     "vol": "004",
+     "quote": "和、琇、撫皆抗節不撓，拒會凶言，臨危不顧"
+    }
+   ],
+   "rid": "r1847"
+  },
+  {
+   "name_zh": "王恂",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "良夫",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "治政",
+    "學術"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "093"
+    }
+   ],
+   "summary_zh": "王肅之子，河南尹，建二學，嚴禁權貴募客",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "093",
+     "quote": "王恂，字良夫，文明皇后之弟也"
+    },
+    {
+     "book": "js",
+     "vol": "093",
+     "quote": "累遷河南尹，建立二學，崇明《五經》"
+    }
+   ],
+   "rid": "r1848"
+  },
+  {
+   "name_zh": "周浚",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "開林",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "統兵",
+    "治政"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "061"
+    }
+   ],
+   "summary_zh": "揚州刺史，從王渾伐吳，斬張悌，撫江東",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "061",
+     "quote": "周浚，字開林，汝南安成人也"
+    },
+    {
+     "book": "js",
+     "vol": "061",
+     "quote": "隨王渾伐吳，攻破江西屯戍，與孫皓中軍大戰，斬偽丞相張悌等"
+    }
+   ],
+   "rid": "r1849"
+  },
+  {
+   "name_zh": "何惲",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "謀士"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "061"
+    }
+   ],
+   "summary_zh": "周浚別駕，勸速渡江取建鄴，諫王渾勿爭功",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "061",
+     "quote": "別駕何惲說浚曰：「張悌率精銳之卒"
+    },
+    {
+     "book": "js",
+     "vol": "061",
+     "quote": "惲曰：「渾暗於事機，而欲慎己免咎，必不我從"
+    }
+   ],
+   "rid": "r1850"
+  },
+  {
+   "name_zh": "張喬",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "042"
+    },
+    {
+     "book": "sgz",
+     "vol": "048"
+    }
+   ],
+   "summary_zh": "王渾部都尉，攻尋陽瀨鄉，擊吳牙門將孔忠",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "042",
+     "quote": "渾率師出橫江，遣參軍陳慎、都尉張喬攻尋陽瀨鄉"
+    },
+    {
+     "book": "sgz",
+     "vol": "048",
+     "quote": "張喬又出其後，大敗吳軍于阪橋，獲悌、震、瑩等"
+    }
+   ],
+   "rid": "r1851"
+  },
+  {
+   "name_zh": "孫疇",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "042"
+    }
+   ],
+   "summary_zh": "王渾司馬，與周浚擊破張悌、孫震數萬軍",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "042",
+     "quote": "渾遣司馬孫疇、揚州刺史周浚擊破之，臨陣斬二將"
+    }
+   ],
+   "rid": "r1852"
+  },
+  {
+   "name_zh": "李純",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "042"
+    }
+   ],
+   "summary_zh": "殄吳護軍，據高望城，破吳將俞恭",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "042",
+     "quote": "又遣殄吳護軍李純據高望城，討吳將俞恭，破之"
+    }
+   ],
+   "rid": "r1853"
+  },
+  {
+   "name_zh": "管定",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "034"
+    }
+   ],
+   "summary_zh": "杜預部牙門，與周旨率奇兵八百夜渡襲樂鄉",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "034",
+     "quote": "又遣牙門管定、周旨、伍巢等率奇兵八百，泛舟夜渡，以襲樂鄉"
+    }
+   ],
+   "rid": "r1854"
+  },
+  {
+   "name_zh": "伍巢",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "034"
+    }
+   ],
+   "summary_zh": "杜預部將，伏兵樂鄉城外，隨吳軍入擒孫歆",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "034",
+     "quote": "旨、巢等伏兵樂鄉城外。歆遣軍出拒王浚，大敗而還"
+    }
+   ],
+   "rid": "r1855"
+  },
+  {
+   "name_zh": "何楨",
+   "same_name": false,
+   "aliases": [
+    "何禎"
+   ],
+   "courtesy_zh": "元幹",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "統兵",
+    "謀士"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "002"
+    },
+    {
+     "book": "js",
+     "vol": "097"
+    },
+    {
+     "book": "sgz",
+     "vol": "011"
+    }
+   ],
+   "summary_zh": "假廷尉節宣慰淮南，監軍討匈奴，誘殺劉猛",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "002",
+     "quote": "師次于項，假廷尉何楨節，使淮南，宣慰將士"
+    },
+    {
+     "book": "js",
+     "vol": "097",
+     "quote": "乃潛誘猛左部督李恪殺猛，於是匈奴震服"
+    },
+    {
+     "book": "sgz",
+     "vol": "011",
+     "quote": "楨字元幹，廬江人，有文學器幹，容貌甚偉"
+    }
+   ],
+   "rid": "r1856"
+  },
+  {
+   "name_zh": "劉猛",
+   "same_name": false,
+   "aliases": [
+    "單于猛"
+   ],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "匈奴→西晉",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "003"
+    },
+    {
+     "book": "js",
+     "vol": "097"
+    }
+   ],
+   "summary_zh": "匈奴帥，泰始七年叛出塞屯孔邪城，為李恪所殺",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "003",
+     "quote": "匈奴帥劉猛叛出塞"
+    },
+    {
+     "book": "js",
+     "vol": "097",
+     "quote": "單于猛叛，屯孔邪城"
+    }
+   ],
+   "rid": "r1857"
+  },
+  {
+   "name_zh": "李恪",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "匈奴",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "003"
+    }
+   ],
+   "summary_zh": "劉猛左部帥，受何楨誘使殺猛而降",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "003",
+     "quote": "監軍何楨討匈奴劉猛，累破之，左部帥李恪殺猛而降"
+    }
+   ],
+   "rid": "r1858"
+  },
+  {
+   "name_zh": "樹機能",
+   "same_name": false,
+   "aliases": [
+    "禿髮樹機能"
+   ],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "鮮卑",
+   "roles": [
+    "君主",
+    "統兵"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "003"
+    },
+    {
+     "book": "js",
+     "vol": "057"
+    }
+   ],
+   "summary_zh": "河西鮮卑首領，攻陷涼州，為馬隆所破被斬",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "003",
+     "quote": "五年春正月，虜帥樹機能攻陷涼州"
+    },
+    {
+     "book": "js",
+     "vol": "057",
+     "quote": "又率善戎沒骨能等與樹機能大戰，斬之，涼州遂平"
+    }
+   ],
+   "rid": "r1859"
+  },
+  {
+   "name_zh": "若羅拔能",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "鮮卑",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "003"
+    }
+   ],
+   "summary_zh": "武威一戰敗涼州刺史楊欣，欣戰死；原文只稱「虜」，鮮卑是推定",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "003",
+     "quote": "涼州刺史楊欣與虜若羅拔能等戰于武威，敗績，死之"
+    }
+   ],
+   "rid": "r1860"
+  },
+  {
+   "name_zh": "侯彈勃",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "鮮卑",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "038"
+    }
+   ],
+   "summary_zh": "樹機能同黨，謀劫佃兵，後面縛出降",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "038",
+     "quote": "樹機能、侯彈勃等欲先劫佃兵，駿命平虜護軍文俶督涼、秦、雍諸軍"
+    }
+   ],
+   "rid": "r1861"
+  },
+  {
+   "name_zh": "力微",
+   "same_name": false,
+   "aliases": [
+    "拓跋力微"
+   ],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "鮮卑",
+   "roles": [
+    "君主"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "003"
+    }
+   ],
+   "summary_zh": "鮮卑首領，遣子入獻，衛瓘奉命討之",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "003",
+     "quote": "鮮卑力微遣子來獻"
+    },
+    {
+     "book": "js",
+     "vol": "003",
+     "quote": "使征北大將軍衛瓘討鮮卑力微"
+    }
+   ],
+   "rid": "r1862"
+  },
+  {
+   "name_zh": "馬循",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "003"
+    }
+   ],
+   "summary_zh": "西域戊己校尉，兩破鮮卑，斬首四千餘級",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "003",
+     "quote": "西域戊己校尉馬循討叛鮮卑，破之，斬其渠帥"
+    },
+    {
+     "book": "js",
+     "vol": "003",
+     "quote": "鮮卑阿羅多等寇邊，西域戊己校尉馬循討之，斬首四千餘級"
+    }
+   ],
+   "rid": "r1863"
+  },
+  {
+   "name_zh": "令狐豐",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "003"
+    }
+   ],
+   "summary_zh": "議郎，廢梁澄自領敦煌郡事，割據一方",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "003",
+     "quote": "議郎令狐豐廢澄，自領郡事"
+    }
+   ],
+   "rid": "r1864"
+  },
+  {
+   "name_zh": "令狐宏",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "003"
+    }
+   ],
+   "summary_zh": "令狐豐之弟，繼兄據敦煌，為楊欣所斬",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "003",
+     "quote": "豐死，弟宏代之。至是，涼州刺史楊欣斬宏，傳首洛陽"
+    }
+   ],
+   "rid": "r1865"
+  },
+  {
+   "name_zh": "皇甫晏",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "003"
+    }
+   ],
+   "summary_zh": "益州刺史，遭牙門張弘誣以謀反而殺",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "003",
+     "quote": "益州牙門張弘誣其刺史皇甫晏反，殺之，傳首京師"
+    }
+   ],
+   "rid": "r1866"
+  },
+  {
+   "name_zh": "張弘",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "003"
+    },
+    {
+     "book": "js",
+     "vol": "042"
+    }
+   ],
+   "summary_zh": "益州牙門，誣殺刺史皇甫晏，為王濬所誅",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "003",
+     "quote": "益州牙門張弘誣其刺史皇甫晏反，殺之，傳首京師"
+    },
+    {
+     "book": "js",
+     "vol": "042",
+     "quote": "濬設方略，悉誅弘等，以勳封關內侯"
+    }
+   ],
+   "rid": "r1867"
+  },
+  {
+   "name_zh": "皇甫陶",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "003"
+    }
+   ],
+   "summary_zh": "散騎常侍，與傅玄掌諫職，敢與晉武帝爭辯",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "003",
+     "quote": "散騎常侍皇甫陶、傅玄領諫官，上書諫諍"
+    },
+    {
+     "book": "js",
+     "vol": "003",
+     "quote": "帝與右將軍皇甫陶論事，陶與帝爭言"
+    }
+   ],
+   "rid": "r1868"
+  },
+  {
+   "name_zh": "楊肇",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "003"
+    },
+    {
+     "book": "js",
+     "vol": "034"
+    },
+    {
+     "book": "sgz",
+     "vol": "058"
+    }
+   ],
+   "summary_zh": "荊州刺史，迎步闡攻陸抗，兵敗免為庶人",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "003",
+     "quote": "荊州刺史楊肇迎闡於西陵"
+    },
+    {
+     "book": "js",
+     "vol": "034",
+     "quote": "乃遣楊肇偏軍入險，兵少糧懸，軍人挫衄"
+    },
+    {
+     "book": "sgz",
+     "vol": "058",
+     "quote": "荊州刺史楊肇至西陵"
+    }
+   ],
+   "rid": "r1869"
+  },
+  {
+   "name_zh": "徐胤",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "034"
+    },
+    {
+     "book": "js",
+     "vol": "003"
+    },
+    {
+     "book": "sgz",
+     "vol": "058"
+    }
+   ],
+   "summary_zh": "羊祜軍司，持棨攔夜出；擊建平以救步闡",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "034",
+     "quote": "軍司徐胤執棨當營門曰：「將軍都督萬里，安可輕脫"
+    },
+    {
+     "book": "js",
+     "vol": "003",
+     "quote": "巴東監軍徐胤擊建平以救闡"
+    },
+    {
+     "book": "sgz",
+     "vol": "058",
+     "quote": "晉巴東監軍徐胤率水軍詣建平"
+    }
+   ],
+   "rid": "r1870"
+  },
+  {
+   "name_zh": "應綽",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "003"
+    }
+   ],
+   "summary_zh": "揚州刺史，伐吳皖城，斬首五千，焚穀百八十萬斛",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "003",
+     "quote": "揚州刺史應綽伐吳皖城，斬首五千級，焚穀米百八十萬斛"
+    }
+   ],
+   "rid": "r1871"
+  },
+  {
+   "name_zh": "郭欽",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "謀士"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "097"
+    }
+   ],
+   "summary_zh": "侍御史，平吳之際上疏請徙塞內胡人",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "097",
+     "quote": "侍御史西河郭欽上疏曰"
+    },
+    {
+     "book": "js",
+     "vol": "097",
+     "quote": "裔不亂華，漸徙平陽、弘農、魏郡、京兆、上党雜胡"
+    }
+   ],
+   "rid": "r1872"
+  },
+  {
+   "name_zh": "郭廙",
+   "same_name": false,
+   "aliases": [
+    "郭暠"
+   ],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "003"
+    },
+    {
+     "book": "js",
+     "vol": "033"
+    }
+   ],
+   "summary_zh": "鄴奚官督，直諫擢縣令；卷三十三郭暠理石苞，疑為同一人",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "003",
+     "quote": "鄴奚官督郭廙上疏陳五事以諫，言甚切直，擢爲屯留令"
+    },
+    {
+     "book": "js",
+     "vol": "033",
+     "quote": "時鄴奚官督郭暠上書理苞"
+    }
+   ],
+   "rid": "r1873"
+  },
+  {
+   "name_zh": "孫鑠",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "巨鄴",
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "謀士",
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "033"
+    }
+   ],
+   "summary_zh": "石苞掾，得密報馳赴壽春畫計，救石苞免禍",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "033",
+     "quote": "孫鑠字巨鄴，河內懷人也"
+    },
+    {
+     "book": "js",
+     "vol": "033",
+     "quote": "鑠即出，即馳詣壽春，爲苞畫計，苞賴而獲免"
+    }
+   ],
+   "rid": "r1874"
+  },
+  {
+   "name_zh": "袁毅",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "043"
+    },
+    {
+     "book": "sgz",
+     "vol": "013"
+    }
+   ],
+   "summary_zh": "鬲令，廣行賄賂公卿，事發興大獄",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "043",
+     "quote": "陳郡袁毅嘗為鬲令，貪濁而賂遺公卿，以求虛譽"
+    },
+    {
+     "book": "sgz",
+     "vol": "013",
+     "quote": "知其貪財，不受。毅竟以黷貨而敗"
+    }
+   ],
+   "rid": "r1875"
+  },
+  {
+   "name_zh": "徐劭",
+   "same_name": false,
+   "aliases": [
+    "徐紹",
+    "符劭"
+   ],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "東吳→曹魏",
+   "roles": [
+    "外交"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "002"
+    },
+    {
+     "book": "sgz",
+     "vol": "004"
+    },
+    {
+     "book": "js",
+     "vol": "056"
+    }
+   ],
+   "summary_zh": "吳降人，相國參軍，奉使勸諭孫皓",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "002",
+     "quote": "奏遣吳人相國參軍徐劭、散騎常侍水曹屬孫彧使吳"
+    },
+    {
+     "book": "sgz",
+     "vol": "004",
+     "quote": "紹本偽南陵督，才質開壯"
+    },
+    {
+     "book": "js",
+     "vol": "056",
+     "quote": "文帝遣符劭、孫郁使吳"
+    }
+   ],
+   "rid": "r1876"
+  },
+  {
+   "name_zh": "孫彧",
+   "same_name": false,
+   "aliases": [
+    "孫郁"
+   ],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "東吳→曹魏",
+   "roles": [
+    "外交"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "002"
+    },
+    {
+     "book": "sgz",
+     "vol": "004"
+    },
+    {
+     "book": "js",
+     "vol": "056"
+    }
+   ],
+   "summary_zh": "吳降人，與徐劭同使東吳，諭以平蜀之事",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "002",
+     "quote": "奏遣吳人相國參軍徐劭、散騎常侍水曹屬孫彧使吳"
+    },
+    {
+     "book": "sgz",
+     "vol": "004",
+     "quote": "彧，孫權支屬，忠良見事"
+    },
+    {
+     "book": "js",
+     "vol": "056",
+     "quote": "文帝遣符劭、孫郁使吳"
+    }
+   ],
+   "rid": "r1877"
+  },
+  {
+   "name_zh": "李昭",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "曹魏",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "002"
+    },
+    {
+     "book": "sgz",
+     "vol": "004"
+    }
+   ],
+   "summary_zh": "冗從僕射，曹髦命其發甲陵雲臺討司馬昭",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "002",
+     "quote": "使冗從僕射李昭等發甲於陵雲臺"
+    },
+    {
+     "book": "sgz",
+     "vol": "004",
+     "quote": "帝自將宂從僕射李昭、黃門從官焦伯等下陵雲臺"
+    }
+   ],
+   "rid": "r1878"
+  },
+  {
+   "name_zh": "嚴世",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "曹魏",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "001"
+    }
+   ],
+   "summary_zh": "曹爽帳下督，高平陵時登樓引弩欲射司馬懿",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "001",
+     "quote": "爽帳下督嚴世上樓，引弩將射帝"
+    }
+   ],
+   "rid": "r1879"
+  },
+  {
+   "name_zh": "孫謙",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "曹魏",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "001"
+    },
+    {
+     "book": "sgz",
+     "vol": "009"
+    }
+   ],
+   "summary_zh": "曹爽部下，三次拉住嚴世，使司馬懿得過",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "001",
+     "quote": "孫謙止之曰：「事未可知。」三注三止，皆引其肘不得發"
+    },
+    {
+     "book": "sgz",
+     "vol": "009",
+     "quote": "將孫謙在後牽止之曰：「天下事未可知"
+    }
+   ],
+   "rid": "r1880"
+  },
+  {
+   "name_zh": "王建",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "遼東公孫氏",
+   "roles": [
+    "外交",
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "001"
+    }
+   ],
+   "summary_zh": "公孫淵相國，奉命乞降，為司馬懿所斬",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "001",
+     "quote": "乃使其所署相國王建、御史大夫柳甫乞降，請解圍面縛"
+    }
+   ],
+   "rid": "r1881"
+  },
+  {
+   "name_zh": "柳甫",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "遼東公孫氏",
+   "roles": [
+    "外交",
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "001"
+    }
+   ],
+   "summary_zh": "公孫淵御史大夫，奉命乞降，為司馬懿所斬",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "001",
+     "quote": "乃使其所署相國王建、御史大夫柳甫乞降，請解圍面縛"
+    }
+   ],
+   "rid": "r1882"
+  },
+  {
+   "name_zh": "張霸",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "東吳",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "001"
+    },
+    {
+     "book": "sgz",
+     "vol": "003"
+    }
+   ],
+   "summary_zh": "吳將，與諸葛瑾攻襄陽，為司馬懿所斬",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "001",
+     "quote": "遣其將諸葛瑾、張霸并攻襄陽，帝督諸軍討權，走之。進擊，敗瑾，斬霸"
+    },
+    {
+     "book": "sgz",
+     "vol": "003",
+     "quote": "吳將諸葛瑾、張霸等寇襄陽，撫軍大將軍司馬宣王討破之，斬霸"
+    }
+   ],
+   "rid": "r1883"
+  },
+  {
+   "name_zh": "姚靜",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "蜀漢→曹魏",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "001"
+    }
+   ],
+   "summary_zh": "蜀將，率部屬七千餘人降司馬懿",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "001",
+     "quote": "蜀將姚靜、鄭他等帥其屬七千餘人來降"
+    }
+   ],
+   "rid": "r1884"
+  },
+  {
+   "name_zh": "鄭他",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "蜀漢→曹魏",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "001"
+    }
+   ],
+   "summary_zh": "蜀將，與姚靜率部屬七千餘人降司馬懿",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "001",
+     "quote": "蜀將姚靜、鄭他等帥其屬七千餘人來降"
+    }
+   ],
+   "rid": "r1885"
+  },
+  {
+   "name_zh": "王林",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "蜀漢",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "002"
+    }
+   ],
+   "summary_zh": "蜀將，興勢之役夜襲司馬昭營，不成而退",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "002",
+     "quote": "蜀將王林夜襲帝營，帝堅臥不動。林退"
+    }
+   ],
+   "rid": "r1886"
+  },
+  {
+   "name_zh": "蕭慎",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "東吳",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "002"
+    }
+   ],
+   "summary_zh": "吉陽督，寄書石苞詐降求迎，為司馬昭識破",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "002",
+     "quote": "吳吉陽督蕭慎以書詣鎮東將軍石苞偽降，求迎。帝知其詐"
+    }
+   ],
+   "rid": "r1887"
+  },
+  {
+   "name_zh": "陳尚",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "東吳",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "034"
+    }
+   ],
+   "summary_zh": "吳將，來犯晉境，為羊祜追斬，獲厚殯送還",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "034",
+     "quote": "吳將陳尚、潘景來寇，祜追斬之，美其死節而厚加殯斂"
+    }
+   ],
+   "rid": "r1888"
+  },
+  {
+   "name_zh": "潘景",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "東吳",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "034"
+    }
+   ],
+   "summary_zh": "吳將，來犯晉境，為羊祜追斬，獲厚殯送還",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "034",
+     "quote": "吳將陳尚、潘景來寇，祜追斬之，美其死節而厚加殯斂"
+    }
+   ],
+   "rid": "r1889"
+  },
+  {
+   "name_zh": "鄧香",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "東吳→西晉",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "034"
+    }
+   ],
+   "summary_zh": "吳將，掠夏口被生擒，感羊祜恩率部曲歸降",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "034",
+     "quote": "吳將鄧香掠夏口，祜募生縛香，既至，宥之。香感其恩甚，率部曲而降"
+    }
+   ],
+   "rid": "r1890"
+  },
+  {
+   "name_zh": "蔡珪",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "東吳",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "061"
+    }
+   ],
+   "summary_zh": "秣陵吳將，致書弟蔡敏，勸邊境守信勿襲互市",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "061",
+     "quote": "吳將蔡敏守於沔中，其兄珪為將在秣陵"
+    },
+    {
+     "book": "js",
+     "vol": "061",
+     "quote": "及渡江，求珪，得之，問其本"
+    }
+   ],
+   "rid": "r1891"
+  },
+  {
+   "name_zh": "蔡敏",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "東吳",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "061"
+    }
+   ],
+   "summary_zh": "吳將，守沔中，受兄蔡珪書戒勿襲奪互市",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "061",
+     "quote": "吳將蔡敏守於沔中，其兄珪為將在秣陵"
+    }
+   ],
+   "rid": "r1892"
+  },
+  {
+   "name_zh": "留憲",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "東吳",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "003"
+    },
+    {
+     "book": "js",
+     "vol": "042"
+    }
+   ],
+   "summary_zh": "西陵都督，城破被殺（卷三）；卷四十二作被王濬俘獲",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "003",
+     "quote": "殺西陵都督、鎮軍將軍留憲"
+    },
+    {
+     "book": "js",
+     "vol": "042",
+     "quote": "克吳西陵，獲其鎮南將軍留憲"
+    }
+   ],
+   "rid": "r1893"
+  },
+  {
+   "name_zh": "劉俊",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "東吳",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "057"
+    },
+    {
+     "book": "sgz",
+     "vol": "048"
+    }
+   ],
+   "summary_zh": "吳交州刺史，與修則攻交阯，兵敗被斬",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "057",
+     "quote": "破吳軍於古城，斬大都督修則、交州刺史劉俊"
+    },
+    {
+     "book": "sgz",
+     "vol": "048",
+     "quote": "遣交州刺史劉俊、前部督脩則等入擊交阯"
+    }
+   ],
+   "rid": "r1894"
+  },
+  {
+   "name_zh": "孫諝",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "東吳",
+   "roles": [
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "057"
+    },
+    {
+     "book": "sgz",
+     "vol": "048"
+    }
+   ],
+   "summary_zh": "交阯太守，貪暴失民心，為郡吏呂興所殺",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "057",
+     "quote": "交阯太守孫諝貪暴，為百姓所患"
+    },
+    {
+     "book": "sgz",
+     "vol": "048",
+     "quote": "交阯郡吏呂興等反，殺太守孫諝"
+    }
+   ],
+   "rid": "r1895"
+  },
+  {
+   "name_zh": "鄧荀",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "東吳",
+   "roles": [
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "057"
+    }
+   ],
+   "summary_zh": "吳察戰，擅調孔雀三千頭激起交阯之叛被殺",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "057",
+     "quote": "會察戰鄧荀至，擅調孔雀三千頭，遣送秣陵"
+    }
+   ],
+   "rid": "r1896"
+  },
+  {
+   "name_zh": "李統",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "東吳→西晉",
+   "roles": [
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "057"
+    }
+   ],
+   "summary_zh": "交阯功曹，殺附晉的太守呂興",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "057",
+     "quote": "尋為其功曹李統所殺"
+    }
+   ],
+   "rid": "r1897"
+  },
+  {
+   "name_zh": "董元",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "蜀漢→西晉",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "003"
+    },
+    {
+     "book": "js",
+     "vol": "057"
+    }
+   ],
+   "summary_zh": "晉九真太守，與陶璜戰，中計殺部將，兵敗身死",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "003",
+     "quote": "九真太守董元爲吳將虞氾所攻，軍敗，死之"
+    },
+    {
+     "book": "js",
+     "vol": "057",
+     "quote": "兵才接，元偽退，璜追之，伏兵果出"
+    }
+   ],
+   "rid": "r1898"
+  },
+  {
+   "name_zh": "解系",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "蜀漢→西晉",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "057"
+    }
+   ],
+   "summary_zh": "董元勇將，遭陶璜離間被殺；非解修之子",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "057",
+     "quote": "元有勇將解系同在城內，璜誘其弟象，使為書與系"
+    }
+   ],
+   "rid": "r1899"
+  },
+  {
+   "name_zh": "孟幹",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "蜀漢→西晉",
+   "roles": [
+    "統兵",
+    "謀士"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "057"
+    }
+   ],
+   "summary_zh": "交阯晉將，被俘以造弩計逃歸，陳伐吳之策",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "057",
+     "quote": "幹等志欲北歸，慮東徙轉遠，以吳人愛蜀側竹弩，言能作之"
+    },
+    {
+     "book": "js",
+     "vol": "057",
+     "quote": "幹陳伐吳之計，帝乃厚加賞賜，以為日南太守"
+    }
+   ],
+   "rid": "r1900"
+  },
+  {
+   "name_zh": "李松",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "蜀漢→西晉",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "057"
+    }
+   ],
+   "summary_zh": "交阯晉將，城陷被俘，留吳作弩，為孫皓所殺",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "057",
+     "quote": "孟幹、爨能、李松等至建鄴，皓將殺之"
+    },
+    {
+     "book": "js",
+     "vol": "057",
+     "quote": "後幹逃至京都，松、能為皓所殺"
+    }
+   ],
+   "rid": "r1901"
+  },
+  {
+   "name_zh": "爨能",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "蜀漢→西晉",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "057"
+    }
+   ],
+   "summary_zh": "南中大姓，交阯晉將，被俘後為孫皓所殺",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "057",
+     "quote": "孟幹、爨能、李松等至建鄴，皓將殺之"
+    },
+    {
+     "book": "js",
+     "vol": "057",
+     "quote": "後幹逃至京都，松、能為皓所殺"
+    }
+   ],
+   "rid": "r1902"
+  },
+  {
+   "name_zh": "李祚",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "治政",
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "057"
+    }
+   ],
+   "summary_zh": "九真功曹，保郡附晉，拒舅父勸降力守",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "057",
+     "quote": "九真郡功曹李祚保郡內附，璜遣將攻之，不克"
+    },
+    {
+     "book": "js",
+     "vol": "057",
+     "quote": "舅自吳將，祚自晉臣，唯力是視耳"
+    }
+   ],
+   "rid": "r1903"
+  },
+  {
+   "name_zh": "梁奇",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "扶嚴夷",
+   "roles": [
+    "統兵"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "057"
+    }
+   ],
+   "summary_zh": "扶嚴夷帥，受陶璜錦物，率萬餘人助攻交阯",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "057",
+     "quote": "遺扶嚴賊帥梁奇，奇將萬餘人助璜"
+    }
+   ],
+   "rid": "r1904"
+  },
+  {
+   "name_zh": "范熊",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "林邑",
+   "roles": [
+    "君主"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "097"
+    },
+    {
+     "book": "js",
+     "vol": "057"
+    }
+   ],
+   "summary_zh": "林邑王，以外孫繼立，屢攻交州邊境",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "097",
+     "quote": "其後王無嗣，外孫范熊代立"
+    },
+    {
+     "book": "js",
+     "vol": "057",
+     "quote": "夷帥范熊世為逋寇，自稱為王，數攻百姓"
+    }
+   ],
+   "rid": "r1905"
+  },
+  {
+   "name_zh": "范尋",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "M",
+   "faction": "扶南",
+   "roles": [
+    "君主"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "097"
+    }
+   ],
+   "summary_zh": "扶南王，泰始初遣使貢獻於晉",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "097",
+     "quote": "子孫不紹，其將範尋復世王扶南矣"
+    },
+    {
+     "book": "js",
+     "vol": "097",
+     "quote": "武帝泰始初，遣使貢獻"
+    }
+   ],
+   "rid": "r1906"
+  },
+  {
+   "name_zh": "陸喜",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "恭仲",
+   "gender": "M",
+   "faction": "東吳→西晉",
+   "roles": [
+    "學術"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "054"
+    },
+    {
+     "book": "js",
+     "vol": "057"
+    }
+   ],
+   "summary_zh": "陸瑁之子，吳吏部尚書，著西州清論品評吳士",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "054",
+     "quote": "喜字恭仲。父瑁，吳吏部尚書"
+    },
+    {
+     "book": "js",
+     "vol": "054",
+     "quote": "夫孫皓無道，肆其暴虐，若龍蛇其身，沈默其體"
+    },
+    {
+     "book": "js",
+     "vol": "057",
+     "quote": "道德名望，抗不及喜；立功立事，喜不及抗"
+    }
+   ],
+   "rid": "r1907"
+  },
+  {
+   "name_zh": "盛彥",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "翁子",
+   "gender": "M",
+   "faction": "東吳→西晉",
+   "roles": [
+    "學術",
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "088"
+    }
+   ],
+   "summary_zh": "吳中書侍郎，侍奉盲母至孝，母目復明",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "088",
+     "quote": "盛彥，字翁子，廣陵人也"
+    },
+    {
+     "book": "js",
+     "vol": "088",
+     "quote": "抱母慟哭，絕而復蘇。母目豁然即開"
+    }
+   ],
+   "rid": "r1908"
+  },
+  {
+   "name_zh": "夏方",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "文正",
+   "gender": "M",
+   "faction": "東吳→西晉",
+   "roles": [
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "088"
+    }
+   ],
+   "summary_zh": "負土葬親十三人，吳仁義都尉、五官中郎將",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "088",
+     "quote": "夏方，字文正，會稽永興人也"
+    },
+    {
+     "book": "js",
+     "vol": "088",
+     "quote": "吳時拜仁義都尉，累遷五官中郎將"
+    }
+   ],
+   "rid": "r1909"
+  },
+  {
+   "name_zh": "范平",
+   "same_name": false,
+   "aliases": [
+    "文貞先生"
+   ],
+   "courtesy_zh": "子安",
+   "gender": "M",
+   "faction": "東吳→西晉",
+   "roles": [
+    "學術",
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "091"
+    }
+   ],
+   "summary_zh": "吳臨海太守，孫皓初辭官歸里，教授儒學",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "091",
+     "quote": "范平，字子安，吳郡錢塘人也"
+    },
+    {
+     "book": "js",
+     "vol": "091",
+     "quote": "累遷臨海太守，政有異能。孫皓初，謝病還家"
+    }
+   ],
+   "rid": "r1910"
+  },
+  {
+   "name_zh": "陳邵",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "節良",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "學術"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "091"
+    }
+   ],
+   "summary_zh": "燕王師，撰周禮評，泰始中擢給事中",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "091",
+     "quote": "陳邵，字節良，東海襄賁人也"
+    },
+    {
+     "book": "js",
+     "vol": "091",
+     "quote": "撰《周禮評》，甚有條貫，行於世"
+    }
+   ],
+   "rid": "r1911"
+  },
+  {
+   "name_zh": "杜軫",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "超宗",
+   "gender": "M",
+   "faction": "蜀漢→西晉",
+   "roles": [
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "090"
+    }
+   ],
+   "summary_zh": "譙周弟子，鄧艾入成都時勸太守避位",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "090",
+     "quote": "杜軫，字超宗，蜀郡成都人也"
+    },
+    {
+     "book": "js",
+     "vol": "090",
+     "quote": "今大軍來征，必除舊佈新，明府宜避之，此全福之道也"
+    }
+   ],
+   "rid": "r1912"
+  },
+  {
+   "name_zh": "竇允",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "雅",
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "090"
+    }
+   ],
+   "summary_zh": "寒門出身，浩亹長勸農平役，泰始中詔褒清白",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "090",
+     "quote": "竇允，字雅，始平人也"
+    },
+    {
+     "book": "js",
+     "vol": "090",
+     "quote": "勤於為政，勸課田蠶，平均調役，百姓賴之"
+    }
+   ],
+   "rid": "r1913"
+  },
+  {
+   "name_zh": "王宏",
+   "same_name": true,
+   "aliases": [],
+   "courtesy_zh": "正宗",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "090"
+    },
+    {
+     "book": "js",
+     "vol": "003"
+    }
+   ],
+   "summary_zh": "王粲從孫，汲郡太守，督墾勸農；與漢末王宏同名",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "090",
+     "quote": "王宏，字正宗，高平人，魏侍中粲之從孫也"
+    },
+    {
+     "book": "js",
+     "vol": "003",
+     "quote": "以汲郡太守王宏有政績，賜穀千斛"
+    }
+   ],
+   "rid": "r1914"
+  },
+  {
+   "name_zh": "成公綏",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "子安",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "學術"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "092"
+    }
+   ],
+   "summary_zh": "少有俊才，辭賦甚麗，作天地賦",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "092",
+     "quote": "成公綏，字子安，東郡白馬人也"
+    },
+    {
+     "book": "js",
+     "vol": "092",
+     "quote": "少有俊才，詞賦甚麗，閑默自守，不求聞達"
+    }
+   ],
+   "rid": "r1915"
+  },
+  {
+   "name_zh": "趙至",
+   "same_name": false,
+   "aliases": [
+    "趙浚"
+   ],
+   "courtesy_zh": "景真",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "學術"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "092"
+    }
+   ],
+   "summary_zh": "兵家子，追隨嵇康，後遠走遼西，有縱橫才",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "092",
+     "quote": "趙至，字景真，代郡人也"
+    },
+    {
+     "book": "js",
+     "vol": "092",
+     "quote": "年十四，詣洛陽，遊太學，遇嵇康于學寫石經"
+    }
+   ],
+   "rid": "r1916"
+  },
+  {
+   "name_zh": "鄒湛",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "潤甫",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "學術",
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "092"
+    }
+   ],
+   "summary_zh": "征南從事中郎，為羊祜器重",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "092",
+     "quote": "鄒湛，字潤甫，南陽新野人也"
+    },
+    {
+     "book": "js",
+     "vol": "092",
+     "quote": "征南從事中郎，深為羊祜所器重"
+    }
+   ],
+   "rid": "r1917"
+  },
+  {
+   "name_zh": "棗據",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "道彥",
+   "gender": "M",
+   "faction": "曹魏→西晉",
+   "roles": [
+    "學術",
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "092"
+    }
+   ],
+   "summary_zh": "貌美善文，隨賈充伐吳為從事中郎",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "092",
+     "quote": "棗據，字道彥，潁川長社人也"
+    },
+    {
+     "book": "js",
+     "vol": "092",
+     "quote": "賈充伐吳，請為從事中郎"
+    }
+   ],
+   "rid": "r1918"
+  },
+  {
+   "name_zh": "范粲",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "承明",
+   "gender": "M",
+   "faction": "曹魏",
+   "roles": [
+    "治政"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "094"
+    }
+   ],
+   "summary_zh": "武威太守，曹芳被廢後佯狂不言三十六年",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "094",
+     "quote": "范粲，字承明，陳留外黃人"
+    },
+    {
+     "book": "js",
+     "vol": "094",
+     "quote": "粲因陽狂不言，寢所乘車，足不履地"
+    }
+   ],
+   "rid": "r1919"
+  },
+  {
+   "name_zh": "朱沖",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "巨容",
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "學術"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "094"
+    }
+   ],
+   "summary_zh": "南安隱士，還犢化鄉里，羌戎敬之若君",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "094",
+     "quote": "朱沖，字巨容，南安人也"
+    },
+    {
+     "book": "js",
+     "vol": "094",
+     "quote": "沖居近夷俗，羌戎奉之若君"
+    }
+   ],
+   "rid": "r1920"
+  },
+  {
+   "name_zh": "夏統",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "仲御",
+   "gender": "M",
+   "faction": "東吳→西晉",
+   "roles": [
+    "其他"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "094"
+    }
+   ],
+   "summary_zh": "會稽隱士，孝養老母，不肯出仕",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "094",
+     "quote": "夏統，字仲御，會稽永興人也"
+    },
+    {
+     "book": "js",
+     "vol": "094",
+     "quote": "幼孤貧，養親以孝聞，睦于兄弟"
+    }
+   ],
+   "rid": "r1921"
+  },
+  {
+   "name_zh": "陳訓",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "道元",
+   "gender": "M",
+   "faction": "東吳→西晉",
+   "roles": [
+    "方術"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "095"
+    }
+   ],
+   "summary_zh": "歷陽術士，善風角，孫皓問青蓋入洛，私斷必亡",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "095",
+     "quote": "陳訓，字道元，曆陽人"
+    },
+    {
+     "book": "js",
+     "vol": "095",
+     "quote": "青蓋入洛，將有輿櫬銜璧之事，非吉祥也"
+    }
+   ],
+   "rid": "r1922"
+  },
+  {
+   "name_zh": "韓壽",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": "德真",
+   "gender": "M",
+   "faction": "西晉",
+   "roles": [
+    "治政"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "js",
+     "vol": "040"
+    }
+   ],
+   "summary_zh": "韓暨曾孫，賈充掾，貌美，與賈午逾牆相會",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "040",
+     "quote": "父韓壽，字德真，南陽堵陽人，魏司徒暨曾孫"
+    },
+    {
+     "book": "js",
+     "vol": "040",
+     "quote": "壽勁捷過人，逾垣而至，家中莫知"
+    }
+   ],
+   "rid": "r1923"
+  },
+  {
+   "name_zh": "曹憲",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "東漢",
+   "roles": [
+    "女性"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "hhs",
+     "vol": "010b"
+    }
+   ],
+   "summary_zh": "曹操之女，獻帝夫人",
+   "cites": [
+    {
+     "book": "hhs",
+     "vol": "010b",
+     "quote": "建安十八年，操進三女憲、節、華爲夫人"
+    }
+   ],
+   "rid": "r1924"
+  },
+  {
+   "name_zh": "曹華",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "東漢",
+   "roles": [
+    "女性"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "hhs",
+     "vol": "010b"
+    }
+   ],
+   "summary_zh": "曹操之女，獻帝夫人",
+   "cites": [
+    {
+     "book": "hhs",
+     "vol": "010b",
+     "quote": "建安十八年，操進三女憲、節、華爲夫人"
+    }
+   ],
+   "rid": "r1925"
+  },
+  {
+   "name_zh": "金鄉公主",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "曹魏",
+   "roles": [
+    "女性"
+   ],
+   "tier": "B",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "sgz",
+     "vol": "009"
+    }
+   ],
+   "summary_zh": "何晏之妻，生母史料說法不同",
+   "cites": [
+    {
+     "book": "sgz",
+     "vol": "009",
+     "quote": "晏婦金鄉公主，即晏同母妹。"
+    },
+    {
+     "book": "sgz",
+     "vol": "009",
+     "quote": "案〈諸王公傳〉，沛王出自杜夫人所生。晏母姓尹，公主若與沛王同生，焉得言與晏同母？"
+    }
+   ],
+   "rid": "r1926"
+  },
+  {
+   "name_zh": "董白",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "群雄",
+   "roles": [
+    "女性"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "sgz",
+     "vol": "006"
+    }
+   ],
+   "summary_zh": "董卓孫女，封渭陽君",
+   "cites": [
+    {
+     "book": "sgz",
+     "vol": "006",
+     "quote": "孫女名白，時尚未笄，封爲渭陽君。"
+    }
+   ],
+   "rid": "r1927"
+  },
+  {
+   "name_zh": "袁夫人",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "東吳",
+   "roles": [
+    "女性"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "sgz",
+     "vol": "050"
+    }
+   ],
+   "summary_zh": "袁術之女，孫權夫人，有節行",
+   "cites": [
+    {
+     "book": "sgz",
+     "vol": "050",
+     "quote": "袁夫人者，袁術女也，有節行而無子。"
+    }
+   ],
+   "rid": "r1928"
+  },
+  {
+   "name_zh": "夏侯氏",
+   "same_name": false,
+   "aliases": [
+    "張飛妻"
+   ],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "蜀漢",
+   "roles": [
+    "女性"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "sgz",
+     "vol": "009"
+    }
+   ],
+   "summary_zh": "夏侯霸從妹，張飛之妻",
+   "cites": [
+    {
+     "book": "sgz",
+     "vol": "009",
+     "quote": "飛知其良家女，遂以爲妻，產息女，爲劉禪皇后。"
+    }
+   ],
+   "rid": "r1929"
+  },
+  {
+   "name_zh": "王美人",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "東漢",
+   "roles": [
+    "女性"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "hhs",
+     "vol": "010b"
+    }
+   ],
+   "summary_zh": "獻帝生母，被何皇后毒殺",
+   "cites": [
+    {
+     "book": "hhs",
+     "vol": "010b",
+     "quote": "生皇子恊，后遂酖殺美人。"
+    }
+   ],
+   "rid": "r1930"
+  },
+  {
+   "name_zh": "雲英",
+   "same_name": false,
+   "aliases": [],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "東漢",
+   "roles": [
+    "女性"
+   ],
+   "tier": "C",
+   "historicity": "演義虛構",
+   "sources": [
+    {
+     "book": "yy",
+     "vol": "023"
+    }
+   ],
+   "summary_zh": "董承侍妾，衣帶詔洩密起因",
+   "cites": [
+    {
+     "book": "yy",
+     "vol": "023",
+     "quote": "秦慶童同侍妾雲英在暗處私語"
+    }
+   ],
+   "rid": "r1931"
+  },
+  {
+   "name_zh": "關氏",
+   "same_name": false,
+   "aliases": [
+    "關羽之女"
+   ],
+   "courtesy_zh": null,
+   "gender": "F",
+   "faction": "蜀漢",
+   "roles": [
+    "女性"
+   ],
+   "tier": "C",
+   "historicity": "正史",
+   "sources": [
+    {
+     "book": "sgz",
+     "vol": "036"
+    },
+    {
+     "book": "yy",
+     "vol": "073"
+    }
+   ],
+   "summary_zh": "孫權替子求親，關羽不許",
+   "cites": [
+    {
+     "book": "sgz",
+     "vol": "036",
+     "quote": "權遣使為子索羽女，羽罵辱其使，不許婚，權大怒"
+    },
+    {
+     "book": "yy",
+     "vol": "073",
+     "quote": "吾虎女安肯嫁犬子乎"
+    }
+   ],
+   "rid": "r1932"
   }
  ]
 }

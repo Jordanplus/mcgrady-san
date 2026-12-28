@@ -1,0 +1,1585 @@
+{
+ "merge": [
+  {
+   "keep_rid": "r0679",
+   "drop_rids": [
+    "r0713"
+   ],
+   "evidence": {
+    "note": "《三國志》寫「大橋」，《演義》寫「大喬」，都是嫁孫策的橋公長女。保留通行名「大喬」，別名加「大橋」。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "054",
+      "layer": "正文",
+      "quote": "時得橋公兩女，皆國色也。策自納大橋，瑜納小橋。"
+     },
+     {
+      "book": "yy",
+      "vol": "044",
+      "layer": "演義",
+      "quote": "大喬是孫伯符將軍主婦，小喬乃瑜之妻也。"
+     }
+    ]
+   }
+  },
+  {
+   "keep_rid": "r0717",
+   "drop_rids": [
+    "r0714"
+   ],
+   "evidence": {
+    "note": "同上，都是嫁周瑜的橋公次女。保留「小喬」，別名加「小橋」。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "054",
+      "layer": "正文",
+      "quote": "策自納大橋，瑜納小橋。"
+     },
+     {
+      "book": "yy",
+      "vol": "044",
+      "layer": "演義",
+      "quote": "久聞江東喬公有二女，長曰大喬，次曰小喬"
+     }
+    ]
+   }
+  },
+  {
+   "keep_rid": "r0620",
+   "drop_rids": [
+    "r0618"
+   ],
+   "evidence": {
+    "note": "都是後主劉禪的生母。本傳題作甘皇后，〈趙雲傳〉同一件長坂的事稱甘夫人，並說明就是後主母。皇后是死後追諡，保留「甘夫人」，別名加「甘皇后、昭烈皇后」。r0618 的 summary 與出處要併過來。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "034",
+      "layer": "正文",
+      "quote": "先主甘皇后，沛人也。先主臨豫州，住小沛，納以為妾。"
+     },
+     {
+      "book": "sgz",
+      "vol": "034",
+      "layer": "正文",
+      "quote": "隨先主於荊州，產後主。"
+     },
+     {
+      "book": "sgz",
+      "vol": "036",
+      "layer": "正文",
+      "quote": "保護甘夫人，即後主母也，皆得免難。"
+     }
+    ]
+   }
+  },
+  {
+   "keep_rid": "r0309",
+   "drop_rids": [
+    "r0703"
+   ],
+   "evidence": {
+    "note": "魯班嫁全琮，所以稱全公主，是同一人。r0703 自己的引文就是「長曰魯班」。保留「孫魯班」，別名加「全公主、大虎」。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "050",
+      "layer": "正文",
+      "quote": "長曰魯班，字大虎，前配周瑜子循，後配全琮。"
+     }
+    ]
+   }
+  },
+  {
+   "keep_rid": "r0938",
+   "drop_rids": [
+    "r1699"
+   ],
+   "evidence": {
+    "note": "新找到的重複。《三國志》裴注沒寫姓氏的「布妻」勸呂布不要出城，《演義》把同一段話給了「嚴氏」，兩處都有「妾昔在長安……賴得龐舒私藏妾身」。做法應比照張濟妻與鄒氏（r0970 只登一筆）。建議合併後顯示「嚴氏」，別名「呂布妻」，historicity 用「正史有人、事蹟多出演義」，並註明姓氏出自演義。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "007",
+      "layer": "裴注",
+      "quote": "妾昔在長安，已爲將軍所棄，賴得龐舒私藏妾身耳，今不須顧妾也。"
+     },
+     {
+      "book": "yy",
+      "vol": "019",
+      "layer": "演義",
+      "quote": "妾昔在長安，已為將軍所棄，幸賴龐舒私藏妾身"
+     },
+     {
+      "book": "yy",
+      "vol": "016",
+      "layer": "演義",
+      "quote": "先娶嚴氏為正妻，後娶貂蟬為妾"
+     }
+    ]
+   }
+  }
+ ],
+ "game_map": [
+  {
+   "game_id": "lady_gan",
+   "game_name": "甘夫人",
+   "rid": "r0620",
+   "status": "對應",
+   "historical_name": "甘夫人、甘皇后",
+   "evidence": {
+    "note": "r0618 併入此筆。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "034",
+      "layer": "正文",
+      "quote": "先主甘皇后，沛人也。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "lady_bian",
+   "game_name": "卞夫人",
+   "rid": "r0081",
+   "status": "對應",
+   "historical_name": "卞皇后",
+   "evidence": {
+    "note": "",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "005",
+      "layer": "正文",
+      "quote": "武宣卞皇后，琅邪開陽人，文帝母也。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "da_qiao",
+   "game_name": "大喬",
+   "rid": "r0679",
+   "status": "對應",
+   "historical_name": "大橋",
+   "evidence": {
+    "note": "正史作「大橋」，沒有個人名字；r0713 併入此筆。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "054",
+      "layer": "正文",
+      "quote": "策自納大橋，瑜納小橋。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "xiao_qiao",
+   "game_name": "小喬",
+   "rid": "r0717",
+   "status": "對應",
+   "historical_name": "小橋",
+   "evidence": {
+    "note": "正史作「小橋」；r0714 併入此筆。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "054",
+      "layer": "正文",
+      "quote": "策自納大橋，瑜納小橋。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "diao_chan",
+   "game_name": "貂蟬",
+   "rid": "r0064",
+   "status": "對應",
+   "historical_name": "（正史只有董卓的無名侍婢）",
+   "evidence": {
+    "note": "人物是演義虛構，名冊已登。",
+    "cites": [
+     {
+      "book": "yy",
+      "vol": "008",
+      "layer": "演義",
+      "quote": "貂蟬曰：「妾許大人萬死不辭，望即獻妾與彼"
+     },
+     {
+      "book": "hhs",
+      "vol": "075",
+      "layer": "正文",
+      "quote": "卓又使布守中閤，而私與傅婢情通，益不自安。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "sun_shangxiang",
+   "game_name": "孫尚香",
+   "rid": "r0250",
+   "status": "對應",
+   "historical_name": "孫夫人",
+   "evidence": {
+    "note": "史書只稱孫夫人、孫權之妹。《演義》第七回說女名「仁」，正史裡「仁」是庶子孫朗的別名。「尚香」在三部史書和《演義》裡都查不到，是後來戲曲的名字；PRINCESSES_REGISTRY 的總表寫成「演義公有領域通行名」，要改成戲曲。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "037",
+      "layer": "正文",
+      "quote": "孫權以妹妻先主，妹才捷剛猛，有諸兄之風，侍婢百餘人，皆親執刀侍立"
+     },
+     {
+      "book": "yy",
+      "vol": "007",
+      "layer": "演義",
+      "quote": "亦生一子一女：子名朗，字早安；女名仁。"
+     },
+     {
+      "book": "sgz",
+      "vol": "046",
+      "layer": "裴注",
+      "quote": "少子朗，庶生也，一名仁。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "huang_yueying",
+   "game_name": "黃月英",
+   "rid": "r0621",
+   "status": "對應",
+   "historical_name": "黃承彥之女（演義稱黃氏）",
+   "evidence": {
+    "note": "史書沒有名字，「月英」在四部文字檔都查不到，是後起的民間名字。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "035",
+      "layer": "裴注",
+      "quote": "身有醜女，黃頭黑色，而才堪相配。"
+     },
+     {
+      "book": "yy",
+      "vol": "117",
+      "layer": "演義",
+      "quote": "其母黃氏，即黃承彥之女也。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "lady_zhen",
+   "game_name": "甄姬",
+   "rid": "r0008",
+   "status": "對應",
+   "historical_name": "甄氏、甄皇后",
+   "evidence": {
+    "note": "史書稱甄皇后，不載名字；「甄姬」是後來的稱呼。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "005",
+      "layer": "正文",
+      "quote": "文昭甄皇后，中山無極人，明帝母，漢太保甄邯後也"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "cai_wenji",
+   "game_name": "蔡文姬",
+   "rid": "r0384",
+   "status": "對應",
+   "historical_name": "蔡琰，字文姬",
+   "evidence": {
+    "note": "",
+    "cites": [
+     {
+      "book": "hhs",
+      "vol": "084",
+      "layer": "正文",
+      "quote": "陳留董祀妻者，同郡蔡邕之女也，名琰，字文姬。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "bu_lianshi",
+   "game_name": "步練師",
+   "rid": "r0699",
+   "status": "對應",
+   "historical_name": "步夫人",
+   "evidence": {
+    "note": "《三國志》沒有名字。「諱練師」出自唐代許嵩《建康實錄》卷二（維基文庫本已核對，不在本專案文字檔內）。遊戲標 A_named（正史明確記載本名）不正確。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "050",
+      "layer": "正文",
+      "quote": "吳主權步夫人，臨淮淮陰人也。與丞相騭同族。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "pan_shu",
+   "game_name": "潘淑",
+   "rid": "r0700",
+   "status": "對應",
+   "historical_name": "潘夫人",
+   "evidence": {
+    "note": "《三國志》沒有名字。名「淑」出自《建康實錄》卷二，維基文庫本作「后謹淑，會稽句章人」，維基百科引四庫本作「諱淑」，字有異文。遊戲標 A_named 不正確。城池 kuaiji 有依據，FAMOUS_BEAUTIES_REGISTRY 說「具體郡縣失載」是錯的，本傳寫明會稽句章。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "050",
+      "layer": "正文",
+      "quote": "吳主權潘夫人，會稽句章人也。父為吏，坐法死。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "lady_xu_kuaiji",
+   "game_name": "徐氏",
+   "rid": "r0707",
+   "status": "對應",
+   "historical_name": "孫翊妻徐氏",
+   "evidence": {
+    "note": "遊戲說她是「會稽豪族徐氏之女」，本專案的文字檔裡查不到這個出身。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "051",
+      "layer": "裴注",
+      "quote": "翊以妻徐氏颇晓卜"
+     },
+     {
+      "book": "sgz",
+      "vol": "051",
+      "layer": "裴注",
+      "quote": "徐便大呼：“二君可起！”高、婴俱出，共得杀览"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "lady_du",
+   "game_name": "杜夫人",
+   "rid": "r0422",
+   "status": "對應",
+   "historical_name": "杜氏、杜夫人",
+   "evidence": {
+    "note": "",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "003",
+      "layer": "裴注",
+      "quote": "其前妻杜氏留下邳。"
+     },
+     {
+      "book": "sgz",
+      "vol": "020",
+      "layer": "正文",
+      "quote": "杜夫人生沛穆王林、中山恭王衮"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "lady_zou",
+   "game_name": "鄒氏",
+   "rid": "r0970",
+   "status": "對應",
+   "historical_name": "張濟妻",
+   "evidence": {
+    "note": "正史沒有姓氏，「鄒」出自《演義》。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "008",
+      "layer": "正文",
+      "quote": "太祖納濟妻，繡恨之。"
+     },
+     {
+      "book": "yy",
+      "vol": "016",
+      "layer": "演義",
+      "quote": "妾乃張濟之妻鄒氏也。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "lady_fan",
+   "game_name": "樊氏",
+   "rid": "r1324",
+   "status": "對應",
+   "historical_name": "樊氏",
+   "evidence": {
+    "note": "",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "036",
+      "layer": "裴注",
+      "quote": "範寡嫂曰樊氏，有國色，範欲以配雲。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "guo_nvwang",
+   "game_name": "郭女王",
+   "rid": "r0082",
+   "status": "對應",
+   "historical_name": "郭皇后，字女王",
+   "evidence": {
+    "note": "「女王」在史書裡是字，不是名。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "005",
+      "layer": "正文",
+      "quote": "此乃吾女中王也。」遂以女王為字。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "wang_yi",
+   "game_name": "王異",
+   "rid": "r0211",
+   "status": "對應",
+   "historical_name": "趙昂妻異，王氏女",
+   "evidence": {
+    "note": "",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "025",
+      "layer": "裴注",
+      "quote": "趙昂妻異者，故益州刺史天水趙偉璋妻，王氏女也。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "xin_xianying",
+   "game_name": "辛憲英",
+   "rid": "r0209",
+   "status": "對應",
+   "historical_name": "辛氏，字憲英",
+   "evidence": {
+    "note": "",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "096",
+      "layer": "正文",
+      "quote": "羊耽妻辛氏，字憲英，隴西人，魏侍中毗之女也。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "zhang_chunhua",
+   "game_name": "張春華",
+   "rid": null,
+   "status": "名冊漏收",
+   "historical_name": "張皇后，諱春華",
+   "evidence": {
+    "note": "《晉書》有本傳，名冊沒有。",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "031",
+      "layer": "正文",
+      "quote": "宣穆張皇后諱春華，河內平皋人也。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "wang_yuanji",
+   "game_name": "王元姬",
+   "rid": null,
+   "status": "名冊漏收",
+   "historical_name": "王皇后，諱元姬",
+   "evidence": {
+    "note": "《晉書》有本傳，名冊沒有。",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "031",
+      "layer": "正文",
+      "quote": "文明王皇后諱元姬，東海郯人也。父肅，魏中領軍、蘭陵侯。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "lady_mi",
+   "game_name": "糜夫人",
+   "rid": "r0633",
+   "status": "對應",
+   "historical_name": "麋竺之妹",
+   "evidence": {
+    "note": "",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "038",
+      "layer": "正文",
+      "quote": "竺于是進妹于先主為夫人，奴客二千"
+     },
+     {
+      "book": "yy",
+      "vol": "022",
+      "layer": "演義",
+      "quote": "糜夫人乃糜竺之妹也。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "wu_xian",
+   "game_name": "吳莧",
+   "rid": "r0619",
+   "status": "對應",
+   "historical_name": "吳氏、穆皇后",
+   "evidence": {
+    "note": "《三國志》和《華陽國志》卷六都只寫吳氏，沒有名字；「莧」的原始出處沒有查到，查清楚之前不宜標 A_named。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "034",
+      "layer": "正文",
+      "quote": "先主穆皇后，陳留人也。兄吳壹"
+     },
+     {
+      "book": "sgz",
+      "vol": "032",
+      "layer": "正文",
+      "quote": "五月，立皇后吳氏，子禪為皇太子。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "xiahou_hui",
+   "game_name": "夏侯徽",
+   "rid": null,
+   "status": "名冊漏收",
+   "historical_name": "夏侯皇后，諱徽，字媛容",
+   "evidence": {
+    "note": "《晉書》有本傳，名冊沒有。",
+    "cites": [
+     {
+      "book": "js",
+      "vol": "031",
+      "layer": "正文",
+      "quote": "景懷夏侯皇后諱徽，字媛容，沛國譙人也。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "lady_zhurong",
+   "game_name": "祝融夫人",
+   "rid": "r0388",
+   "status": "對應",
+   "historical_name": "（演義人物）",
+   "evidence": {
+    "note": "演義虛構，名冊已登。",
+    "cites": [
+     {
+      "book": "yy",
+      "vol": "090",
+      "layer": "演義",
+      "quote": "獲視之，乃妻祝融夫人也。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "princess_qinghe",
+   "game_name": "清河長公主",
+   "rid": "r0992",
+   "status": "對應",
+   "historical_name": "清河公主、清河長公主",
+   "evidence": {
+    "note": "",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "005",
+      "layer": "裴注",
+      "quote": "又劉夫人生子脩及清河長公主。"
+     },
+     {
+      "book": "sgz",
+      "vol": "009",
+      "layer": "正文",
+      "quote": "太祖以女妻楙，即清河公主也。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "cao_xian",
+   "game_name": "曹憲",
+   "rid": null,
+   "status": "名冊漏收",
+   "historical_name": "曹憲",
+   "evidence": {
+    "note": "《後漢書》有名，名冊只收了妹妹曹節。",
+    "cites": [
+     {
+      "book": "hhs",
+      "vol": "010b",
+      "layer": "正文",
+      "quote": "建安十八年，操進三女憲、節、華爲夫人"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "cao_jie",
+   "game_name": "曹節",
+   "rid": "r0745",
+   "status": "對應",
+   "historical_name": "曹節，獻穆皇后",
+   "evidence": {
+    "note": "名冊登為「曹皇后」。史書寫的是把璽丟到軒下，沒有說是傳國玉璽。",
+    "cites": [
+     {
+      "book": "hhs",
+      "vol": "010b",
+      "layer": "正文",
+      "quote": "獻穆曹皇后諱節"
+     },
+     {
+      "book": "hhs",
+      "vol": "010b",
+      "layer": "正文",
+      "quote": "親數讓之，以璽抵軒下"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "cao_hua",
+   "game_name": "曹華",
+   "rid": null,
+   "status": "名冊漏收",
+   "historical_name": "曹華",
+   "evidence": {
+    "note": "《後漢書》有名，名冊沒有。",
+    "cites": [
+     {
+      "book": "hhs",
+      "vol": "010b",
+      "layer": "正文",
+      "quote": "建安十八年，操進三女憲、節、華爲夫人"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "princess_jinxiang",
+   "game_name": "金鄉公主",
+   "rid": null,
+   "status": "名冊漏收",
+   "historical_name": "金鄉公主",
+   "evidence": {
+    "note": "見裴注引《魏末傳》，名冊沒有。《魏末傳》說她與何晏同母，裴松之認為不可信，並考證沛王是杜夫人所生。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "009",
+      "layer": "裴注",
+      "quote": "晏婦金鄉公主，即晏同母妹。"
+     },
+     {
+      "book": "sgz",
+      "vol": "009",
+      "layer": "裴注",
+      "quote": "案〈諸王公傳〉，沛王出自杜夫人所生。晏母姓尹，公主若與沛王同生，焉得言與晏同母？"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "liu_jin",
+   "game_name": "劉瑾",
+   "rid": null,
+   "status": "史書有其人但名字是專案自創",
+   "historical_name": "劉備之女（二女之一，無名）",
+   "evidence": {
+    "note": "史書只說「二女」，沒有名字、長幼與下落。名冊也沒有收。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "009",
+      "layer": "正文",
+      "quote": "追劉備於長坂，获其二女輜重，收其散卒。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "liu_yu_princess",
+   "game_name": "劉瑜",
+   "rid": null,
+   "status": "史書有其人但名字是專案自創",
+   "historical_name": "劉備之女（二女之一，無名）",
+   "evidence": {
+    "note": "同上。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "009",
+      "layer": "正文",
+      "quote": "追劉備於長坂，获其二女輜重，收其散卒。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "sun_shangxiang_princess",
+   "game_name": "孫尚香",
+   "rid": "r0250",
+   "status": "對應",
+   "historical_name": "孫夫人",
+   "evidence": {
+    "note": "與 sun_shangxiang 是同一人，遊戲在兩個檔各登一次。史書只稱孫夫人、孫權之妹。《演義》第七回說女名「仁」，正史裡「仁」是庶子孫朗的別名。「尚香」在三部史書和《演義》裡都查不到，是後來戲曲的名字；PRINCESSES_REGISTRY 的總表寫成「演義公有領域通行名」，要改成戲曲。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "037",
+      "layer": "正文",
+      "quote": "孫權以妹妻先主，妹才捷剛猛，有諸兄之風，侍婢百餘人，皆親執刀侍立"
+     },
+     {
+      "book": "yy",
+      "vol": "007",
+      "layer": "演義",
+      "quote": "亦生一子一女：子名朗，字早安；女名仁。"
+     },
+     {
+      "book": "sgz",
+      "vol": "046",
+      "layer": "裴注",
+      "quote": "少子朗，庶生也，一名仁。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "sun_yun",
+   "game_name": "孫筠",
+   "rid": null,
+   "status": "史書有其人但名字是專案自創",
+   "historical_name": "孫策之女、顧邵妻（無名）",
+   "evidence": {
+    "note": "婚事是孫權作主，不是孫策嫁女；長幼不明。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "052",
+      "layer": "正文",
+      "quote": "權妻以策女。年二十七，起家爲豫章太守。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "sun_lan",
+   "game_name": "孫蘭",
+   "rid": null,
+   "status": "史書有其人但名字是專案自創",
+   "historical_name": "孫策之女、陸遜妻（無名）",
+   "evidence": {
+    "note": "婚事同樣是孫權作主；長幼不明。另有一女嫁朱紀。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "058",
+      "layer": "正文",
+      "quote": "權以兄策女配遜，數訪世務。"
+     },
+     {
+      "book": "sgz",
+      "vol": "056",
+      "layer": "正文",
+      "quote": "才弟紀，權以策女妻之"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "sun_luban",
+   "game_name": "孫魯班",
+   "rid": "r0309",
+   "status": "對應",
+   "historical_name": "孫魯班，字大虎，全公主",
+   "evidence": {
+    "note": "r0703 併入此筆。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "050",
+      "layer": "正文",
+      "quote": "長曰魯班，字大虎，前配周瑜子循，後配全琮。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "sun_luyu",
+   "game_name": "孫魯育",
+   "rid": "r0702",
+   "status": "對應",
+   "historical_name": "孫魯育，字小虎，朱公主",
+   "evidence": {
+    "note": "",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "050",
+      "layer": "正文",
+      "quote": "少曰魯育，字小虎，前配朱據，後配劉纂。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "dong_yi",
+   "game_name": "董漪",
+   "rid": null,
+   "status": "史書有其人但名字是專案自創",
+   "historical_name": "董卓之女、牛輔妻（無名）",
+   "evidence": {
+    "note": "史書只由「女壻」「子婿」得知有這個女兒。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "006",
+      "layer": "正文",
+      "quote": "卓女壻中郎將牛輔典兵別屯陝"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "dong_bai",
+   "game_name": "董白",
+   "rid": null,
+   "status": "名冊漏收",
+   "historical_name": "董白，渭陽君",
+   "evidence": {
+    "note": "裴注引《英雄記》有名，名冊沒有。「尚未笄」表示當時未成年，畫像要照 README 第 4 條畫成成年人。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "006",
+      "layer": "裴注",
+      "quote": "孫女名白，時尚未笄，封爲渭陽君。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "lv_zhaohua",
+   "game_name": "呂昭華",
+   "rid": null,
+   "status": "史書有其人但名字是專案自創",
+   "historical_name": "呂布之女（無名）",
+   "evidence": {
+    "note": "正史是把女兒綁在馬上，「負於背上」是《演義》的寫法；遊戲說明把「背女突圍」當成正史，要改。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "007",
+      "layer": "裴注",
+      "quote": "以緜纏女身，縛著馬上，夜自送女出與術"
+     },
+     {
+      "book": "yy",
+      "vol": "019",
+      "layer": "演義",
+      "quote": "呂布將女以綿纏身，用甲包裏，負於背上，提戟上馬。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "yuan_shu_daughter",
+   "game_name": "袁淑",
+   "rid": null,
+   "status": "史書有其人但名字是專案自創",
+   "historical_name": "袁夫人（袁術之女、孫權夫人，無名）",
+   "evidence": {
+    "note": "史書稱袁夫人，有事蹟可用，建議名冊補收。遊戲說明寫的「《吳書》」要改成《三國志．袁術傳》與裴注引《吳錄》。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "006",
+      "layer": "正文",
+      "quote": "術女入孫權宮，子燿拜郎中"
+     },
+     {
+      "book": "sgz",
+      "vol": "050",
+      "layer": "裴注",
+      "quote": "袁夫人者，袁術女也，有節行而無子。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "liu_wan",
+   "game_name": "劉宛",
+   "rid": null,
+   "status": "純虛構或傳說",
+   "historical_name": "（史書查無此人）",
+   "evidence": {
+    "note": "遊戲說「正史載劉表嫁女於蒯祺」，但蒯祺在本專案的史書文字檔裡只出現一次，是房陵太守被孟達的兵所殺，沒有提到妻子。這條婚事沒有依據，建議改成 B（虛構宗女）或刪除。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "040",
+      "layer": "正文",
+      "quote": "房陵太守蒯祺為達兵所害。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "liu_zhi_princess",
+   "game_name": "劉芷",
+   "rid": null,
+   "status": "史書有其人但名字是專案自創",
+   "historical_name": "劉表之女、王凱妻（無名）",
+   "evidence": {
+    "note": "王凱是王粲的族兄，遊戲寫「王粲之兄」要改。史書只證實劉表這一個女兒，不能稱「次女」。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "028",
+      "layer": "裴注",
+      "quote": "王粲與族兄凱俱避地荊州，劉表欲以女妻粲，而嫌其形陋而用率，以凱有風貌，乃以妻凱。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "zhang_daoning",
+   "game_name": "張道寧",
+   "rid": null,
+   "status": "史書有其人但名字是專案自創",
+   "historical_name": "張魯之女（無名）",
+   "evidence": {
+    "note": "遊戲的引文是對的，但史書只說「或諫」，沒有說勸阻的是閻圃（PRINCESSES_REGISTRY 第四節第 2 條寫閻圃）。另有一筆：曹操替兒子彭祖（曹宇）娶了張魯的女兒，是否同一人不明。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "036",
+      "layer": "裴注",
+      "quote": "張魯以為都講祭酒，欲妻之以女，或諫魯曰：「有人若此不愛其親，焉能愛人？」魯乃止。"
+     },
+     {
+      "book": "sgz",
+      "vol": "008",
+      "layer": "正文",
+      "quote": "為子彭祖取魯女。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "yuan_wan",
+   "game_name": "袁婉",
+   "rid": null,
+   "status": "純虛構或傳說",
+   "historical_name": "（無）",
+   "evidence": {
+    "note": "人物是專案自創。史書沒有袁紹親生女兒的記載，但有他把家人子當成自己女兒、嫁給烏丸單于的事，可以當作「宗女」設定的依據。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "001",
+      "layer": "正文",
+      "quote": "袁紹皆立其酋豪爲單于，以家人子爲己女，妻焉。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "ma_yun",
+   "game_name": "馬雲",
+   "rid": null,
+   "status": "純虛構或傳說",
+   "historical_name": "（無）",
+   "evidence": {
+    "note": "專案自創的宗女；史書只有馬超的女兒嫁安平王劉理。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "036",
+      "layer": "正文",
+      "quote": "超女配安平王理。"
+     }
+    ]
+   }
+  },
+  {
+   "game_id": "hua_man",
+   "game_name": "花鬘",
+   "rid": null,
+   "status": "純虛構或傳說",
+   "historical_name": "（無）",
+   "evidence": {
+    "note": "《三國志》《演義》都沒有。出自戲曲《龍鳳巾》（一名《化外奇緣》）；維基百科說是溥緒（1882–1933）據崑腔老本改成皮黃，1925 年首演；若屬實，專案文件寫的「清代京劇」不正確。目前只有百科一處，見 folk.json。依 P-Q5，查清楚出處前先不收進名冊。",
+    "cites": []
+   }
+  }
+ ],
+ "gender_fix": [],
+ "promote": [
+  {
+   "rid": "r0938",
+   "name_zh": "呂布妻",
+   "reason": "與 r1699 嚴氏合併後計算。《演義》第十六、十九回有議婚、兩次勸阻出城的完整戲份，正史也有兩段原話，是白門樓前的關鍵人物。",
+   "cites": [
+    {
+     "book": "yy",
+     "vol": "016",
+     "layer": "演義",
+     "quote": "惟嚴氏生一女，布最鍾愛。"
+    },
+    {
+     "book": "yy",
+     "vol": "019",
+     "layer": "演義",
+     "quote": "君委全城，捐妻子，孤軍遠出，倘一旦有變，妾豈得為將軍之妻乎？"
+    }
+   ]
+  },
+  {
+   "rid": "r0970",
+   "name_zh": "鄒氏",
+   "reason": "《演義》第十六回宛城之變的主角之一，有對白；遊戲已收為名媛。",
+   "cites": [
+    {
+     "book": "yy",
+     "vol": "016",
+     "layer": "演義",
+     "quote": "久住城中，繡必生疑，亦恐外人議論。"
+    }
+   ]
+  },
+  {
+   "rid": "r1296",
+   "name_zh": "董貴人",
+   "reason": "《演義》第二十四回衣帶詔案，懷孕五月仍被曹操勒死，有對白與詩。",
+   "cites": [
+    {
+     "book": "yy",
+     "vol": "024",
+     "layer": "演義",
+     "quote": "董妃泣告曰：「乞全屍而死，勿令彰露。」"
+    }
+   ]
+  },
+  {
+   "rid": "r1685",
+   "name_zh": "唐姬",
+   "reason": "《演義》第四回求代少帝飲鴆；《後漢書》另有起舞作歌、被李傕所掠仍不從、後封弘農王妃的記載，正史比演義還豐富。演義說她被絞死，與正史不合，要分開寫。",
+   "cites": [
+    {
+     "book": "yy",
+     "vol": "004",
+     "layer": "演義",
+     "quote": "妾身代帝飲酒，願公存母子性命。"
+    },
+    {
+     "book": "hhs",
+     "vol": "010b",
+     "layer": "正文",
+     "quote": "傕因欲妻之，固不聽，而終不自名。"
+    }
+   ]
+  },
+  {
+   "rid": "r0991",
+   "name_zh": "王經母",
+   "reason": "《演義》第一百十四回與子同刑，「大笑」對答；正史裴注也有同一段，另有杖責兒子的事。",
+   "cites": [
+    {
+     "book": "yy",
+     "vol": "114",
+     "layer": "演義",
+     "quote": "母大笑曰：「人誰不死？正恐不死其所耳。以此棄命，何恨之有？」"
+    },
+    {
+     "book": "sgz",
+     "vol": "009",
+     "layer": "裴注",
+     "quote": "母以經典兵馬而擅去，對送吏杖經五十"
+    }
+   ]
+  },
+  {
+   "rid": "r1788",
+   "name_zh": "崔夫人",
+   "reason": "《演義》第一百十八回劉諶殉國一段的重要人物，有對白與結局。",
+   "cites": [
+    {
+     "book": "yy",
+     "vol": "118",
+     "layer": "演義",
+     "quote": "王死父，妾死夫，其義同也。"
+    }
+   ]
+  },
+  {
+   "rid": "r1787",
+   "name_zh": "李氏",
+   "reason": "《演義》第一百十七回當面斥責馬邈、自縊全節，後人有詩稱讚。",
+   "cites": [
+    {
+     "book": "yy",
+     "vol": "117",
+     "layer": "演義",
+     "quote": "汝為男子，先懷不忠不義之心，枉受國家爵祿，吾有何面目與汝相見！"
+    },
+    {
+     "book": "yy",
+     "vol": "117",
+     "layer": "演義",
+     "quote": "可憐巴蜀多名將，不及江油李氏賢！"
+    }
+   ]
+  },
+  {
+   "rid": "r1324",
+   "name_zh": "樊氏",
+   "reason": "《演義》第五十二回有完整的把盞議婚情節；遊戲已收為名媛。",
+   "cites": [
+    {
+     "book": "yy",
+     "vol": "052",
+     "layer": "演義",
+     "quote": "子龍見婦人身穿縞素，有傾國傾城之色"
+    }
+   ]
+  },
+  {
+   "rid": "r0873",
+   "name_zh": "張皇后",
+   "reason": "《演義》第一百九回曹芳密謀事敗，在宮中被捉出絞死，並與伏后對照。戲份比前幾位少，優先度較低。",
+   "cites": [
+    {
+     "book": "yy",
+     "vol": "109",
+     "layer": "演義",
+     "quote": "叱左右將張后捉出，至東華門內，用白練絞死。"
+    }
+   ]
+  },
+  {
+   "rid": "r1444",
+   "name_zh": "習氏",
+   "reason": "不是演義人物，但裴注有完整的對話與判斷，足夠做精簡考據。",
+   "cites": [
+    {
+     "book": "sgz",
+     "vol": "048",
+     "layer": "裴注",
+     "quote": "終不以私嫌殺君明矣。可自囚詣獄，表列前失，顯求受罪。"
+    }
+   ]
+  },
+  {
+   "rid": "r1211",
+   "name_zh": "張昌蒲",
+   "reason": "不是演義人物，但鍾會替她寫過傳，教子的內容很詳細。",
+   "cites": [
+    {
+     "book": "sgz",
+     "vol": "028",
+     "layer": "裴注",
+     "quote": "夫人性矜嚴，明於教訓，會雖童稚，勤見規誨。"
+    }
+   ]
+  }
+ ],
+ "keep_separate": [
+  {
+   "rids": [
+    "r0308",
+    "r0387"
+   ],
+   "evidence": {
+    "note": "要分開。《演義》明寫吳國太是吳夫人的妹妹、孫堅次妻；正史只有吳夫人，她在建安七年就過世了，沒有妹妹同嫁的記載。注意《演義》第五十四回呂範說「我國太吳夫人」，把兩人的稱呼混用。",
+    "cites": [
+     {
+      "book": "yy",
+      "vol": "007",
+      "layer": "演義",
+      "quote": "吳夫人之妹，即為孫堅次妻，亦生一子一女：子名朗，字早安；女名仁。"
+     },
+     {
+      "book": "yy",
+      "vol": "043",
+      "layer": "演義",
+      "quote": "吳國太曰：「汝何不記吾姐臨終之語乎？」"
+     },
+     {
+      "book": "sgz",
+      "vol": "047",
+      "layer": "正文",
+      "quote": "七年，權母吳氏薨。"
+     },
+     {
+      "book": "yy",
+      "vol": "054",
+      "layer": "演義",
+      "quote": "但我國太吳夫人甚愛幼女，不肯遠嫁"
+     }
+    ]
+   }
+  },
+  {
+   "rids": [
+    "r0745"
+   ],
+   "evidence": {
+    "note": "曹節與曹皇后是同一人，但名冊只登了「曹皇后」一筆，沒有重複。建議本名改「曹節」，別名「曹皇后、獻穆皇后」；同時代有同名的宦官曹節（《後漢書》），要留意同名。",
+    "cites": [
+     {
+      "book": "hhs",
+      "vol": "010b",
+      "layer": "正文",
+      "quote": "獻穆曹皇后諱節"
+     },
+     {
+      "book": "hhs",
+      "vol": "010b",
+      "layer": "正文",
+      "quote": "魏公曹操之中女也。建安十八年"
+     },
+     {
+      "book": "hhs",
+      "vol": "008",
+      "layer": "正文",
+      "quote": "中常侍曹節矯詔誅太傅陳蕃"
+     }
+    ]
+   }
+  },
+  {
+   "rids": [
+    "r0699"
+   ],
+   "evidence": {
+    "note": "步夫人與步練師是同一人，名冊只有一筆，沒有重複。別名可加「步練師」，但要註明名字不是出自《三國志》。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "050",
+      "layer": "正文",
+      "quote": "吳主權步夫人，臨淮淮陰人也。與丞相騭同族。"
+     }
+    ]
+   }
+  },
+  {
+   "rids": [
+    "r0700"
+   ],
+   "evidence": {
+    "note": "潘夫人與潘淑是同一人，名冊只有一筆，沒有重複。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "050",
+      "layer": "正文",
+      "quote": "吳主權潘夫人，會稽句章人也。"
+     }
+    ]
+   }
+  },
+  {
+   "rids": [
+    "r0873",
+    "r1309"
+   ],
+   "evidence": {
+    "note": "兩位張皇后是不同人：曹芳的皇后是張緝之女，劉禪的皇后是張飛之女。兩筆的 same_name 已經是 true，不用改。",
+    "cites": [
+     {
+      "book": "yy",
+      "vol": "109",
+      "layer": "演義",
+      "quote": "緝乃張皇后之父，曹芳之皇丈也。"
+     },
+     {
+      "book": "sgz",
+      "vol": "034",
+      "layer": "正文",
+      "quote": "後主張皇后，前后敬哀之妹也"
+     }
+    ]
+   }
+  },
+  {
+   "rids": [
+    "r1340",
+    "r1444"
+   ],
+   "evidence": {
+    "note": "兩位習氏是不同人：一位是習禎之妹、龐林之妻，一位是李衡之妻。兩筆的 same_name 已經是 true，不用改。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "037",
+      "layer": "裴注",
+      "quote": "林婦，同郡習禎妺。"
+     },
+     {
+      "book": "sgz",
+      "vol": "048",
+      "layer": "裴注",
+      "quote": "可自囚詣獄，表列前失，顯求受罪。"
+     }
+    ]
+   }
+  },
+  {
+   "rids": [
+    "r0082",
+    "r0434"
+   ],
+   "evidence": {
+    "note": "兩位郭皇后是不同人：曹丕的皇后（安平人）與曹叡的皇后（西平人）。",
+    "cites": [
+     {
+      "book": "sgz",
+      "vol": "005",
+      "layer": "正文",
+      "quote": "文德郭皇后，安平廣宗人也。"
+     },
+     {
+      "book": "sgz",
+      "vol": "005",
+      "layer": "正文",
+      "quote": "明元郭皇后，西平人也，世河右大族"
+     }
+    ]
+   }
+  },
+  {
+   "rids": [
+    "r0707",
+    "r1485"
+   ],
+   "evidence": {
+    "note": "兩位徐氏是不同人：孫翊之妻，與孫權的徐夫人（徐琨之女）。",
+    "cites": [
+     {
+      "book": "yy",
+      "vol": "038",
+      "layer": "演義",
+      "quote": "翊妻徐氏美而慧，極善卜易"
+     },
+     {
+      "book": "sgz",
+      "vol": "050",
+      "layer": "正文",
+      "quote": "以夫人妒忌，廢處吳"
+     }
+    ]
+   }
+  }
+ ],
+ "missing_from_roster": [
+  {
+   "name_zh": "張春華",
+   "reason": "遊戲已收，名冊沒有。",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "031",
+     "layer": "正文",
+     "quote": "宣穆張皇后諱春華，河內平皋人也。"
+    }
+   ]
+  },
+  {
+   "name_zh": "王元姬",
+   "reason": "遊戲已收，名冊沒有。",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "031",
+     "layer": "正文",
+     "quote": "文明王皇后諱元姬，東海郯人也。父肅，魏中領軍、蘭陵侯。"
+    }
+   ]
+  },
+  {
+   "name_zh": "夏侯徽",
+   "reason": "遊戲已收，名冊沒有。",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "031",
+     "layer": "正文",
+     "quote": "景懷夏侯皇后諱徽，字媛容，沛國譙人也。"
+    }
+   ]
+  },
+  {
+   "name_zh": "曹憲",
+   "reason": "遊戲已收，名冊沒有。",
+   "cites": [
+    {
+     "book": "hhs",
+     "vol": "010b",
+     "layer": "正文",
+     "quote": "建安十八年，操進三女憲、節、華爲夫人"
+    }
+   ]
+  },
+  {
+   "name_zh": "曹華",
+   "reason": "遊戲已收，名冊沒有。",
+   "cites": [
+    {
+     "book": "hhs",
+     "vol": "010b",
+     "layer": "正文",
+     "quote": "建安十八年，操進三女憲、節、華爲夫人"
+    }
+   ]
+  },
+  {
+   "name_zh": "金鄉公主",
+   "reason": "遊戲已收，名冊沒有。",
+   "cites": [
+    {
+     "book": "sgz",
+     "vol": "009",
+     "layer": "裴注",
+     "quote": "晏婦金鄉公主，即晏同母妹。"
+    },
+    {
+     "book": "sgz",
+     "vol": "009",
+     "layer": "裴注",
+     "quote": "案〈諸王公傳〉，沛王出自杜夫人所生。晏母姓尹，公主若與沛王同生，焉得言與晏同母？"
+    }
+   ]
+  },
+  {
+   "name_zh": "董白",
+   "reason": "遊戲已收，名冊沒有。",
+   "cites": [
+    {
+     "book": "sgz",
+     "vol": "006",
+     "layer": "裴注",
+     "quote": "孫女名白，時尚未笄，封爲渭陽君。"
+    }
+   ]
+  },
+  {
+   "name_zh": "袁夫人",
+   "reason": "袁術之女、孫權夫人；遊戲的「袁淑」就是她。",
+   "cites": [
+    {
+     "book": "sgz",
+     "vol": "050",
+     "layer": "裴注",
+     "quote": "袁夫人者，袁術女也，有節行而無子。"
+    }
+   ]
+  },
+  {
+   "name_zh": "羊徽瑜",
+   "reason": "司馬師的皇后，蔡邕外孫女，《晉書》有本傳。",
+   "cites": [
+    {
+     "book": "js",
+     "vol": "031",
+     "layer": "正文",
+     "quote": "景獻羊皇后諱徽瑜，泰山南城人。"
+    }
+   ]
+  },
+  {
+   "name_zh": "夏侯氏（張飛妻）",
+   "reason": "夏侯霸從妹，裴注說她的女兒是劉禪皇后。被張飛擄走時十三四歲，若收錄要照 README 第 4 條處理。",
+   "cites": [
+    {
+     "book": "sgz",
+     "vol": "009",
+     "layer": "裴注",
+     "quote": "飛知其良家女，遂以爲妻，產息女，爲劉禪皇后。"
+    }
+   ]
+  },
+  {
+   "name_zh": "王美人",
+   "reason": "漢獻帝生母，被何皇后毒殺。",
+   "cites": [
+    {
+     "book": "hhs",
+     "vol": "010b",
+     "layer": "正文",
+     "quote": "生皇子恊，后遂酖殺美人。"
+    }
+   ]
+  },
+  {
+   "name_zh": "雲英",
+   "reason": "演義董承的侍妾，衣帶詔洩密的起因。",
+   "cites": [
+    {
+     "book": "yy",
+     "vol": "023",
+     "layer": "演義",
+     "quote": "秦慶童同侍妾雲英在暗處私語"
+    }
+   ]
+  },
+  {
+   "name_zh": "關氏（關羽之女）",
+   "reason": "孫權曾替兒子向她求親，關羽不許；史書沒有名字，名冊沒有。不可用「關銀屏」。",
+   "cites": [
+    {
+     "book": "sgz",
+     "vol": "036",
+     "layer": "正文",
+     "quote": "權遣使為子索羽女，羽罵辱其使，不許婚，權大怒"
+    },
+    {
+     "book": "yy",
+     "vol": "073",
+     "layer": "演義",
+     "quote": "吾虎女安肯嫁犬子乎"
+    }
+   ]
+  }
+ ]
+}

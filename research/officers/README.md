@@ -6,7 +6,9 @@
 
 | 檔案 | 內容 |
 | :--- | :--- |
-| `master_roster.json` | 總名冊。`rid` 是唯一編號；同名不同人分開記，`same_name` 是 `true` |
+| `master_roster.json` | 總名冊。`rid` 是唯一編號；同名不同人分開記，`same_name` 是 `true`。合併掉的編號記在 `merged_rids`，不再使用；`jin_notes` 是《晉書》補充的生卒與外貌 |
+| `folk_candidates.json` | 傳說人物候選 35 筆，附出處與著作權判斷；**尚未收進總名冊**，等使用者決定 |
+| `women_review.json` | 女性重複登記的合併依據，以及遊戲現有名媛、公主與名冊的對照 |
 | `batch1.json`、`dossier_sa*.json` | S、A 級完整考據 |
 | `dossier_b*.json` | B 級精簡考據 |
 
